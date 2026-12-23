@@ -19,6 +19,9 @@ i{display:inline-block;width:11px;height:11px;margin-right:4px}
   <b>NT Griausmas</b>
   <label><input type="checkbox" data-s="100" checked> <i style="background:#e67e22"></i>Rengiami</label>
   <label><input type="checkbox" data-s="110" checked> <i style="background:#2563eb"></i>Išduoti</label>
+  <label><input type="checkbox" data-s="leidimai" checked> <i style="background:#16a34a"></i>Leidimai</label>
+  <label><input type="checkbox" data-s="rengiami" checked> <i style="background:#dc2626"></i>Rengiami leidimai</label>
+  <label><input type="checkbox" data-s="planai" checked> <i style="background:#7c3aed"></i>Rengiami det. planai</label>
   <span id="info">Kraunama…</span>
   <small>Šaltinis: Vilniaus miesto savivaldybės GIS. Ribos informacinės.</small>
 </header>
@@ -44,6 +47,18 @@ fetch('data/projektai.geojson').then(r => r.json()).then(d => {
   }
   document.getElementById('info').textContent = d.features.length + ' įrašų';
 }).catch(() => document.getElementById('info').textContent = 'Duomenų dar nėra');
+for (const [k, color] of [['leidimai','#16a34a'], ['rengiami','#dc2626'], ['planai','#7c3aed']]) {
+  fetch(`data/${k}.geojson`).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+    sluoksniai[k] = L.geoJSON(d, {
+      style: {color, weight: 2},
+      pointToLayer: (f, ll) => L.circleMarker(ll, {radius: 4}),
+      onEachFeature: (f, l) => l.bindPopup(Object.entries(f.properties)
+        .filter(([n, v]) => v && n !== 'OBJECTID')
+        .map(([n, v]) => `<b>${esc(n)}</b>: ${esc(v)}`).join('<br>'))
+    });
+    if (document.querySelector(`[data-s="${k}"]`).checked) sluoksniai[k].addTo(map);
+  }).catch(() => {});
+}
 document.querySelectorAll('[data-s]').forEach(c => c.onchange = () => {
   const l = sluoksniai[c.dataset.s];
   if (l) c.checked ? l.addTo(map) : l.remove();
