@@ -13,7 +13,9 @@ RIBA = 20000
 
 def gauti(url, **p):
     p.setdefault("f", "json")
-    with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(p), timeout=180) as r:
+    req = urllib.request.Request(url + "?" + urllib.parse.urlencode(p), headers={
+        "User-Agent": "NT-Griausmas (github.com/zilvinasabaravicius-pixel/nt-griausmas)"})
+    with urllib.request.urlopen(req, timeout=180) as r:
         d = json.load(r)
     if "error" in d:
         raise RuntimeError(str(d["error"])[:300])
@@ -22,9 +24,10 @@ def gauti(url, **p):
 
 def surinkti(nr, pagal_data, info):
     url = f"{BASE}/{nr}"
-    meta = gauti(url)
+    meta = gauti(url + "/query", where="1=1", outFields="*",
+                 returnGeometry="false", resultRecordCount=1)
     laukai = meta.get("fields") or []
-    info.update(pavadinimas=meta.get("name"), laukai=[f["name"] for f in laukai])
+    info.update(laukai=[f["name"] for f in laukai])
     imami = [f["name"] for f in laukai if IMTI.search(f["name"].upper())
              and not NEIMTI.search(f["name"].upper())]
     datos = [f["name"] for f in laukai if f["type"] == "esriFieldTypeDate" and f["name"] in imami]
