@@ -1,0 +1,14 @@
+{
+ "leidimai": {
+  "sluoksnis": 13,
+  "klaida": "HTTP Error 403: Forbidden"
+ },
+ "rengiami": {
+  "sluoksnis": 16,
+  "klaida": "HTTP Error 403: Forbidden"
+ },
+ "planai": {
+  "sluoksnis": 42,
+  "klaida": "HTTP Error 403: Forbidden"
+ }
+}
