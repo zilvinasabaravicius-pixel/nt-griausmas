@@ -7,8 +7,7 @@
 Rezultatas: data/projektai.geojson žemėlapiui index.html.
 
 Asmens duomenys: statytojo laukas viešoje paslaugoje tuščias ir jo neimame.
-Projekto vadovo vardą sutrumpiname iki inicialo ir pavardės.
-Projekto autorius skelbiamas kaip šaltinyje (profesinė informacija).
+Projekto vadovo ir pastabų neimame. Iš autoriaus lauko paliekame tik įmonės pavadinimą.
 """
 import datetime as dt
 import json
@@ -23,8 +22,8 @@ BASE = ("https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/"
 
 LAUKAI = ("OBJECTID,OBJ_PAV,GATVE,NR,GYVENVIETE,SENIDUOM,PRASYMO_NR,PRASYMO_DATA,"
           "LEIDIMO_NR,LEIDIMO_DATA,LEIDIMO_TIPAS,LEIDIMO_BUSENA,PATEIK_PAT_DATA,"
-          "PROJEKTO_NR_DATA,KADASTRO_NR,STATINIAI,NAUJI_STATINIAI,PASTABA,"
-          "Shape_Area,HYPERLINK,PROJVAD,AUTOR")
+          "PROJEKTO_NR_DATA,KADASTRO_NR,STATINIAI,NAUJI_STATINIAI,"
+          "Shape_Area,HYPERLINK,AUTOR")
 
 NUO = 2022
 # Maži privatūs namai žemėlapio nepuošia ir kelia privatumo klausimų.
@@ -63,15 +62,13 @@ def data(ms):
     return (dt.datetime(1970, 1, 1) + dt.timedelta(milliseconds=ms)).date().isoformat()
 
 
-def vadovas(v):
-    """„Vardas Pavardė“ -> „V. Pavardė“; jau sutrumpintą palieka."""
-    if not v:
-        return None
-    v = " ".join(str(v).split()).strip(" ,;")
-    dalys = v.split()
-    if len(dalys) >= 2 and len(dalys[0]) > 1 and dalys[0][0].isupper():
-        return f"{dalys[0][0]}. {' '.join(dalys[1:])}"
-    return v
+# Tik juridinio asmens forma ir pavadinimas kabutėse; IĮ neimame (pavadinime būna pavardė).
+IMONE = re.compile(r'\b(UAB|AB|MB|VšĮ|SĮ|KŪB|TŪB)\s*[„“"\'«]+\s*([^„“”"\'«»]{2,60}?)\s*[“”"\'»]+')
+
+
+def imones(v):
+    rasta = [f"{forma} „{vardas}“" for forma, vardas in IMONE.findall(str(v or ""))]
+    return ", ".join(dict.fromkeys(rasta)) or None
 
 
 def valyti(v):
@@ -88,9 +85,9 @@ def parengti(f, saltinis):
     for laukas in ("OBJ_PAV", "GATVE", "NR", "GYVENVIETE", "PRASYMO_NR",
                    "LEIDIMO_NR", "LEIDIMO_TIPAS", "LEIDIMO_BUSENA",
                    "PROJEKTO_NR_DATA", "KADASTRO_NR", "STATINIAI",
-                   "NAUJI_STATINIAI", "PASTABA", "AUTOR"):
+                   "NAUJI_STATINIAI"):
         p[laukas] = valyti(p.get(laukas))
-    p["PROJVAD"] = vadovas(p.get("PROJVAD"))
+    p["AUTOR"] = imones(p.get("AUTOR"))
     if p.get("Shape_Area"):
         p["Shape_Area"] = round(float(p["Shape_Area"]))
     # Nuoroda tik jei tikras http(s) adresas.
@@ -106,7 +103,7 @@ def parengti(f, saltinis):
     p["ID"] = f"{saltinis}-{p['OBJECTID']}"
     # Paieškos tekstas mažosiomis raidėmis be diakritikų.
     tekstas = " ".join(str(p.get(k) or "") for k in
-                       ("OBJ_PAV", "GATVE", "NR", "AUTOR", "PROJVAD", "KADASTRO_NR"))
+                       ("OBJ_PAV", "GATVE", "NR", "AUTOR", "KADASTRO_NR"))
     p["PAIESKA"] = be_diakritiku(tekstas.lower())
     return f
 
