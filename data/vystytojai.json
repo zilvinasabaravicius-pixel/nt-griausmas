@@ -1,1 +1,53 @@
-{"_pastaba":"Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Žemėlapyje – violetiniai, punktyrine riba. Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais, ne kopijuojamas iš vystytojo puslapio. Stebėjimo planas: vystytoju-stebesena.md","_schema":{"adresas":"gatvė ir numeris, jei žinomas; kitaip vietovė/rajona","aprasymas":"1-3 sakiniai savais žodžiais: kas planuojama, kiek butų/aukštų, kada žadama pradėti","etapas":"planuojamas | pasiulymai | leidimas | statomas | uzbaigtas","id":"stabilus trumpas identifikatorius, pvz. 'hanner-uzupis-1' (naudojamas nuorodoje ?objektas=vyst-<id>)","koordinates":"[platuma, ilguma] WGS84 – taškas, jei poligono nėra","miestas":"pvz. Vilnius","patikrinimo_data":"YYYY-MM-DD, kada žmogus paskutinį kartą patikrino šaltinį","pavadinimas":"projekto pavadinimas kaip skelbia vystytojas","poligonas":"GeoJSON Polygon/MultiPolygon geometrija arba null; brėžiamas pagal viešą sklypo ribą (Regia) arba apytiksliai, pažymint aprašyme","saltinio_url":"vystytojo projekto puslapio URL","tipas":"gyvenamasis | komercinis | infrastruktura | visuomeninis_kita","vystytojas":"įmonės pavadinimas"},"projektai":[]}
+{
+ "_pastaba": "Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Žemėlapyje – violetiniai, punktyrine riba. Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais, ne kopijuojamas iš vystytojo puslapio. Stebėjimo planas: vystytoju-stebesena.md",
+ "_schema": {
+  "adresas": "gatvė ir numeris, jei žinomas; kitaip vietovė/rajona",
+  "aprasymas": "1-3 sakiniai savais žodžiais: kas planuojama, kiek butų/aukštų, kada žadama pradėti",
+  "etapas": "planuojamas | pasiulymai | leidimas | statomas | uzbaigtas",
+  "id": "stabilus trumpas identifikatorius, pvz. 'hanner-uzupis-1' (naudojamas nuorodoje ?objektas=vyst-<id>)",
+  "koordinates": "[platuma, ilguma] WGS84 – taškas, jei poligono nėra",
+  "miestas": "pvz. Vilnius",
+  "patikrinimo_data": "YYYY-MM-DD, kada žmogus paskutinį kartą patikrino šaltinį",
+  "pavadinimas": "projekto pavadinimas kaip skelbia vystytojas",
+  "poligonas": "GeoJSON Polygon/MultiPolygon geometrija arba null; brėžiamas pagal viešą sklypo ribą (Regia) arba apytiksliai, pažymint aprašyme",
+  "saltinio_url": "vystytojo projekto puslapio URL",
+  "tipas": "gyvenamasis | komercinis | infrastruktura | visuomeninis_kita",
+  "vystytojas": "įmonės pavadinimas"
+ },
+ "projektai": [
+  {
+   "id": "darnu-launagiai",
+   "pavadinimas": "Launagiai",
+   "vystytojas": "Darnu Group",
+   "adresas": "Tarp Eišiškių pl., P. Joniko, Dieveniškių ir Žiūrų g., pietų Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.63111,
+    25.25055
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Apie 85 ha naujas rajonas pietų Vilniuje, apie 5 500 būstų per maždaug 10 metų. Detalūs planai parengti ir viešinti, pirmųjų etapų statybos planuojamos nuo 2027 m. antros pusės. Taškas apytikslis, teritorijos ribos dar nepažymėtos.",
+   "saltinio_url": "https://infoerdve.lt/en/vilnius-plans-eur1-billion-launagiai-district-for-up-to-15000-residents/",
+   "patikrinimo_data": "2026-12-25"
+  },
+  {
+   "id": "kaita-newton-virsilu17",
+   "pavadinimas": "NewTon (tęsinys)",
+   "vystytojas": "KAITA Group",
+   "adresas": "Viršilų g. 17, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.70148,
+    25.21552
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "9 aukštų, apie 76 butų namas šalia esamų NewTon bokštų. Detalų planą planuota parengti iki 2026 m. III ketv., statybos leidimą gauti 2027 m. I ketv.",
+   "saltinio_url": "https://thecrowdspace.com/platform/profitus/newton-apartments-vilnius/",
+   "patikrinimo_data": "2026-12-25"
+  }
+ ]
+}
