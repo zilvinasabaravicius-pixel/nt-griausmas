@@ -645,6 +645,25 @@
    "patikrinimo_data": "2026-12-26"
   },
   {
+   "id": "vvk-uzvingio-tiltas",
+   "pavadinimas": "Užvingio tiltas (Vingio parkas–Litexpo)",
+   "vystytojas": "Vilniaus miesto savivaldybė",
+   "adresas": "Tarp Vingio parko ir Litexpo (Laisvės pr. 5), Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.67728,
+    25.23108
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "infrastruktura",
+   "aprasymas": "Planuojamas pėsčiųjų ir dviračių tiltas per Nerį tarp Vingio parko ir Litexpo bei Lazdynų. 2019 m. architektūrinį konkursą laimėjo KILD architects ir TEC Infrastructure projektas „Užvingio salos tiltas“. Savivaldybės plane iki 2031 m. numatyti penki nauji tiltai, Užvingio tiltui statybos leidimo tikimasi artimiausiu metu. Vieta apytikslė.",
+   "saltinio_url": "https://tec.lt/en/kild-architects-the-new-vilnius-bridge-is-more-than-a-mere-structure-linking-two-riversides/",
+   "saltinio_url_2": "https://www.vilniausritmas.lt/p/5-nauji-tiltai-vilniuje-neries-atnaujinimas-2026-rytas-echodas",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
    "id": "realco-juozapaviciaus-13",
    "pavadinimas": "FLUMEN (Juozapavičiaus 13)",
    "vystytojas": "Realco",
