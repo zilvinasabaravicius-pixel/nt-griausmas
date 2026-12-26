@@ -167,6 +167,8 @@ function nuorodosHtml(p) {
   if (p.HYPERLINK)
     h += `<a href="${esc(p.HYPERLINK)}" target="_blank" rel="noopener">
       ${p.SALTINIS === 'vystytojas' ? 'Projektas vystytojo puslapyje' : 'Projekto dokumentai savivaldybės puslapyje'}</a>`;
+  if (p.HYPERLINK2)
+    h += `<a class="antraeilis" href="${esc(p.HYPERLINK2)}" target="_blank" rel="noopener">Antras šaltinis apie projektą</a>`;
   h += `<a class="antraeilis" target="_blank" rel="noopener"
       href="https://www.google.com/search?q=${paieska}">Ieškoti internete apie šį projektą</a>`;
   h += `<a class="antraeilis" target="_blank" rel="noopener"
@@ -297,7 +299,8 @@ Promise.all([
       properties: {ID: 'vyst-' + pr.id, OBJ_PAV: pr.pavadinimas,
         GATVE: pr.adresas, NR: '', GYVENVIETE: pr.miestas || 'Vilnius',
         VYSTYTOJAS: pr.vystytojas, APRASYMAS: pr.aprasymas,
-        HYPERLINK: pr.saltinio_url, PATIKRINTA: pr.patikrinimo_data,
+        HYPERLINK: pr.saltinio_url, HYPERLINK2: pr.saltinio_url_2 || null,
+        PATIKRINTA: pr.patikrinimo_data,
         ETAPAS: pr.etapas || 'planuojamas', KATEGORIJA: pr.kategorija || 'planuojamas', TIPAS: pr.tipas || 'gyvenamasis',
         SALTINIS: 'vystytojas',
         PAIESKA: beDiakr(`${pr.pavadinimas} ${pr.adresas || ''} ${pr.vystytojas || ''}`.toLowerCase())}});
