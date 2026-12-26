@@ -85,7 +85,7 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
       <label><input type="checkbox" data-tipas="visuomeninis_kita" checked>Visuomeninis / kita <span class="kiek" data-kiek="visuomeninis_kita"></span></label>
     </div>
   </nav>
-  <small>Šaltinis: Vilniaus miesto savivaldybės GIS atviri duomenys; violetiniai/rožiniai/mėlynai žali – vystytojų paskelbti planuojami projektai: nauji be leidimo, vėlesni etapai ir teritorijų konversijos. Statybos eigos (statomas/užbaigtas) savivaldybė viešai neskelbia. Ribos informacinės, duomenys gali keistis.</small>
+  <small>Šaltinis: Vilniaus miesto savivaldybės GIS atviri duomenys; violetiniai/rožiniai/mėlynai žali – vystytojų paskelbti planuojami projektai: nauji be leidimo, vėlesni etapai ir teritorijų konversijos. Statybos eigos (statomas/užbaigtas) savivaldybė viešai neskelbia. Poligonai – projektų ribos pagal savivaldybės GIS (detaliųjų planų ir sklypų ribos) ar OSM tiltų trasas; šaltinis nurodytas kiekvieno objekto panelėje. Ribos informacinės, duomenys gali keistis.</small>
 </header>
 <div id="zemelapis">
   <div id="map"></div>
@@ -147,6 +147,7 @@ function popupHtml(p) {
       ${eilute('Leidimo data', dataLt(p.LEIDIMO_DATA))}
       ${eilute('Leidimo tipas', p.LEIDIMO_TIPAS)}
       ${eilute('Sklypo plotas', plotas(p))}
+      ${eilute('Pažymėtos ribos', p.RIBOS_TIPAS)}
     </table>
     <button onclick="rodytiPanele('${p.ID}')">Daugiau informacijos</button>`;
 }
@@ -218,6 +219,10 @@ window.rodytiPanele = id => {
     <table class="faktai">
       ${eilute('Kadastro numeris', p.KADASTRO_NR)}
       ${eilute('Sklypo plotas', plotas(p))}
+      ${eilute('Pažymėtos ribos', p.RIBOS_TIPAS)}
+      ${eilute('Ribų plotas', p.RIBOS_PLOTAS ? String(p.RIBOS_PLOTAS).replace('.', ',') + ' ha' : null)}
+      ${eilute('Ribų šaltinis', p.RIBOS_SALTINIS)}
+      ${eilute('Ribų tikslumas', p.RIBOS_TIKSLUMAS)}
       ${eilute('Pastaba', p.PASTABA)}
     </table>
     ${nuorodosHtml(p)}
@@ -253,7 +258,7 @@ function braizyti() {
   sluoksniai.visi = L.geoJSON({type: 'FeatureCollection', features: visi}, {
     filter: tinka,
     style: f => ({color: spalva(f.properties),
-      weight: f.properties.KATEGORIJA === 'teritorija' ? 3 : 2, fillOpacity: 0.25,
+      weight: f.properties.KATEGORIJA === 'teritorija' || f.properties.TIPAS === 'infrastruktura' ? 3.5 : 2.5, fillOpacity: 0.22,
       dashArray: etapas(f.properties) !== 'planuojamas' ? null
         : f.properties.KATEGORIJA === 'etapinis' ? '2 5'
         : f.properties.KATEGORIJA === 'teritorija' ? '10 6' : '6 4'}),
@@ -299,6 +304,8 @@ Promise.all([
       properties: {ID: 'vyst-' + pr.id, OBJ_PAV: pr.pavadinimas,
         GATVE: pr.adresas, NR: '', GYVENVIETE: pr.miestas || 'Vilnius',
         VYSTYTOJAS: pr.vystytojas, APRASYMAS: pr.aprasymas,
+        RIBOS_TIPAS: pr.ribos_tipas || null, RIBOS_SALTINIS: pr.ribos_saltinis || null,
+        RIBOS_TIKSLUMAS: pr.ribos_tikslumas || null, RIBOS_PLOTAS: pr.ribos_plotas_ha || null,
         HYPERLINK: pr.saltinio_url, HYPERLINK2: pr.saltinio_url_2 || null,
         PATIKRINTA: pr.patikrinimo_data,
         ETAPAS: pr.etapas || 'planuojamas', KATEGORIJA: pr.kategorija || 'planuojamas', TIPAS: pr.tipas || 'gyvenamasis',
