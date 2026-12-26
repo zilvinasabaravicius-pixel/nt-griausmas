@@ -3,45 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NT Griausmas – Vilniaus statybų projektai ir leidimai</title>
-<meta name="description" content="Nemokamas Vilniaus statybų žemėlapis: viešinami projektai ir išduoti leidimai statyti iš savivaldybės atvirų duomenų.">
+<title>NT Griausmas – Sužinok, kaip keisis tavo Vilnius</title>
+<meta name="description" content="Sužinok, kaip keisis tavo Vilnius. Planuojami, projektuojami ir statomi nekilnojamojo turto bei infrastruktūros objektai viename interaktyviame žemėlapyje.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
-:root{--tamsi:#14213d;--oranzine:#e67e22;--melyna:#2563eb}
-.meniu{display:flex;gap:18px;flex-wrap:wrap;width:100%}
-.meniu .grupe{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.meniu .grupe>span{font-size:11px;text-transform:uppercase;letter-spacing:.7px;opacity:.65}
-.meniu label{font-size:13.5px}
-.meniu .kiek{opacity:.65;font-size:12px}
-.meniu label.isjungta{opacity:.45}
+:root{--tamsi:#14213d;--oranzine:#e67e22;--melyna:#2563eb;--fonas:#fff;--ruba:#e6eaf0;--pilka:#5b6575}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1c2430}
 body{display:flex;flex-direction:column}
-header{background:var(--tamsi);color:#fff;padding:8px 14px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-header .pav{font-size:19px;font-weight:700;letter-spacing:.2px}
-header label{cursor:pointer;font-size:14px;white-space:nowrap}
-header i{display:inline-block;width:11px;height:11px;margin-right:5px;border-radius:2px}
-#paieska{flex:1;min-width:180px;max-width:420px;padding:7px 11px;border:0;border-radius:6px;font-size:14px}
-#info{font-size:13px;opacity:.85}
-header small{width:100%;font-size:11.5px;opacity:.65}
+header{background:var(--fonas);border-bottom:1px solid var(--ruba);padding:10px 14px 8px;position:relative;z-index:1200}
+.virsus{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.pav-blokas{min-width:170px}
+.pav{font-size:20px;font-weight:800;letter-spacing:.2px;color:var(--tamsi);line-height:1.1}
+.sukis{font-size:12.5px;color:var(--pilka);margin-top:2px}
+.paieskos-blokas{flex:1;min-width:220px;max-width:560px;position:relative}
+#paieska{width:100%;padding:10px 13px;border:1px solid #cfd6e2;border-radius:10px;font-size:15px;background:#f8fafc}
+#paieska:focus{outline:2px solid #b9cdf5;background:#fff}
+#rezultatai{position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1px solid var(--ruba);
+  border-radius:12px;box-shadow:0 14px 36px rgba(20,33,61,.18);overflow:hidden;display:none;max-height:62vh;overflow-y:auto}
+#rezultatai.atviri{display:block}
+#rezultatai button{display:block;width:100%;text-align:left;border:0;background:#fff;padding:10px 13px;cursor:pointer;border-bottom:1px solid #f0f3f7}
+#rezultatai button:hover,#rezultatai button.aktyvus{background:#f2f6ff}
+#rezultatai .r-pav{font-weight:650;font-size:14.5px}
+#rezultatai .r-sub{font-size:12.5px;color:var(--pilka);margin-top:2px}
+#rezultatai .r-adresas{font-weight:650;color:var(--tamsi)}
+#info{font-size:13px;color:var(--pilka);white-space:nowrap}
+nav.meniu{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px;align-items:center}
+nav.meniu>button{border:1px solid transparent;background:transparent;padding:7px 11px;border-radius:999px;
+  font-size:14px;font-weight:600;color:var(--tamsi);cursor:pointer}
+nav.meniu>button:hover,nav.meniu>button.atviras{background:#eef2f8}
+nav.meniu>button.pagrindinis{background:var(--tamsi);color:#fff}
+.skleidziamas{display:none;position:absolute;top:100%;left:14px;margin-top:6px;background:#fff;border:1px solid var(--ruba);
+  border-radius:14px;box-shadow:0 16px 40px rgba(20,33,61,.18);padding:14px 16px;max-width:min(520px,calc(100vw - 28px));z-index:1300}
+.skleidziamas.atviras{display:block}
+.skleidziamas h3{margin:0 0 9px;font-size:12px;text-transform:uppercase;letter-spacing:.7px;color:#7a8494}
+.skleidziamas label{display:flex;gap:8px;align-items:center;padding:5px 0;font-size:14.5px;cursor:pointer}
+.skleidziamas label.isjungta{opacity:.45;cursor:default}
+.skleidziamas i{display:inline-block;width:11px;height:11px;border-radius:3px;flex:none}
+.skleidziamas .kiek{color:var(--pilka);font-size:12.5px}
+.skleidziamas .sub{font-size:13px;color:var(--pilka);padding:2px 0 6px 27px;line-height:1.7}
+.skleidziamas p{font-size:13.5px;line-height:1.55;color:#39445a;margin:6px 0}
+.skleidziamas .veiksmai{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.skleidziamas .veiksmai button{border:0;border-radius:9px;padding:9px 13px;background:var(--tamsi);color:#fff;font-weight:650;cursor:pointer}
+.skleidziamas .veiksmai button.antraeilis{background:#eef1f6;color:var(--tamsi)}
 #zemelapis{flex:1;position:relative}
-#map{position:absolute;inset:0}
-/* Šoninė panelė */
+#map{position:absolute;inset:0;background:#eef1f4}
 #panele{position:absolute;top:0;right:0;bottom:0;width:min(430px,94vw);background:#fff;z-index:1000;
-  box-shadow:-4px 0 18px rgba(0,0,0,.25);overflow-y:auto;transform:translateX(105%);transition:transform .25s}
+  box-shadow:-4px 0 18px rgba(0,0,0,.22);overflow-y:auto;transform:translateX(105%);transition:transform .25s}
 #panele.atvira{transform:none}
 #panele .vidus{padding:18px 20px 28px}
-#uzdaryti{position:sticky;top:0;float:right;border:0;background:#eef1f6;width:34px;height:34px;
-  border-radius:50%;font-size:17px;cursor:pointer}
+#uzdaryti{position:sticky;top:0;float:right;border:0;background:#eef1f6;width:34px;height:34px;border-radius:50%;font-size:17px;cursor:pointer}
 .busena{display:inline-block;padding:3px 10px;border-radius:20px;color:#fff;font-size:12.5px;font-weight:600}
 .busena.pasiulymai{background:var(--oranzine)} .busena.leidimas{background:var(--melyna)}
 .busena.planuojamas{background:#9333ea} .busena.statomas{background:#16a34a}
 .busena.kat-etapinis{background:#db2777} .busena.kat-teritorija{background:#0f766e}
-.meniu .sub{font-size:12.5px;opacity:.9}
 .busena.uzbaigtas{background:#64748b}
 .tipas{font-size:12.5px;color:#556;margin-left:8px}
 #panele h2{font-size:19px;line-height:1.3;margin:10px 0 4px}
+.komercinis{font-size:14px;color:var(--pilka);margin:2px 0}
 .adresas{color:#556;font-size:14.5px;margin-bottom:14px}
 #panele h3{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#7a8494;margin:18px 0 6px}
 table.faktai{width:100%;border-collapse:collapse;font-size:14px}
@@ -52,8 +72,20 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 .mygtukai a{display:block;text-align:center;padding:10px;border-radius:8px;text-decoration:none;
   font-size:14.5px;font-weight:600;background:var(--tamsi);color:#fff}
 .mygtukai a.antraeilis{background:#eef1f6;color:var(--tamsi)}
-.pastaba{font-size:12px;color:#889;line-height:1.5;margin-top:16px}
-/* Popup */
+.pastaba{font-size:12.5px;color:#778;line-height:1.55;margin-top:16px}
+.aplink-sarasas{list-style:none;margin:0;padding:0}
+.aplink-sarasas li{border-bottom:1px solid #eef1f6}
+.aplink-sarasas button{display:block;width:100%;text-align:left;border:0;background:#fff;padding:9px 2px;cursor:pointer}
+.aplink-sarasas button:hover{background:#f2f6ff}
+.aplink-sarasas .a-pav{font-weight:650;font-size:14.5px}
+.aplink-sarasas .a-sub{font-size:12.5px;color:var(--pilka);margin-top:2px}
+#apie-fonas{display:none;position:fixed;inset:0;background:rgba(20,33,61,.45);z-index:2000;padding:18px}
+#apie-fonas.atviras{display:flex;align-items:flex-start;justify-content:center}
+#apie{background:#fff;border-radius:16px;max-width:640px;width:100%;max-height:calc(100vh - 36px);overflow-y:auto;padding:22px 24px}
+#apie h2{margin:0 40px 6px 0;font-size:21px;color:var(--tamsi)}
+#apie h3{font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:#7a8494;margin:18px 0 6px}
+#apie p,#apie li{font-size:14.5px;line-height:1.6;color:#39445a}
+#apie-uzdaryti{float:right;border:0;background:#eef1f6;width:34px;height:34px;border-radius:50%;font-size:17px;cursor:pointer}
 .leaflet-popup-content{font-size:13.5px;line-height:1.45;min-width:230px}
 .leaflet-popup-content .pav{font-weight:700;font-size:14.5px;margin:6px 0 2px}
 .leaflet-popup-content .adr{color:#556;margin-bottom:8px}
@@ -62,52 +94,157 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 .leaflet-popup-content td:first-child{color:#667;padding-right:10px;white-space:nowrap}
 .leaflet-popup-content button{margin-top:10px;width:100%;padding:8px;border:0;border-radius:7px;
   background:var(--tamsi);color:#fff;font-size:13.5px;font-weight:600;cursor:pointer}
+@media (max-width:720px){
+  header{padding:9px 10px 7px}
+  .pav-blokas{min-width:0}
+  .sukis{display:none}
+  .paieskos-blokas{order:3;flex-basis:100%;max-width:none}
+  #info{margin-left:auto}
+  nav.meniu{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  nav.meniu>button{white-space:nowrap}
+  .skleidziamas{left:10px}
+}
 </style>
 </head>
 <body>
 <header>
-  <span class="pav">NT Griausmas</span>
-  <input id="paieska" type="search" placeholder="Ieškoti pagal adresą, projektą, autorių…" autocomplete="off">
-  <span id="info">Kraunama…</span>
-  <nav class="meniu" aria-label="Sluoksniai ir filtrai">
-    <div class="grupe"><span>Etapas</span>
-      <label><input type="checkbox" data-etapas="planuojamas" checked> <i style="background:#9333ea"></i>Planuojamas projektas <span class="kiek" data-kiek="planuojamas"></span></label>
-      <span class="sub"><i style="background:#9333ea"></i>naujas, be leidimo <span class="kiek" data-kiek="kat-planuojamas"></span> · <i style="background:#db2777"></i>vėlesnis etapas <span class="kiek" data-kiek="kat-etapinis"></span> · <i style="background:#0f766e"></i>teritorija / konversija <span class="kiek" data-kiek="kat-teritorija"></span></span>
-      <label><input type="checkbox" data-etapas="pasiulymai" checked> <i style="background:#e67e22"></i>Parengti projektiniai pasiūlymai <span class="kiek" data-kiek="pasiulymai"></span></label>
-      <label><input type="checkbox" data-etapas="leidimas" checked> <i style="background:#2563eb"></i>Išduotas statybos leidimas <span class="kiek" data-kiek="leidimas"></span></label>
-      <label class="isjungta" title="Savivaldybės atviruose duomenyse statybos eigos nėra"><input type="checkbox" data-etapas="statomas" checked disabled> <i style="background:#16a34a"></i>Statomas <span class="kiek">(duomenų dar nėra)</span></label>
-      <label class="isjungta" title="Savivaldybės atviruose duomenyse statybos eigos nėra"><input type="checkbox" data-etapas="uzbaigtas" checked disabled> <i style="background:#64748b"></i>Užbaigtas <span class="kiek">(duomenų dar nėra)</span></label>
+  <div class="virsus">
+    <div class="pav-blokas">
+      <div class="pav">NT Griausmas</div>
+      <div class="sukis">Sužinok, kaip keisis tavo Vilnius.</div>
     </div>
-    <div class="grupe"><span>Tipas</span>
-      <label><input type="checkbox" data-tipas="gyvenamasis" checked>Gyvenamasis <span class="kiek" data-kiek="gyvenamasis"></span></label>
-      <label><input type="checkbox" data-tipas="komercinis" checked>Komercinis <span class="kiek" data-kiek="komercinis"></span></label>
-      <label><input type="checkbox" data-tipas="infrastruktura" checked>Infrastruktūra <span class="kiek" data-kiek="infrastruktura"></span></label>
-      <label><input type="checkbox" data-tipas="visuomeninis_kita" checked>Visuomeninis / kita <span class="kiek" data-kiek="visuomeninis_kita"></span></label>
+    <div class="paieskos-blokas">
+      <input id="paieska" type="search" autocomplete="off"
+        placeholder="Įveskite adresą ir sužinokite, kas keisis aplinkui">
+      <div id="rezultatai" role="listbox"></div>
     </div>
+    <span id="info">Kraunama…</span>
+  </div>
+  <nav class="meniu" aria-label="Žemėlapio valdymas">
+    <button type="button" data-panelis="etapas">Etapas</button>
+    <button type="button" data-panelis="paskirtis">Paskirtis</button>
+    <button type="button" data-panelis="laikotarpis">Laikotarpis</button>
+    <button type="button" data-panelis="filtrai">Filtrai</button>
+    <button type="button" id="aplink-mygtukas" class="pagrindinis">Kas planuojama aplink mane?</button>
+    <button type="button" id="apie-mygtukas">Apie</button>
   </nav>
-  <small>Šaltinis: Vilniaus miesto savivaldybės GIS atviri duomenys; violetiniai/rožiniai/mėlynai žali – vystytojų paskelbti planuojami projektai: nauji be leidimo, vėlesni etapai ir teritorijų konversijos. Statybos eigos (statomas/užbaigtas) savivaldybė viešai neskelbia. Poligonai – projektų ribos pagal savivaldybės GIS (detaliųjų planų ir sklypų ribos) ar OSM tiltų trasas; šaltinis nurodytas kiekvieno objekto panelėje. Ribos informacinės, duomenys gali keistis.</small>
+
+  <div class="skleidziamas" id="panelis-etapas">
+    <h3>Projekto etapas</h3>
+    <label><input type="checkbox" data-etapas="planuojamas" checked> <i style="background:#9333ea"></i>Planuojamas projektas <span class="kiek" data-kiek="planuojamas"></span></label>
+    <div class="sub"><i style="background:#9333ea"></i>naujas, be leidimo <span class="kiek" data-kiek="kat-planuojamas"></span> · <i style="background:#db2777"></i>vėlesnis etapas <span class="kiek" data-kiek="kat-etapinis"></span> · <i style="background:#0f766e"></i>teritorija / konversija <span class="kiek" data-kiek="kat-teritorija"></span></div>
+    <label><input type="checkbox" data-etapas="pasiulymai" checked> <i style="background:#e67e22"></i>Parengti projektiniai pasiūlymai <span class="kiek" data-kiek="pasiulymai"></span></label>
+    <label><input type="checkbox" data-etapas="leidimas" checked> <i style="background:#2563eb"></i>Išduotas statybos leidimas <span class="kiek" data-kiek="leidimas"></span></label>
+    <label class="isjungta" title="Savivaldybės atviruose duomenyse statybos eigos nėra"><input type="checkbox" data-etapas="statomas" disabled> <i style="background:#16a34a"></i>Statomas <span class="kiek">(duomenų dar nėra)</span></label>
+    <label class="isjungta" title="Savivaldybės atviruose duomenyse statybos eigos nėra"><input type="checkbox" data-etapas="uzbaigtas" disabled> <i style="background:#64748b"></i>Užbaigtas <span class="kiek">(duomenų dar nėra)</span></label>
+    <p>Išduotas leidimas dar nereiškia, kad statybos prasidėjo – faktinės statybų eigos savivaldybė viešai neskelbia.</p>
+  </div>
+
+  <div class="skleidziamas" id="panelis-paskirtis">
+    <h3>Paskirtis</h3>
+    <label><input type="checkbox" data-tipas="gyvenamasis" checked>Gyvenamasis <span class="kiek" data-kiek="gyvenamasis"></span></label>
+    <label><input type="checkbox" data-tipas="komercinis" checked>Komercinis <span class="kiek" data-kiek="komercinis"></span></label>
+    <label><input type="checkbox" data-tipas="infrastruktura">Infrastruktūra <span class="kiek" data-kiek="infrastruktura"></span></label>
+    <label><input type="checkbox" data-tipas="visuomeninis_kita" checked>Visuomeninis / kita <span class="kiek" data-kiek="visuomeninis_kita"></span></label>
+    <p>Infrastruktūra (gatvės, tinklai) pagal nutylėjimą išjungta, kad neužgožtų gyvenamųjų ir komercinių projektų. Įjungus ji rodoma priartinus žemėlapį.</p>
+  </div>
+
+  <div class="skleidziamas" id="panelis-laikotarpis">
+    <h3>Leidimo / prašymo metai</h3>
+    <label><input type="radio" name="laikotarpis" value="" checked>Visi metai</label>
+    <label><input type="radio" name="laikotarpis" value="2026">2026 m.</label>
+    <label><input type="radio" name="laikotarpis" value="2025">2025 m.</label>
+    <label><input type="radio" name="laikotarpis" value="2024">2024 m.</label>
+    <label><input type="radio" name="laikotarpis" value="2023">2023 m.</label>
+    <label><input type="radio" name="laikotarpis" value="2022">2022 m. ir anksčiau</label>
+    <p>Planuojami projektai be leidimo rodomi visada.</p>
+  </div>
+
+  <div class="skleidziamas" id="panelis-filtrai">
+    <h3>Žemėlapio pagrindas</h3>
+    <label><input type="radio" name="pagrindas" value="sviesus" checked>Šviesus</label>
+    <label><input type="radio" name="pagrindas" value="orto">Ortofotografinis</label>
+    <div class="veiksmai">
+      <button type="button" class="antraeilis" id="isvalyti">Išvalyti paiešką ir filtrus</button>
+    </div>
+  </div>
+
+  <div class="skleidziamas" id="panelis-aplink">
+    <h3>Kas planuojama 500 m aplink?</h3>
+    <p>Pasirinkite savo vietą, įveskite adresą paieškoje arba spustelėkite tašką žemėlapyje – parodysime planuojamus, projektuojamus ir leidimus turinčius objektus 500 m spinduliu.</p>
+    <div class="veiksmai">
+      <button type="button" id="mano-vieta">Mano vieta</button>
+      <button type="button" class="antraeilis" id="pasirinkti-zemelapyje">Pasirinkti žemėlapyje</button>
+    </div>
+    <p id="aplink-busena"></p>
+  </div>
 </header>
+
 <div id="zemelapis">
   <div id="map"></div>
   <aside id="panele" aria-hidden="true"><div class="vidus" id="paneles-vidus"></div></aside>
 </div>
+
+<div id="apie-fonas" role="dialog" aria-modal="true" aria-labelledby="apie-antraste">
+  <div id="apie">
+    <button id="apie-uzdaryti" aria-label="Uždaryti">✕</button>
+    <h2 id="apie-antraste">Apie NT Griausmą</h2>
+    <p><strong>Sužinok, kaip keisis tavo Vilnius.</strong> Planuojami, projektuojami ir statomi
+    nekilnojamojo turto bei infrastruktūros objektai viename interaktyviame žemėlapyje.</p>
+    <h3>Kas rodoma</h3>
+    <ul>
+      <li><strong>Planuojami projektai</strong> – vystytojų ir savivaldybės paskelbti projektai, dar be statybos leidimo, vėlesni etapai ir didelių teritorijų konversijos.</li>
+      <li><strong>Parengti projektiniai pasiūlymai</strong> – viešinami projektai iš savivaldybės duomenų.</li>
+      <li><strong>Išduoti statybos leidimai</strong> – nuo 2022 m. Išduotas leidimas dar nereiškia, kad statybos prasidėjo, sustojo ar baigtos: faktinės statybų eigos savivaldybė viešai neskelbia, todėl sluoksniai „Statomas“ ir „Užbaigtas“ kol kas tušti.</li>
+    </ul>
+    <h3>Šaltiniai ir ribos</h3>
+    <p>Duomenys: Vilniaus miesto savivaldybės GIS atviri duomenys. Planuojamų projektų ribos –
+    detaliųjų planų teritorijos, sklypų ribos ar tiltų trasos pagal viešus šaltinius; kiekvieno
+    objekto kortelėje nurodytas ribų šaltinis, vietos tikslumas ir projekto apimties tikslumas.
+    Ribos informacinės, duomenys gali keistis – prieš priimdami sprendimus patikrinkite oficialiuose šaltiniuose.</p>
+    <p>Statytojo duomenų savivaldybė viešai neskelbia, todėl kortelėje rodomas projekto autorius ir vadovas.</p>
+    <h3>Paieška</h3>
+    <p>Ieškoti galima pagal adresą, gatvę, projekto ar komercinį pavadinimą (pvz., „Sakai“),
+    vystytoją ir projekto autorių. Jei objekto nerandama, paieška pasiūlys ieškoti adreso ir
+    parodyti, kas planuojama 500 m aplink jį.</p>
+  </div>
+</div>
+
 <script>
 const map = L.map('map', {preferCanvas: true}).setView([54.69, 25.27], 12);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-  {maxZoom: 19, attribution: '&copy; OpenStreetMap'}).addTo(map);
+const sviesus = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+  {maxZoom: 19, attribution: '&copy; OpenStreetMap &copy; CARTO'}).addTo(map);
+const orto = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  {maxZoom: 19, attribution: 'Esri, Maxar, Earthstar Geographics'});
+document.querySelectorAll('[name="pagrindas"]').forEach(r => r.addEventListener('change', () => {
+  if (r.value === 'orto' && r.checked) { map.removeLayer(sviesus); orto.addTo(map); }
+  if (r.value === 'sviesus' && r.checked) { map.removeLayer(orto); sviesus.addTo(map); }
+}));
 
 const esc = v => String(v ?? '').replace(/[&<>"]/g,
   c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const beDiakr = s => s.toLowerCase().replace(/[ąčęėįšųūž]/g,
+const beDiakr = s => String(s || '').toLowerCase().replace(/[ąčęėįšųūž]/g,
   c => ({ą:'a',č:'c',ę:'e',ė:'e',į:'i',š:'s',ų:'u',ū:'u',ž:'z'}[c]));
+/* Lietuviškas linksniavimas: 1 objektas, 5 objektai, 29 objektai, 405 objektai, 2 481 objektas */
+function objektai(n) {
+  const d = n % 10, s = n % 100;
+  const zodis = (d === 1 && s !== 11) ? 'objektas'
+    : (d >= 2 && d <= 9 && !(s >= 11 && s <= 19)) ? 'objektai' : 'objektų';
+  return `${n.toLocaleString('lt-LT')} ${zodis}`;
+}
 const dataLt = d => {
   if (!d) return null;
   const [m, men, diena] = d.split('-');
   return `${m} m. ${['sausio','vasario','kovo','balandžio','gegužės','birželio',
     'liepos','rugpjūčio','rugsėjo','spalio','lapkričio','gruodžio'][+men - 1]} ${+diena} d.`;
 };
-const adresas = p => [p.GATVE, p.NR].filter(Boolean).join(' ') +
-  (p.GYVENVIETE && p.GYVENVIETE !== 'Vilnius' ? ', ' + p.GYVENVIETE : ', Vilnius');
+const adresas = p => {
+  let a = [p.GATVE, p.NR].filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  a = a.replace(/(,\s*Vilnius)+$/i, ', Vilnius');
+  if (/vilnius/i.test(a)) return a;
+  const miestas = (p.GYVENVIETE && !/vilnius/i.test(p.GYVENVIETE)) ? p.GYVENVIETE : 'Vilnius';
+  return a ? `${a}, ${miestas}` : miestas;
+};
 const ETAPAI = {planuojamas:'Planuojamas projektas (vystytojo paskelbtas, be leidimo)',
   pasiulymai:'Parengti projektiniai pasiūlymai (viešinami)',
   leidimas:'Išduotas statybos leidimas', statomas:'Statomas', uzbaigtas:'Užbaigtas'};
@@ -117,22 +254,46 @@ const SPALVOS = {planuojamas:'#9333ea', pasiulymai:'#e67e22', leidimas:'#2563eb'
   statomas:'#16a34a', uzbaigtas:'#64748b'};
 const KATEGORIJOS = {planuojamas:'Planuojamas projektas (naujas, be leidimo)',
   etapinis:'Vėlesnis etapas (ankstesni etapai jau turi leidimą)',
-  teritorija:'Teritorija / konversija (vieta apytikslė)'};
+  teritorija:'Teritorija / konversija'};
 const KAT_SPALVOS = {planuojamas:'#9333ea', etapinis:'#db2777', teritorija:'#0f766e'};
+/* Komerciniai pavadinimai savivaldybės objektams: žmonės ieško „Sakai“,
+   o bazėje – oficialus statybos projekto pavadinimas pagal adresą. */
+const KOMERCINIAI = {
+  '13-54438': {pavadinimas: 'Sakai – Upės namai', sinonimai: 'sakai saku upes namai jelskio lazdynai darnu'},
+  '13-55611': {pavadinimas: 'Sakai – Miško vilos I', sinonimai: 'sakai saku misko vilos parodu lazdynai darnu'},
+  '13-57013': {pavadinimas: 'Sakai – Miško vilos II', sinonimai: 'sakai saku misko vilos jelskio lazdynai darnu'},
+  '13-56609': {pavadinimas: 'Sakai (K. Jelskio g. 26)', sinonimai: 'sakai saku jelskio lazdynai darnu'}
+};
+const etapas = p => p.ETAPAS || (p.STATUSAS === 'isduotas' ? 'leidimas' : 'pasiulymai');
 const spalva = p => p.SALTINIS === 'vystytojas'
   ? (KAT_SPALVOS[p.KATEGORIJA] || SPALVOS.planuojamas) : SPALVOS[etapas(p)];
 const busenaTekstas = p => p.SALTINIS === 'vystytojas'
-  ? (KATEGORIJOS[p.KATEGORIJA] || ETAPAI.planuojamas) : busena(p);
+  ? (KATEGORIJOS[p.KATEGORIJA] || ETAPAI.planuojamas) : ETAPAI[etapas(p)];
 const busenaKlase = p => p.SALTINIS === 'vystytojas' && p.KATEGORIJA && p.KATEGORIJA !== 'planuojamas'
   ? 'kat-' + p.KATEGORIJA : etapas(p);
-const etapas = p => p.ETAPAS || (p.STATUSAS === 'isduotas' ? 'leidimas' : 'pasiulymai');
-const busena = p => ETAPAI[etapas(p)] || etapas(p);
 const plotas = p => p.Shape_Area
   ? (p.Shape_Area >= 10000
       ? (p.Shape_Area / 10000).toFixed(2).replace('.', ',') + ' ha'
       : p.Shape_Area.toLocaleString('lt-LT') + ' m²') : null;
+const ribosTipas = p => {
+  let t = p.RIBOS_TIPAS || '';
+  t = t.replace(/\s*\((Multi)?Polygon[^)]*\)/gi, '').replace(/,?\s*MultiPolygon/gi, '')
+       .replace(/^kadastrinio sklypo riba$/i, 'Sklypo ribos')
+       .replace(/^sklypas$/i, 'Sklypo ribos')
+       .replace(/^DP riba$/i, 'Detaliojo plano teritorija')
+       .replace(/detaliojo plano galiojimo riba/i, 'Detaliojo plano teritorija')
+       .replace(/rengiamo DP koregavimo preliminari riba/i, 'Rengiamo detaliojo plano teritorija')
+       .replace(/\bDP\b/g, 'detaliojo plano')
+       .replace(/\bbufferis\b/gi, 'juosta');
+  return t || null;
+};
+const vietosTikslumas = p => {
+  if (!p.RIBOS_TIPAS) return p.SALTINIS === 'vystytojas' ? 'Apytikslė – pažymėta tašku' : null;
+  if (/poligono nėra/i.test(p.RIBOS_TIPAS)) return 'Apytikslė – trasa dar neprojektuota';
+  return 'Tiksli pagal pažymėtas ribas';
+};
 
-let visi = [], sluoksniai = {}, pagalId = {};
+let visi = [], sluoksnis = null, pagalId = {}, featurePagalId = {};
 
 function eilute(pavadinimas, reiksme) {
   return reiksme ? `<tr><td>${pavadinimas}</td><td>${esc(reiksme)}</td></tr>` : '';
@@ -140,14 +301,13 @@ function eilute(pavadinimas, reiksme) {
 
 function popupHtml(p) {
   return `<span class="busena ${busenaKlase(p)}">${busenaTekstas(p)}</span><span class="tipas">${esc(TIPAI[p.TIPAS] || '')}</span>
-    <div class="pav">${esc(p.OBJ_PAV)}</div>
+    <div class="pav">${esc(p.KOMERCINIS_PAV || p.OBJ_PAV)}</div>
     <div class="adr">${esc(adresas(p))}</div>
     <table>
       ${eilute('Projekto autorius', p.AUTOR)}
       ${eilute('Leidimo data', dataLt(p.LEIDIMO_DATA))}
-      ${eilute('Leidimo tipas', p.LEIDIMO_TIPAS)}
       ${eilute('Sklypo plotas', plotas(p))}
-      ${eilute('Pažymėtos ribos', p.RIBOS_TIPAS)}
+      ${eilute('Pažymėtos ribos', ribosTipas(p))}
     </table>
     <button onclick="rodytiPanele('${p.ID}')">Daugiau informacijos</button>`;
 }
@@ -160,14 +320,31 @@ function statiniaiHtml(p) {
     sarasas.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
 }
 
+function saltinioTekstas(p) {
+  if (p.SALTINIO_PAVADINIMAS) return p.SALTINIO_PAVADINIMAS;
+  if (!p.HYPERLINK) return null;
+  let domenas = '';
+  try { domenas = new URL(p.HYPERLINK).hostname.replace(/^www\./, ''); } catch (e) {}
+  const zinomi = {
+    'citynow.org': 'Projektas „CityNow“ puslapyje',
+    'vilnius.lt': 'Informacija savivaldybės puslapyje',
+    'vilniausvystymas.lt': 'Informacija Vilniaus vystymo kompanijos puslapyje',
+    'statybunaujienos.lt': 'Straipsnis „Statybų naujienose“',
+    'thecrowdspace.com': 'Projektas „Profitus“ platformoje',
+    'tec.lt': 'Apie projektą „TEC Infrastructure“ puslapyje'
+  };
+  if (zinomi[domenas]) return zinomi[domenas];
+  return p.SALTINIS === 'vystytojas'
+    ? `Projektas vystytojo puslapyje (${domenas})`
+    : 'Projekto dokumentai savivaldybės puslapyje';
+}
+
 function nuorodosHtml(p) {
-  const adresasTekstu = adresas(p);
-  const paieska = encodeURIComponent(`${p.OBJ_PAV} ${adresasTekstu}`);
-  const regia = encodeURIComponent(adresasTekstu);
+  const paieska = encodeURIComponent(`${p.KOMERCINIS_PAV || p.OBJ_PAV} ${adresas(p)}`);
+  const regia = encodeURIComponent(adresas(p));
   let h = '<div class="mygtukai">';
   if (p.HYPERLINK)
-    h += `<a href="${esc(p.HYPERLINK)}" target="_blank" rel="noopener">
-      ${p.SALTINIS === 'vystytojas' ? 'Projektas vystytojo puslapyje' : 'Projekto dokumentai savivaldybės puslapyje'}</a>`;
+    h += `<a href="${esc(p.HYPERLINK)}" target="_blank" rel="noopener">${esc(saltinioTekstas(p))}</a>`;
   if (p.HYPERLINK2)
     h += `<a class="antraeilis" href="${esc(p.HYPERLINK2)}" target="_blank" rel="noopener">Antras šaltinis apie projektą</a>`;
   h += `<a class="antraeilis" target="_blank" rel="noopener"
@@ -187,14 +364,23 @@ window.kopijuotiNuoroda = e => {
   return false;
 };
 
+function atidarytiPanele(html) {
+  document.getElementById('paneles-vidus').innerHTML = html;
+  const panele = document.getElementById('panele');
+  panele.classList.add('atvira');
+  panele.setAttribute('aria-hidden', 'false');
+  panele.scrollTop = 0;
+}
+
 window.rodytiPanele = id => {
-  const irasas = pagalId[id];
-  if (!irasas) return;
-  const p = irasas.feature.properties;
-  document.getElementById('paneles-vidus').innerHTML = `
+  const f = featurePagalId[id];
+  if (!f) return;
+  const p = f.properties;
+  atidarytiPanele(`
     <button id="uzdaryti" onclick="uzdarytiPanele()" aria-label="Uždaryti">✕</button>
     <span class="busena ${busenaKlase(p)}">${busenaTekstas(p)}</span><span class="tipas">${esc(TIPAI[p.TIPAS] || '')}</span>
-    <h2>${esc(p.OBJ_PAV)}</h2>
+    <h2>${esc(p.KOMERCINIS_PAV || p.OBJ_PAV)}</h2>
+    ${p.KOMERCINIS_PAV ? `<div class="komercinis">Oficialus pavadinimas: ${esc(p.OBJ_PAV)}</div>` : ''}
     <div class="adresas">${esc(adresas(p))}</div>
     <h3>Kas vykdo projektą</h3>
     <table class="faktai">
@@ -214,15 +400,18 @@ window.rodytiPanele = id => {
       ${eilute('Prašymo pateikimo data', dataLt(p.PRASYMO_DATA))}
       ${eilute('Pateikta patikrinti', dataLt(p.PATEIK_PAT_DATA))}
     </table>
+    ${etapas(p) === 'leidimas'
+      ? '<p class="pastaba">Leidimas išduotas – tai dar nereiškia, kad statybos prasidėjo. Faktinės statybų eigos savivaldybė viešai neskelbia.</p>' : ''}
     ${statiniaiHtml(p)}
-    <h3>Sklypas</h3>
+    <h3>Sklypas ir ribos</h3>
     <table class="faktai">
       ${eilute('Kadastro numeris', p.KADASTRO_NR)}
       ${eilute('Sklypo plotas', plotas(p))}
-      ${eilute('Pažymėtos ribos', p.RIBOS_TIPAS)}
+      ${eilute('Pažymėtos ribos', ribosTipas(p))}
       ${eilute('Ribų plotas', p.RIBOS_PLOTAS ? String(p.RIBOS_PLOTAS).replace('.', ',') + ' ha' : null)}
+      ${eilute('Vietos tikslumas', vietosTikslumas(p))}
+      ${eilute('Projekto apimties tikslumas', p.RIBOS_TIKSLUMAS)}
       ${eilute('Ribų šaltinis', p.RIBOS_SALTINIS)}
-      ${eilute('Ribų tikslumas', p.RIBOS_TIKSLUMAS)}
       ${eilute('Pastaba', p.PASTABA)}
     </table>
     ${nuorodosHtml(p)}
@@ -230,11 +419,7 @@ window.rodytiPanele = id => {
       ? `Vystytojo paskelbtas planuojamas projektas (${esc(KATEGORIJOS[p.KATEGORIJA] || '')}), statybos leidimo dar gali nebūti. Patikrinta: ${esc(p.PATIKRINTA || '—')}. Ribos informacinės.`
       : `Duomenys: Vilniaus miesto savivaldybės GIS atviri duomenys
       (${p.SALTINIS === 13 ? 'išduotų leidimų' : 'viešinamų projektų'} sluoksnis).
-      Statytojo duomenų savivaldybė viešai neskelbia. Ribos informacinės.`}</p>`;
-  const panele = document.getElementById('panele');
-  panele.classList.add('atvira');
-  panele.setAttribute('aria-hidden', 'false');
-  panele.scrollTop = 0;
+      Statytojo duomenų savivaldybė viešai neskelbia. Ribos informacinės.`}</p>`);
   history.replaceState(null, '', '?objektas=' + encodeURIComponent(id));
 };
 
@@ -245,26 +430,85 @@ window.uzdarytiPanele = () => {
   history.replaceState(null, '', location.pathname);
 };
 
-function braizyti() {
-  const uzklausa = beDiakr(document.getElementById('paieska').value.trim());
+/* Geometrijos pagalbininkai 500 m paieškai ir priartinimui */
+function koordinates(f) {
+  const taskai = [];
+  const rinkti = c => {
+    if (typeof c[0] === 'number') taskai.push([c[1], c[0]]);
+    else c.forEach(rinkti);
+  };
+  if (f.geometry && f.geometry.coordinates) rinkti(f.geometry.coordinates);
+  return taskai;
+}
+function ribos(f) {
+  const t = koordinates(f);
+  return t.length ? L.latLngBounds(t) : null;
+}
+function atstumasM(a, b) {
+  const R = 6371000, rad = Math.PI / 180;
+  const dLat = (b[0] - a[0]) * rad, dLng = (b[1] - a[1]) * rad;
+  const h = Math.sin(dLat / 2) ** 2 +
+    Math.cos(a[0] * rad) * Math.cos(b[0] * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function taskasPoligone(taskas, ziedas) {
+  let viduje = false;
+  for (let i = 0, j = ziedas.length - 1; i < ziedas.length; j = i++) {
+    const xi = ziedas[i][0], yi = ziedas[i][1], xj = ziedas[j][0], yj = ziedas[j][1];
+    if (((yi > taskas[0]) !== (yj > taskas[0])) &&
+        (taskas[1] < (xj - xi) * (taskas[0] - yi) / (yj - yi) + xi)) viduje = !viduje;
+  }
+  return viduje;
+}
+function atstumasIkiObjekto(taskas, f) {
+  const g = f.geometry;
+  if (!g) return Infinity;
+  if (g.type === 'Polygon' && taskasPoligone(taskas, g.coordinates[0])) return 0;
+  if (g.type === 'MultiPolygon' &&
+      g.coordinates.some(pol => taskasPoligone(taskas, pol[0]))) return 0;
+  return Math.min(...koordinates(f).map(t => atstumasM(taskas, t)));
+}
+
+function filtruBusena() {
   const etapai = {}, tipai = {};
   document.querySelectorAll('[data-etapas]').forEach(c => etapai[c.dataset.etapas] = c.checked);
   document.querySelectorAll('[data-tipas]').forEach(c => tipai[c.dataset.tipas] = c.checked);
-  const tinka = f => etapai[etapas(f.properties)] &&
-    tipai[f.properties.TIPAS || 'visuomeninis_kita'] &&
-    (!uzklausa || (f.properties.PAIESKA || '').includes(uzklausa));
-  if (sluoksniai.visi) map.removeLayer(sluoksniai.visi);
+  const laikotarpis = document.querySelector('[name="laikotarpis"]:checked').value;
+  return {etapai, tipai, laikotarpis};
+}
+function tinkaLaikotarpiui(p, laikotarpis) {
+  if (!laikotarpis || p.SALTINIS === 'vystytojas') return true;
+  const data = p.LEIDIMO_DATA || p.PRASYMO_DATA;
+  if (!data) return false;
+  const metai = +data.slice(0, 4);
+  return laikotarpis === '2022' ? metai <= 2022 : metai === +laikotarpis;
+}
+
+function braizyti() {
+  const uzklausa = beDiakr(document.getElementById('paieska').value.trim());
+  const {etapai, tipai, laikotarpis} = filtruBusena();
+  const mastelis = map.getZoom();
+  const tinka = f => {
+    const p = f.properties;
+    if (!etapai[etapas(p)] || !tipai[p.TIPAS || 'visuomeninis_kita']) return false;
+    if (!tinkaLaikotarpiui(p, laikotarpis)) return false;
+    /* Miesto mastelyje infrastruktūros tinklai užgožia vaizdą – rodome priartinus arba ieškant. */
+    if (p.TIPAS === 'infrastruktura' && etapas(p) === 'leidimas' && mastelis < 13 && !uzklausa) return false;
+    return !uzklausa || (p.PAIESKA || '').includes(uzklausa);
+  };
+  if (sluoksnis) map.removeLayer(sluoksnis);
   pagalId = {};
-  sluoksniai.visi = L.geoJSON({type: 'FeatureCollection', features: visi}, {
+  sluoksnis = L.geoJSON({type: 'FeatureCollection', features: visi}, {
     filter: tinka,
     style: f => ({color: spalva(f.properties),
-      weight: f.properties.KATEGORIJA === 'teritorija' || f.properties.TIPAS === 'infrastruktura' ? 3.5 : 2.5, fillOpacity: 0.22,
+      weight: mastelis < 13 ? 1.2 : mastelis < 15 ? 1.8 : 2.4,
+      opacity: 0.75, fillOpacity: 0.12,
       dashArray: etapas(f.properties) !== 'planuojamas' ? null
         : f.properties.KATEGORIJA === 'etapinis' ? '2 5'
         : f.properties.KATEGORIJA === 'teritorija' ? '10 6' : '6 4'}),
     pointToLayer: (f, latlng) => L.circleMarker(latlng,
-      {radius: f.properties.KATEGORIJA === 'teritorija' ? 11 : 8,
-       color: spalva(f.properties), fillOpacity: 0.5}),
+      {radius: f.properties.KATEGORIJA === 'teritorija' ? 9 : 6,
+       color: spalva(f.properties), weight: 1.6, fillOpacity: 0.45}),
     onEachFeature: (f, l) => {
       pagalId[f.properties.ID] = l;
       l.bindPopup(popupHtml(f.properties));
@@ -272,8 +516,7 @@ function braizyti() {
     }
   }).addTo(map);
   const kiek = visi.filter(tinka).length;
-  document.getElementById('info').textContent =
-    `${kiek.toLocaleString('lt-LT')} objektų`;
+  document.getElementById('info').textContent = objektai(kiek);
   return kiek;
 }
 
@@ -291,13 +534,224 @@ function skaiciuoti() {
     el.textContent = '(' + (kiekiai[el.dataset.kiek] || 0).toLocaleString('lt-LT') + ')');
 }
 
+function eitiPrieObjekto(id) {
+  const f = featurePagalId[id];
+  if (!f) return;
+  /* Įjungiame reikiamą etapą/paskirtį, kad objektas būtų matomas. */
+  const p = f.properties;
+  document.querySelector(`[data-etapas="${etapas(p)}"]`).checked = true;
+  document.querySelector(`[data-tipas="${p.TIPAS || 'visuomeninis_kita'}"]`).checked = true;
+  braizyti();
+  const b = ribos(f);
+  if (b) map.fitBounds(b, {maxZoom: 17, padding: [40, 40]});
+  rodytiPanele(id);
+}
+window.eitiPrieObjekto = eitiPrieObjekto;
+
+/* --- Paieška su išskleidžiamu sąrašu --- */
+const paieskosLaukas = document.getElementById('paieska');
+const rezultatuBlokas = document.getElementById('rezultatai');
+let aktyvusRezultatas = -1;
+
+function paieskosRezultatai(uzklausa) {
+  const q = beDiakr(uzklausa.trim());
+  if (q.length < 2) return [];
+  const svoris = f => f.properties.SALTINIS === 'vystytojas' ? 0
+    : etapas(f.properties) === 'pasiulymai' ? 1 : 2;
+  return visi.filter(f => (f.properties.PAIESKA || '').includes(q))
+    .sort((a, b) => svoris(a) - svoris(b) ||
+      (a.properties.KOMERCINIS_PAV || a.properties.OBJ_PAV || '')
+        .localeCompare(b.properties.KOMERCINIS_PAV || b.properties.OBJ_PAV || '', 'lt'))
+    .slice(0, 8);
+}
+
+function rodytiRezultatus() {
+  const uzklausa = paieskosLaukas.value.trim();
+  aktyvusRezultatas = -1;
+  if (uzklausa.length < 2) { rezultatuBlokas.className = ''; rezultatuBlokas.innerHTML = ''; return; }
+  const rez = paieskosRezultatai(uzklausa);
+  let h = rez.map(f => {
+    const p = f.properties;
+    return `<button type="button" data-objektas="${esc(p.ID)}">
+      <div class="r-pav">${esc(p.KOMERCINIS_PAV || p.OBJ_PAV)}</div>
+      <div class="r-sub">${esc(adresas(p))} · ${esc(busenaTekstas(p))}</div></button>`;
+  }).join('');
+  if (!rez.length)
+    h += `<button type="button" data-adresas="1"><div class="r-pav">Objektų nerasta</div>
+      <div class="r-sub">Ieškoti „${esc(uzklausa)}“ kaip adreso ir parodyti, kas planuojama 500 m aplink</div></button>`;
+  else
+    h += `<button type="button" data-adresas="1"><div class="r-adresas">Ieškoti adreso „${esc(uzklausa)}“</div>
+      <div class="r-sub">Parodyti, kas planuojama 500 m aplink šį adresą</div></button>`;
+  rezultatuBlokas.innerHTML = h;
+  rezultatuBlokas.className = 'atviri';
+  rezultatuBlokas.querySelectorAll('[data-objektas]').forEach(b =>
+    b.addEventListener('click', () => { sleptRezultatus(); eitiPrieObjekto(b.dataset.objektas); }));
+  rezultatuBlokas.querySelectorAll('[data-adresas]').forEach(b =>
+    b.addEventListener('click', () => { sleptRezultatus(); ieskotiAdreso(uzklausa); }));
+}
+function sleptRezultatus() { rezultatuBlokas.className = ''; }
+
+let laikmatis;
+paieskosLaukas.addEventListener('input', () => {
+  rodytiRezultatus();
+  clearTimeout(laikmatis);
+  laikmatis = setTimeout(braizyti, 300);
+});
+paieskosLaukas.addEventListener('focus', rodytiRezultatus);
+paieskosLaukas.addEventListener('keydown', e => {
+  const mygtukai = [...rezultatuBlokas.querySelectorAll('button')];
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    e.preventDefault();
+    aktyvusRezultatas = Math.max(0, Math.min(mygtukai.length - 1,
+      aktyvusRezultatas + (e.key === 'ArrowDown' ? 1 : -1)));
+    mygtukai.forEach((b, i) => b.classList.toggle('aktyvus', i === aktyvusRezultatas));
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    const pasirinktas = mygtukai[aktyvusRezultatas] || mygtukai[0];
+    if (pasirinktas) pasirinktas.click();
+  } else if (e.key === 'Escape') sleptRezultatus();
+});
+document.addEventListener('click', e => {
+  if (!e.target.closest('.paieskos-blokas')) sleptRezultatus();
+  if (!e.target.closest('header')) uzdarytiPanelius();
+});
+
+/* --- „Kas planuojama aplink mane“ (500 m) --- */
+let aplinkSluoksnis = null, renkuTaska = false;
+
+function rodytiAplink(taskas, pavadinimas) {
+  if (aplinkSluoksnis) map.removeLayer(aplinkSluoksnis);
+  aplinkSluoksnis = L.layerGroup([
+    L.circle(taskas, {radius: 500, color: '#14213d', weight: 2, dashArray: '6 5', fillOpacity: 0.05}),
+    L.circleMarker(taskas, {radius: 7, color: '#14213d', fillColor: '#fff', fillOpacity: 1, weight: 3})
+  ]).addTo(map);
+  map.setView(taskas, Math.max(map.getZoom(), 15));
+  const rasti = visi
+    .map(f => ({f, atstumas: atstumasIkiObjekto(taskas, f)}))
+    .filter(x => x.atstumas <= 500)
+    .sort((a, b) => a.atstumas - b.atstumas);
+  const grupes = ['planuojamas', 'pasiulymai', 'leidimas'];
+  let h = `<button id="uzdaryti" onclick="uzdarytiPanele()" aria-label="Uždaryti">✕</button>
+    <h2>500 m aplink: ${esc(pavadinimas)}</h2>
+    <div class="adresas">Rasta ${objektai(rasti.length)} (atstumas iki objekto ribų, apytikslis)</div>`;
+  if (!rasti.length) h += '<p>Šiame spindulyje objektų nėra. Pabandykite kitą vietą arba didesnį atstumą žemėlapyje.</p>';
+  for (const grupe of grupes) {
+    const dalis = rasti.filter(x => etapas(x.f.properties) === grupe);
+    if (!dalis.length) continue;
+    h += `<h3>${esc(ETAPAI[grupe])} (${dalis.length})</h3><ul class="aplink-sarasas">` +
+      dalis.map(({f, atstumas}) => {
+        const p = f.properties;
+        return `<li><button type="button" onclick="eitiPrieObjekto('${esc(p.ID)}')">
+          <div class="a-pav">${esc(p.KOMERCINIS_PAV || p.OBJ_PAV)}</div>
+          <div class="a-sub">${esc(adresas(p))} · ${esc(TIPAI[p.TIPAS] || '')} · apie ${Math.round(atstumas)} m</div>
+        </button></li>`;
+      }).join('') + '</ul>';
+  }
+  atidarytiPanele(h);
+  history.replaceState(null, '', location.pathname);
+}
+
+async function ieskotiAdreso(uzklausa) {
+  const busenaEl = document.getElementById('aplink-busena');
+  try {
+    const url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=lt&q=' +
+      encodeURIComponent(uzklausa + ', Vilnius');
+    const atsakymas = await fetch(url, {headers: {'Accept-Language': 'lt'}});
+    const rez = await atsakymas.json();
+    if (!rez.length) {
+      atidarytiPanele(`<button id="uzdaryti" onclick="uzdarytiPanele()" aria-label="Uždaryti">✕</button>
+        <h2>Adreso nerasta</h2><p>„${esc(uzklausa)}“ žemėlapyje neradome. Pabandykite gatvę ir numerį,
+        pvz., „Kazimiero Jelskio g. 5“, arba pasirinkite tašką žemėlapyje mygtuku „Kas planuojama aplink mane?“.</p>`);
+      return;
+    }
+    rodytiAplink([+rez[0].lat, +rez[0].lon], rez[0].display_name.split(',').slice(0, 2).join(','));
+  } catch (e) {
+    if (busenaEl) busenaEl.textContent = 'Adreso paieška nepavyko – patikrinkite ryšį.';
+  }
+}
+
+map.on('click', e => {
+  if (!renkuTaska) return;
+  renkuTaska = false;
+  document.getElementById('aplink-busena').textContent = '';
+  rodytiAplink([e.latlng.lat, e.latlng.lng], 'pasirinktas taškas žemėlapyje');
+});
+
+/* --- Viršutinės juostos paneliai ir Apie --- */
+function uzdarytiPanelius() {
+  document.querySelectorAll('.skleidziamas').forEach(p => p.classList.remove('atviras'));
+  document.querySelectorAll('nav.meniu>button').forEach(b => b.classList.remove('atviras'));
+}
+document.querySelectorAll('[data-panelis]').forEach(b => b.addEventListener('click', () => {
+  const panelis = document.getElementById('panelis-' + b.dataset.panelis);
+  const buvoAtviras = panelis.classList.contains('atviras');
+  uzdarytiPanelius();
+  if (!buvoAtviras) { panelis.classList.add('atviras'); b.classList.add('atviras'); }
+}));
+document.getElementById('aplink-mygtukas').addEventListener('click', () => {
+  const panelis = document.getElementById('panelis-aplink');
+  const buvoAtviras = panelis.classList.contains('atviras');
+  uzdarytiPanelius();
+  if (!buvoAtviras) panelis.classList.add('atviras');
+});
+document.getElementById('mano-vieta').addEventListener('click', () => {
+  const el = document.getElementById('aplink-busena');
+  if (!navigator.geolocation) { el.textContent = 'Naršyklė vietos nenustato.'; return; }
+  el.textContent = 'Nustatoma vieta…';
+  navigator.geolocation.getCurrentPosition(
+    pos => { uzdarytiPanelius(); rodytiAplink([pos.coords.latitude, pos.coords.longitude], 'mano vieta'); },
+    () => { el.textContent = 'Vietos nustatyti nepavyko – pasirinkite tašką žemėlapyje.'; },
+    {timeout: 10000});
+});
+document.getElementById('pasirinkti-zemelapyje').addEventListener('click', () => {
+  renkuTaska = true;
+  uzdarytiPanelius();
+  document.getElementById('info').textContent = 'Spustelėkite tašką žemėlapyje';
+});
+document.getElementById('apie-mygtukas').addEventListener('click', () => {
+  uzdarytiPanelius();
+  document.getElementById('apie-fonas').classList.add('atviras');
+});
+document.getElementById('apie-uzdaryti').addEventListener('click', () =>
+  document.getElementById('apie-fonas').classList.remove('atviras'));
+document.getElementById('apie-fonas').addEventListener('click', e => {
+  if (e.target.id === 'apie-fonas') e.target.classList.remove('atviras');
+});
+document.getElementById('isvalyti').addEventListener('click', () => {
+  paieskosLaukas.value = '';
+  document.querySelectorAll('[data-etapas]').forEach(c => c.checked = !c.disabled);
+  document.querySelectorAll('[data-tipas]').forEach(c => c.checked = c.dataset.tipas !== 'infrastruktura');
+  document.querySelector('[name="laikotarpis"][value=""]').checked = true;
+  if (aplinkSluoksnis) { map.removeLayer(aplinkSluoksnis); aplinkSluoksnis = null; }
+  uzdarytiPanelius();
+  braizyti();
+});
+document.querySelectorAll('[data-etapas],[data-tipas],[name="laikotarpis"]').forEach(c =>
+  c.addEventListener('change', braizyti));
+let paskutinisMastelis = map.getZoom();
+map.on('zoomend', () => {
+  const z = map.getZoom();
+  if ((paskutinisMastelis < 13) !== (z < 13) || (paskutinisMastelis < 15) !== (z < 15)) braizyti();
+  paskutinisMastelis = z;
+});
+
+/* --- Duomenys --- */
 Promise.all([
   fetch('data/projektai.geojson').then(r => r.json()),
   fetch('data/vystytojai.json').then(r => r.ok ? r.json() : {projektai: []})
     .catch(() => ({projektai: []}))
 ]).then(([d, v]) => {
   visi = d.features;
+  for (const f of visi) {
+    const p = f.properties;
+    const komercinis = KOMERCINIAI[p.ID];
+    if (komercinis) {
+      p.KOMERCINIS_PAV = komercinis.pavadinimas;
+      p.PAIESKA = beDiakr(`${komercinis.pavadinimas} ${komercinis.sinonimai} ${p.PAIESKA || ''}`);
+    }
+  }
   for (const pr of (v.projektai || [])) {
+    const sinonimai = (pr.sinonimai || []).join(' ');
     visi.push({type: 'Feature',
       geometry: pr.poligonas || {type: 'Point',
         coordinates: [pr.koordinates[1], pr.koordinates[0]]},
@@ -307,36 +761,19 @@ Promise.all([
         RIBOS_TIPAS: pr.ribos_tipas || null, RIBOS_SALTINIS: pr.ribos_saltinis || null,
         RIBOS_TIKSLUMAS: pr.ribos_tikslumas || null, RIBOS_PLOTAS: pr.ribos_plotas_ha || null,
         HYPERLINK: pr.saltinio_url, HYPERLINK2: pr.saltinio_url_2 || null,
+        SALTINIO_PAVADINIMAS: pr.saltinio_pavadinimas || null,
         PATIKRINTA: pr.patikrinimo_data,
-        ETAPAS: pr.etapas || 'planuojamas', KATEGORIJA: pr.kategorija || 'planuojamas', TIPAS: pr.tipas || 'gyvenamasis',
-        SALTINIS: 'vystytojas',
-        PAIESKA: beDiakr(`${pr.pavadinimas} ${pr.adresas || ''} ${pr.vystytojas || ''}`.toLowerCase())}});
+        ETAPAS: pr.etapas || 'planuojamas', KATEGORIJA: pr.kategorija || 'planuojamas',
+        TIPAS: pr.tipas || 'gyvenamasis', SALTINIS: 'vystytojas',
+        PAIESKA: beDiakr(`${pr.pavadinimas} ${sinonimai} ${pr.adresas || ''} ${pr.vystytojas || ''}`)}});
   }
+  featurePagalId = {};
+  for (const f of visi) featurePagalId[f.properties.ID] = f;
   skaiciuoti();
   braizyti();
   const id = new URLSearchParams(location.search).get('objektas');
-  if (id && pagalId[id]) {
-    const l = pagalId[id];
-    map.fitBounds(l.getBounds ? l.getBounds() : L.latLngBounds([l.getLatLng()]),
-      {maxZoom: 17, padding: [40, 40]});
-    rodytiPanele(id);
-  }
+  if (id && featurePagalId[id]) eitiPrieObjekto(id);
 }).catch(() => document.getElementById('info').textContent = 'Duomenų dar nėra');
-
-let laikmatis;
-document.getElementById('paieska').addEventListener('input', () => {
-  clearTimeout(laikmatis);
-  laikmatis = setTimeout(() => {
-    const kiek = braizyti();
-    const uzklausa = document.getElementById('paieska').value.trim();
-    if (uzklausa && kiek > 0 && kiek <= 30) {
-      const grupes = sluoksniai.visi;
-      if (grupes.getLayers().length) map.fitBounds(grupes.getBounds(), {padding: [30, 30]});
-    }
-  }, 350);
-});
-document.querySelectorAll('[data-etapas],[data-tipas]').forEach(c =>
-  c.addEventListener('change', braizyti));
 </script>
 </body>
 </html>

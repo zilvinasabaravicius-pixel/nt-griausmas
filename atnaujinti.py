@@ -28,6 +28,16 @@ LAUKAI = ("OBJECTID,OBJ_PAV,GATVE,NR,GYVENVIETE,SENIDUOM,PRASYMO_NR,PRASYMO_DATA
           "Shape_Area,HYPERLINK,PROJVAD,AUTOR")
 
 NUO = 2022
+
+# Komerciniai pavadinimai: žmonės ieško „Sakai“, o savivaldybės bazėje –
+# oficialus statybos projekto pavadinimas pagal adresą. Raktas – objekto ID
+# (sluoksnis-OBJECTID), reikšmė – (komercinis pavadinimas, sinonimai paieškai).
+KOMERCINIAI = {
+    "13-54438": ("Sakai – Upės namai", "sakai saku upes namai jelskio lazdynai darnu"),
+    "13-55611": ("Sakai – Miško vilos I", "sakai saku misko vilos parodu lazdynai darnu"),
+    "13-57013": ("Sakai – Miško vilos II", "sakai saku misko vilos jelskio lazdynai darnu"),
+    "13-56609": ("Sakai (K. Jelskio g. 26)", "sakai saku jelskio lazdynai darnu"),
+}
 # Maži privatūs namai žemėlapio nepuošia ir kelia privatumo klausimų.
 MAZI = ("vieno buto", "vienbu", "dviejų butų", "dvibu", "sodo nam",
         "pagalbinio ūkio", "pagalbinės paskirties")
@@ -150,9 +160,19 @@ def parengti(f, saltinis):
     p["TIPAS"] = klasifikuoti(p)
     # Stabilus ID dalijimosi nuorodai ?objektas=
     p["ID"] = f"{saltinis}-{p['OBJECTID']}"
+    # Adresas be dubliuojamo miesto („J. Jasinskio g. 16, Vilnius, Vilnius“).
+    if p.get("GATVE"):
+        p["GATVE"] = re.sub(r"(,\s*Vilnius)+$", "", p["GATVE"]).strip(" ,")
+    # Komercinis pavadinimas ir sinonimai paieškai.
+    komercinis = KOMERCINIAI.get(p["ID"])
+    if komercinis:
+        p["KOMERCINIS_PAV"] = komercinis[0]
     # Paieškos tekstas mažosiomis raidėmis be diakritikų.
     tekstas = " ".join(str(p.get(k) or "") for k in
-                       ("OBJ_PAV", "GATVE", "NR", "AUTOR", "PROJVAD", "KADASTRO_NR"))
+                       ("OBJ_PAV", "KOMERCINIS_PAV", "GATVE", "NR", "GYVENVIETE",
+                        "AUTOR", "PROJVAD", "KADASTRO_NR"))
+    if komercinis:
+        tekstas += " " + komercinis[1]
     p["PAIESKA"] = be_diakritiku(tekstas.lower())
     return f
 
@@ -219,6 +239,17 @@ def esami():
         p = f["properties"]
         p["ETAPAS"] = etapas(p)
         p["TIPAS"] = klasifikuoti(p)
+        if p.get("GATVE"):
+            p["GATVE"] = re.sub(r"(,\s*Vilnius)+$", "", p["GATVE"]).strip(" ,")
+        komercinis = KOMERCINIAI.get(p.get("ID"))
+        if komercinis:
+            p["KOMERCINIS_PAV"] = komercinis[0]
+        tekstas = " ".join(str(p.get(k) or "") for k in
+                           ("OBJ_PAV", "KOMERCINIS_PAV", "GATVE", "NR",
+                            "GYVENVIETE", "AUTOR", "PROJVAD", "KADASTRO_NR"))
+        if komercinis:
+            tekstas += " " + komercinis[1]
+        p["PAIESKA"] = be_diakritiku(tekstas.lower())
     kelias.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")),
                       encoding="utf-8")
     from collections import Counter
