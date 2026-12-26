@@ -1,5 +1,5 @@
 {
- "_pastaba": "Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Žemėlapyje – violetiniai, punktyrine riba. Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais, ne kopijuojamas iš vystytojo puslapio. Stebėjimo planas: vystytoju-stebesena.md",
+ "_pastaba": "Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Trys tipai: planuojamas (violetinis), etapinis – vėlesnis etapas (rožinis), teritorija – konversija/didelė teritorija (mėlynai žalias). Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais. Kandidatų sąrašas: proactivity/vystytoju-kandidatai-2026-12-26.md",
  "_schema": {
   "adresas": "gatvė ir numeris, jei žinomas; kitaip vietovė/rajona",
   "aprasymas": "1-3 sakiniai savais žodžiais: kas planuojama, kiek butų/aukštų, kada žadama pradėti",
@@ -12,7 +12,8 @@
   "poligonas": "GeoJSON Polygon/MultiPolygon geometrija arba null; brėžiamas pagal viešą sklypo ribą (Regia) arba apytiksliai, pažymint aprašyme",
   "saltinio_url": "vystytojo projekto puslapio URL",
   "tipas": "gyvenamasis | komercinis | infrastruktura | visuomeninis_kita",
-  "vystytojas": "įmonės pavadinimas"
+  "vystytojas": "įmonės pavadinimas",
+  "kategorija": "planuojamas | etapinis | teritorija – projekto tipas žemėlapyje: planuojamas (naujas, be leidimo), etapinis (vėlesnis etapas, ankstesni jau turi leidimą/statomi), teritorija (konversija ar didelė teritorija, žymima apytiksliu centru/poligonu)"
  },
  "projektai": [
   {
@@ -514,7 +515,8 @@
    "tipas": "gyvenamasis",
    "aprasymas": "Apie 85 ha naujas rajonas pietų Vilniuje, apie 5 500 būstų per maždaug 10 metų. Žemėlapyje pažymėtos dviejų parengtų ir viešintų detaliųjų planų ribos pagal Vilniaus savivaldybės GIS: 17,57 ha tarp Eišiškių pl., P. Joniko ir Dieveniškių g. (TPD K-VT-13-24-718) ir 41,79 ha tarp Dieveniškių, P. Joniko ir Žiūrų g. (TPD K-VT-13-24-858) – iš viso 59,36 ha. Trečiojo plano koncepcijos (25,67 ha) ribos viešai dar nepaskelbtos, todėl į poligoną neįtrauktos. Pirmųjų etapų statybos planuojamos nuo 2027 m. antros pusės.",
    "saltinio_url": "https://darnugroup.lt/lt/naujiena/maziausiai-milijarda-euru-kainuosiantis-nt-megaprojektas-vilniuje-launagiai-igauna-pagreiti/",
-   "patikrinimo_data": "2026-12-26"
+   "patikrinimo_data": "2026-12-26",
+   "kategorija": "teritorija"
   },
   {
    "id": "kaita-newton-virsilu17",
@@ -531,7 +533,476 @@
    "tipas": "gyvenamasis",
    "aprasymas": "9 aukštų, apie 76 butų namas šalia esamų NewTon bokštų. Detalų planą planuota parengti iki 2026 m. III ketv., statybos leidimą gauti 2027 m. I ketv.",
    "saltinio_url": "https://thecrowdspace.com/platform/profitus/newton-apartments-vilnius/",
-   "patikrinimo_data": "2026-12-25"
+   "patikrinimo_data": "2026-12-25",
+   "kategorija": "etapinis"
+  },
+  {
+   "id": "vvk-autobusu-stotis",
+   "pavadinimas": "Nauja Vilniaus autobusų stotis",
+   "vystytojas": "Vilniaus vystymo kompanija",
+   "adresas": "Sodų g. 22, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.67056,
+    25.28222
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "infrastruktura",
+   "aprasymas": "Nauja autobusų stotis šalia geležinkelio stoties pagal Zaha Hadid Architects „Green Connect“ koncepciją. Projektiniai pasiūlymai viešai pristatomi 2027 m. pavasarį, statybą leidžiantis dokumentas tikimasi 2027 m. vasarą, pabaiga – 2031 m. Vieta apytikslė (dabartinės stoties teritorija).",
+   "saltinio_url": "https://vilnius.lt/naujienos/kaip-atrodys-nauja-vilniaus-autobusu-stotis-ir-jos-aplinka-pristatomos-atnaujintos-projekto-vizualizacijos",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "merko-zalgirio-131",
+   "pavadinimas": "Žalgirio g. 131 kvartalas",
+   "vystytojas": "Merko",
+   "adresas": "Žalgirio g. 131, Šnipiškės, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.704,
+    25.266
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojamas 7 pastatų, 311 butų kvartalas Šnipiškėse. Vystytojas projektą žymi „Planuojama“, pardavimai nepradėti, statybos leidimo savivaldybės duomenyse nėra. Vieta apytikslė.",
+   "saltinio_url": "https://www.merko.lt/merko-bustas/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "vvk-drujos-11",
+   "pavadinimas": "Mokykla-darželis Drujos g. 11",
+   "vystytojas": "Vilniaus vystymo kompanija",
+   "adresas": "Drujos g. 11, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.675,
+    25.315
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "visuomeninis_kita",
+   "aprasymas": "Planuojama mokykla-darželis; 2026 m. numatytas architektūrinis konkursas. Statybos leidimo dar nėra. Vieta apytikslė.",
+   "saltinio_url": "https://www.vilniausvystymas.lt/naujienos/vilniaus-vystymo-kompanijos-2026-uju-planas-desimtys-konkursu-architektams-ir-rangovams/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "vvk-medeinos-27",
+   "pavadinimas": "Medeinos pradinės mokyklos rekonstrukcija",
+   "vystytojas": "Vilniaus vystymo kompanija",
+   "adresas": "Medeinos g. 27, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.728,
+    25.225
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "visuomeninis_kita",
+   "aprasymas": "Medeinos pradinės mokyklos rekonstrukcija ir plėtra: vietų skaičius augs iki 500, plotas padidės daugiau nei dvigubai. Projektavimo sutartis pasirašyta 2026-09-25, įgyvendinimas iki 2029 m. vidurio. Vieta apytikslė.",
+   "saltinio_url": "https://vilnius.lt/naujienos/po-beveik-40-metu-pokyciai-medeinos-pradineje-mokykloje-vietu-skaicius-augs-iki-500-plotas-padides-daugiau-nei-dvigubai",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "vvk-kernaves-tiltas",
+   "pavadinimas": "Kernavės tiltas",
+   "vystytojas": "Vilniaus vystymo kompanija / savivaldybė",
+   "adresas": "Tarp Kernavės g. ir Mečetės g., Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.7015,
+    25.275
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "infrastruktura",
+   "aprasymas": "Planuojamas pėsčiųjų ir dviračių tiltas per Nerį tarp Kernavės ir Mečetės gatvių. 2026 m. – detaliojo plano korekcija, konkursas ir projektavimo pradžia; įgyvendinimas iki 2031 m. Vieta apytikslė.",
+   "saltinio_url": "https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "vvk-antakalnio-zirmunu-tiltas",
+   "pavadinimas": "Antakalnio–Žirmūnų tiltas",
+   "vystytojas": "Vilniaus vystymo kompanija / savivaldybė",
+   "adresas": "Tarp Šiaurės miestelio ir Žolyno g., Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.715,
+    25.307
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "infrastruktura",
+   "aprasymas": "Planuojamas tiltas per Nerį tarp Šiaurės miestelio (Žirmūnai) ir Žolyno g. (Antakalnis). Atlikta priešprojektinė analizė, konkursas planuotas 2026 m., įgyvendinimas iki 2031 m. Vieta labai apytikslė.",
+   "saltinio_url": "https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "realco-juozapaviciaus-13",
+   "pavadinimas": "FLUMEN (Juozapavičiaus 13)",
+   "vystytojas": "Realco",
+   "adresas": "A. Juozapavičiaus g. 13, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.69127,
+    25.28717
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojamas naujas kvartalas miesto centre; architektūrinį konkursą 2025-06-30 laimėjo Aketuri Architektai. Sklype kol kas tik griovimo leidimai, naujos statybos leidimo nėra.",
+   "saltinio_url": "https://realco.lt/en/projects/juozapaviciaus-13",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "darnu-nojai",
+   "pavadinimas": "NOJAI",
+   "vystytojas": "Darnu Group",
+   "adresas": "Juozapo Strumilos g. 15, Salininkai, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.60997,
+    25.24487
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojamas privačių namų kvartalas pietų Vilniuje šalia Salininkų: apie 270 būstų, daugiau nei 26 ha, apie 100 mln. Eur investicijų. Statybų pradžia planuojama 2027 m. I ketv., pardavimai nepradėti. Taškas – adreso vieta, teritorija gerokai didesnė.",
+   "saltinio_url": "https://www.citynow.org/project/nojai",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "hanner-erfurto-15b",
+   "pavadinimas": "Daugiabučiai Erfurto g. 15B",
+   "vystytojas": "Hanner",
+   "adresas": "Erfurto g. 15B, Lazdynai, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.67732,
+    25.20879
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojami 2 daugiabučiai 5 000 m² sklype Lazdynuose. Projektinių pasiūlymų viešinimas vyko iki 2026-10-05, statybos leidimo savivaldybės duomenyse dar nėra.",
+   "saltinio_url": "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/daugiabuciu-paskirties-pastatu-daugiabuciu-paskirties-grupe-erfurto-g-15b-vilniuje-statybos-projekto-projektiniu-pasiulymu-pristatymas",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "citus-manerheimo-23",
+   "pavadinimas": "Projektas Manerheimo g. 23",
+   "vystytojas": "Citus",
+   "adresas": "Manerheimo g. 23, Viršuliškės, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.70478,
+    25.21284
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojamas daugiau nei 100 butų namas su komercinėmis patalpomis; sklypas įsigytas 2026-06-15, rengiamas detalusis planas. Statybos planuojamos 2028-08 – 2029-11.",
+   "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Dar-viena-milijonine-investicija-Vilniuje-CITUS-isigijo-sklypa-ir-ruosia-nauja-projekta/26765",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "eika-vienazindzio",
+   "pavadinimas": "Fabijoniškių projektas (Vienažindžio g.)",
+   "vystytojas": "Eika Group",
+   "adresas": "Vienažindžio g., Fabijoniškės, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.7439,
+    25.22578
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojami 272 butai dviem etapais iki 2029 m.; tikslus numeris ir pavadinimas dar neskelbiami. Vieta apytikslė (gatvės lygis).",
+   "saltinio_url": "https://eikagroup.lt/en/eika-development-will-launch-4-new-housing-projects-in-vilnius-next-year/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "eika-juodkrantes",
+   "pavadinimas": "Pilaitės projektas (Juodkrantės g.)",
+   "vystytojas": "Eika Group",
+   "adresas": "Juodkrantės g., Pilaitė, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.7123,
+    25.17829
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojami 230 butų ir 20 komercinių patalpų dviem etapais, pabaiga – 2030 m. Statybų ir pardavimų pradžia buvo planuota 2026 m. III ketv., todėl leidimo būsena gali būti pasikeitusi. Vieta apytikslė (gatvės lygis).",
+   "saltinio_url": "https://eikagroup.lt/en/eika-development-will-launch-4-new-housing-projects-in-vilnius-next-year/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "hanner-konstitucijos-11",
+   "pavadinimas": "Verslo centras Konstitucijos pr. 11",
+   "vystytojas": "Hanner",
+   "adresas": "Konstitucijos pr. 11, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.69685,
+    25.27499
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "komercinis",
+   "aprasymas": "Senokai planuojamas aukštybinis biurų pastatas (apie 28 aukštai) Konstitucijos prospekte; detaliojo plano rengimo sutartis – dar 2023 m. Projektas vis dar žymimas planuojamu, statybos leidimo nėra.",
+   "saltinio_url": "https://hanner.lt/hanner-planuoja-statyti-dar-viena-dangoraizi-konstitucijos-prospekte/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "omberg-kalnenu-kvartalas",
+   "pavadinimas": "Kalnėnų kvartalas",
+   "vystytojas": "Omberg Group",
+   "adresas": "Juodupio g. 160–174, Kalnėnai, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.6518,
+    25.3661
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "planuojamas",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Planuojamas butų ir kotedžų kvartalas Kalnėnuose; plėtrą ketinama pradėti 2027 m. I ketv. Vystytojas tikslaus adreso neskelbia – vieta apytikslė pagal viešus adresų duomenis (Juodupio g. 160–174).",
+   "saltinio_url": "https://omberg.lt/naujienos/omberg-group-vadove-apie-05-mlrd-ambicija-nuo-busto-svetaines-ploto-iki-nauju-rinku/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "kaita-off-2",
+   "pavadinimas": "Off! II etapas",
+   "vystytojas": "KAITA Group",
+   "adresas": "Smolensko g. 3, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.668163,
+    25.261037
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesnis etapas: I etapas Smolensko g. 5 jau turi statybos leidimą (2023 m.). II etape planuojama 122 vienetai, pabaiga – 2029 m. I ketv.; šiam etapui leidimo savivaldybės duomenyse nėra.",
+   "saltinio_url": "https://www.citynow.org/project/off-ii",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "eriadas-gelezinio-vilko-6-3",
+   "pavadinimas": "Geležinio Vilko 6 – III etapas (co-living)",
+   "vystytojas": "Eriadas",
+   "adresas": "Geležinio Vilko g. 6, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.67133,
+    25.23685
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "komercinis",
+   "aprasymas": "Vėlesnis etapas: I–II etapų administraciniai pastatai leidimą gavo 2025-06-04. III etape planuojami 234 co-living apartamentai; leidimo jam tikėtasi 2025 m. pabaigoje, patvirtinimo savivaldybės duomenyse nėra.",
+   "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Vilniaus-Vilkpedeje-gautas-leidimas-administraciniams-pastatams-kvartalas-pasikeis-neatpazistamai/24572",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "galio-mosso-pletra",
+   "pavadinimas": "MOSSO II–III etapai ir plėtra",
+   "vystytojas": "Galio Group",
+   "adresas": "Burbiškių g. 3, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.6574,
+    25.2534
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesni etapai: I etapas leidimą gavo 2024-12-20. Toliau planuojama plėtra – dar apie 313 butų; projektiniams pasiūlymams pritarta 2026-07-25, statybos leidimo šiai daliai dar nėra.",
+   "saltinio_url": "https://www.citynow.org/project/mosso-planuojama",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "hanner-zirmunu-era-2",
+   "pavadinimas": "Žirmūnų Era II",
+   "vystytojas": "Hanner",
+   "adresas": "Verkių g. 36, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.71283,
+    25.29144
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesnis etapas: I etapas leidimą gavo 2026-03-27. II etape planuojami 247 butai, pardavimai nepradėti, leidimo šiam etapui savivaldybės duomenyse nėra. Vieta apytikslė.",
+   "saltinio_url": "https://www.citynow.org/project/zirmunu-era-ii",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "eika-kalnenu-baltas-lapas-2-4",
+   "pavadinimas": "Kalnėnų Baltas lapas II–IV etapai",
+   "vystytojas": "Eika Group",
+   "adresas": "Moravų g., Kalnėnai, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.65054,
+    25.32659
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesni etapai: I etapas (Moravų g. 9) leidimą jau turi. II–IV etapai (Moravų g. 15, 18/20, 47) dar planuojami. Taškas – kvartalo vieta apytiksliai.",
+   "saltinio_url": "https://eikagroup.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "citus-kadrai-2-3",
+   "pavadinimas": "Kadrai II–III etapai",
+   "vystytojas": "Citus",
+   "adresas": "Grigalaukio g. 51/53, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.73023,
+    25.21371
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesni etapai: I etapas leidimą jau turi. II etapo statybos planuojamos nuo 2027 m. IV ketv., III – nuo 2029 m. II ketv. Vieta apytikslė.",
+   "saltinio_url": "https://citus.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "yit-virs-silu-rytai-2-3",
+   "pavadinimas": "Virš šilų rytai II–III etapai",
+   "vystytojas": "YIT Lietuva",
+   "adresas": "Vito Lingio g. 8, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.70019,
+    25.21881
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesni etapai: ankstesniam etapui leidimas išduotas dar 2023 m. II etapo (96 butai) statybas planuota pradėti 2026 m. lapkritį, todėl leidimo būsena gali būti pasikeitusi. Vieta apytikslė.",
+   "saltinio_url": "https://www.yit.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "yit-sutartines-3",
+   "pavadinimas": "Sutartinės III etapas",
+   "vystytojas": "YIT Lietuva",
+   "adresas": "J. Basanavičiaus g. 28, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.68168,
+    25.26749
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesnis etapas: ankstesni korpusai leidimus jau turi ir gali dengti dalį vėlesnių. III etapas savivaldybės duomenyse atskirai neatsispindi. Vieta apytikslė.",
+   "saltinio_url": "https://www.yit.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "eika-misko-sprintas-3",
+   "pavadinimas": "Miško sprintas III etapas",
+   "vystytojas": "Eika Group",
+   "adresas": "Visorių g. 20, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.73851,
+    25.25093
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "etapinis",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Vėlesnis etapas: I–II etapai jau statomi. III etapas atskiro adreso neturi ir savivaldybės duomenyse atskirai neatsispindi. Vieta apytikslė.",
+   "saltinio_url": "https://eikagroup.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "darnu-zirmunu-konversija",
+   "pavadinimas": "Žirmūnų konversija (buvusi „Vilmos“ teritorija)",
+   "vystytojas": "Darnu Group",
+   "adresas": "Tarp Lakūnų, Žirmūnų ir Kareivių g., Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.7163,
+    25.3021
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "teritorija",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Teritorijos konversija: 2026-11-16 įsigyta apie 11 ha buvusi gamybinė teritorija (8 sklypai) tarp Lakūnų, Žirmūnų ir Kareivių gatvių. Toliau – architektūrinis konkursas ir parengiamasis projektavimas (apie 2 metus), visas kvartalas vystomas per maždaug dešimtmetį. Taškas – teritorijos centras apytiksliai.",
+   "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Darnu-Group-isigijo-11-ha-Zirmunuose-gamybine-teritorija-pakeis-naujas-kvartalas/27714",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "regroup-misko",
+   "pavadinimas": "MIŠKÒ",
+   "vystytojas": "Regroup",
+   "adresas": "Tauragės g. / Skuodo g., Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.615,
+    25.222
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "teritorija",
+   "tipas": "gyvenamasis",
+   "aprasymas": "Sklypų kvartalas pietų Vilniuje prie Raistelių miško: infrastruktūra įrengta, sklypai parduodami, namus statys patys pirkėjai – pastatų projekto ir leidimo nėra. Vieta apytikslė (teritorijos centras).",
+   "saltinio_url": "https://misko.lt/",
+   "patikrinimo_data": "2026-12-26"
+  },
+  {
+   "id": "darnu-verslo-trikampis",
+   "pavadinimas": "Verslo trikampio konversija",
+   "vystytojas": "Darnu Group",
+   "adresas": "J. Jasinskio g. 16E/16F, Vilnius",
+   "miestas": "Vilnius",
+   "koordinates": [
+    54.6879,
+    25.261
+   ],
+   "poligonas": null,
+   "etapas": "planuojamas",
+   "kategorija": "teritorija",
+   "tipas": "komercinis",
+   "aprasymas": "Teritorijos konversija: apie 3 ha prie J. Jasinskio g., architektūrinis konkursas vyko dar 2022 m. Planai 2025 m. nustumti bent dvejus metus, pradžia minėta 2027 m. – projektas gali būti sustabdytas. Vieta apytikslė.",
+   "saltinio_url": "http://www.citynow.org/project/verslo-trikampio-konversija",
+   "patikrinimo_data": "2026-12-26"
   }
  ]
 }
