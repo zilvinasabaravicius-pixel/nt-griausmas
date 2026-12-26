@@ -1,5 +1,5 @@
 {
- "_pastaba": "Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Trys tipai: planuojamas (violetinis), etapinis – vėlesnis etapas (rožinis), teritorija – konversija/didelė teritorija (mėlynai žalias). Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais. Kandidatų sąrašas: proactivity/vystytoju-kandidatai-2026-12-26.md 2026-12-26: projektų ribos (poligonai) pridėtos pagal savivaldybės GIS (DP ribos, NTKR sklypai, pasiūlymų teritorijos) ir OSM tiltų trasas; kiekvieno įrašo ribų šaltinis nurodytas ribos_saltinis lauke. Kernavės tiltas liko tašku – trasos dar nėra. 2026-12-26: projektų ribos (poligonai) pridėtos pagal savivaldybės GIS (DP ribos, NTKR sklypai, pasiūlymų teritorijos) ir OSM tiltų trasas; kiekvieno įrašo ribų šaltinis nurodytas ribos_saltinis lauke. Kernavės tiltas liko tašku – trasos dar nėra.",
+ "_pastaba": "Vystytojų paskelbti planuojami projektai (dar be statybos leidimo arba leidimas nežinomas). Trys tipai: planuojamas (violetinis), etapinis – vėlesnis etapas (rožinis), teritorija – konversija/didelė teritorija (mėlynai žalias). Kiekvieną įrašą prieš įtraukiant patikrina žmogus; aprašymas rašomas savais žodžiais. Kandidatų sąrašas: proactivity/vystytoju-kandidatai-2026-12-26.md 2026-12-26: projektų ribos (poligonai) pridėtos pagal savivaldybės GIS (DP ribos, NTKR sklypai, pasiūlymų teritorijos) ir OSM tiltų trasas; kiekvieno įrašo ribų šaltinis nurodytas ribos_saltinis lauke. Kernavės tiltas liko tašku – trasos dar nėra. 2026-12-26: pridėti sinonimai paieškai, saltinio_pavadinimas ir žmogui suprantami ribos_tipas pavadinimai (be techninių terminų).",
  "_schema": {
   "adresas": "gatvė ir numeris, jei žinomas; kitaip vietovė/rajona",
   "aprasymas": "1-3 sakiniai savais žodžiais: kas planuojama, kiek butų/aukštų, kada žadama pradėti",
@@ -17,7 +17,9 @@
   "ribos_tipas": "kas pažymėta poligonu: DP riba / sklypas / viso projekto sklypas / etapo teritorija / trasos schema ir pan.",
   "ribos_saltinis": "ribų geometrijos šaltinis (GIS sluoksnis, kadastro nr., OSM way ir pan.)",
   "ribos_tikslumas": "ribų tikslumo pastaba",
-  "ribos_plotas_ha": "poligono plotas hektarais, perskaičiuotas iš geometrijos"
+  "ribos_plotas_ha": "poligono plotas hektarais, perskaičiuotas iš geometrijos",
+  "sinonimai": "komerciniai pavadinimai, rajonas, gatvės variantai paieškai (žmonės ieško „Sakai“, bazėje oficialus pavadinimas)",
+  "saltinio_pavadinimas": "nuorodos tekstas, atitinkantis tikslą (pvz. CityNow, o ne „vystytojo puslapis“) "
  },
  "projektai": [
   {
@@ -520,7 +522,17 @@
    "aprasymas": "Apie 85 ha naujas rajonas pietų Vilniuje, apie 5 500 būstų per maždaug 10 metų. Žemėlapyje pažymėtos dviejų parengtų ir viešintų detaliųjų planų ribos pagal Vilniaus savivaldybės GIS: 17,57 ha tarp Eišiškių pl., P. Joniko ir Dieveniškių g. (TPD K-VT-13-24-718) ir 41,79 ha tarp Dieveniškių, P. Joniko ir Žiūrų g. (TPD K-VT-13-24-858) – iš viso 59,36 ha. Trečiojo plano koncepcijos (25,67 ha) ribos viešai dar nepaskelbtos, todėl į poligoną neįtrauktos. Pirmųjų etapų statybos planuojamos nuo 2027 m. antros pusės.",
    "saltinio_url": "https://darnugroup.lt/lt/naujiena/maziausiai-milijarda-euru-kainuosiantis-nt-megaprojektas-vilniuje-launagiai-igauna-pagreiti/",
    "patikrinimo_data": "2026-12-26",
-   "kategorija": "teritorija"
+   "kategorija": "teritorija",
+   "sinonimai": [
+    "Launagiai",
+    "pietų Vilnius",
+    "Eišiškių plentas",
+    "Joniko",
+    "Dieveniškių",
+    "Žiūrų",
+    "naujas rajonas"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (darnugroup.lt)"
   },
   {
    "id": "kaita-newton-virsilu17",
@@ -589,10 +601,17 @@
    "saltinio_url": "https://thecrowdspace.com/platform/profitus/newton-apartments-vilnius/",
    "patikrinimo_data": "2026-12-26",
    "kategorija": "etapinis",
-   "ribos_tipas": "etapo teritorija (rengiamo DP koregavimo preliminari riba Viršilų g. 17)",
+   "ribos_tipas": "Etapo teritorija (Rengiamo detaliojo plano teritorija Viršilų g. 17)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 42/214 „Detalieji planai (rengiami)“ – „Dėl leidimo koreguoti apie 0,2 ha teritorijos prie T. Narbuto gatvės tęsinio detaliojo plano sprendinius“ (DPGATVE Viršilų g., DPADRNR 17; įsakymas 30-1531/24), OBJECTID 4062112",
    "ribos_tikslumas": "tiksli pagal savivaldybės GIS; preliminari DP riba, sprendiniai pateikti vyr. architekto pritarimui",
-   "ribos_plotas_ha": 0.21
+   "ribos_plotas_ha": 0.21,
+   "sinonimai": [
+    "NewTon",
+    "Newton",
+    "Viršilų",
+    "KAITA"
+   ],
+   "saltinio_pavadinimas": "Projektas „Profitus“ platformoje"
   },
   {
    "id": "vvk-autobusu-stotis",
@@ -753,10 +772,16 @@
    "aprasymas": "Nauja autobusų stotis šalia geležinkelio stoties pagal Zaha Hadid Architects „Green Connect“ koncepciją. Projektiniai pasiūlymai viešai pristatomi 2027 m. pavasarį, statybą leidžiantis dokumentas tikimasi 2027 m. vasarą, pabaiga – 2031 m. Žemėlapyje žymima detaliojo plano koncepcijos teritorija – Sodų g. 22 sklypas ir gretima stoties rajono teritorija (apie 9,1 ha).",
    "saltinio_url": "https://vilnius.lt/naujienos/kaip-atrodys-nauja-vilniaus-autobusu-stotis-ir-jos-aplinka-pristatomos-atnaujintos-projekto-vizualizacijos",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "DP riba",
+   "ribos_tipas": "Detaliojo plano teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 28 (detaliųjų planų koncepcijų ribos), OBJECTID 621866: „Sklypo Sodų g. 22 (kad. Nr. 0101/0057:33) ir gretimos teritorijos detalusis planas“, konceptualioji dalis",
    "ribos_tikslumas": "vidutinis – tai DP koncepcijos teritorija (stoties rajonas su gretima teritorija), ne paties terminalo sklypas; terminalas projektuojamas Stoties aikštės vakarinėje dalyje, o dabartinės stoties sklypas vėliau bus plėtojamas privačiai",
-   "ribos_plotas_ha": 9.1218
+   "ribos_plotas_ha": 9.1218,
+   "sinonimai": [
+    "autobusų stotis",
+    "Sodų",
+    "stoties rajonas"
+   ],
+   "saltinio_pavadinimas": "Informacija savivaldybės puslapyje"
   },
   {
    "id": "merko-zalgirio-131",
@@ -805,10 +830,16 @@
    "aprasymas": "Planuojamas 7 pastatų, 311 butų kvartalas Šnipiškėse. Vystytojas projektą žymi „Planuojama“, pardavimai nepradėti, statybos leidimo savivaldybės duomenyse nėra. Žemėlapyje žymima tiksli Žalgirio g. 131 sklypo riba (1,95 ha).",
    "saltinio_url": "https://www.merko.lt/merko-bustas/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR įregistruoti sklypai), OBJECTID 78298, Žalgirio g. 131, kad. Nr. 0101/0022:0078; adresą ir kadastro numerį patvirtina projektinių pasiūlymų viešinimas vilnius.lt",
    "ribos_tikslumas": "aukštas – tikslus adresas ir kadastro numeris iš pasiūlymų viešinimo",
-   "ribos_plotas_ha": 1.9523
+   "ribos_plotas_ha": 1.9523,
+   "sinonimai": [
+    "Žalgirio 131",
+    "Šnipiškės",
+    "Merko kvartalas"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (merko.lt)"
   },
   {
    "id": "vvk-drujos-11",
@@ -957,10 +988,16 @@
    "aprasymas": "Planuojama mokykla-darželis; 2026 m. numatytas architektūrinis konkursas. Statybos leidimo dar nėra. Žemėlapyje žymima tiksli Drujos g. 11 sklypo riba (2,51 ha).",
    "saltinio_url": "https://www.vilniausvystymas.lt/naujienos/vilniaus-vystymo-kompanijos-2026-uju-planas-desimtys-konkursu-architektams-ir-rangovams/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai), OBJECTID 46924, Drujos g. 11, kad. Nr. 0101/0058:0228, visuomeninės paskirties teritorija",
    "ribos_tikslumas": "aukštas – tikslus adresas, visuomeninės paskirties sklypas",
-   "ribos_plotas_ha": 2.5146
+   "ribos_plotas_ha": 2.5146,
+   "sinonimai": [
+    "Drujos mokykla",
+    "mokykla darželis",
+    "Drujos"
+   ],
+   "saltinio_pavadinimas": "Informacija Vilniaus vystymo kompanijos puslapyje"
   },
   {
    "id": "vvk-medeinos-27",
@@ -1057,10 +1094,15 @@
    "aprasymas": "Medeinos pradinės mokyklos rekonstrukcija ir plėtra: vietų skaičius augs iki 500, plotas padidės daugiau nei dvigubai. Projektavimo sutartis pasirašyta 2026-09-25, įgyvendinimas iki 2029 m. vidurio. Žemėlapyje žymima tiksli Medeinos g. 27 mokyklos sklypo riba (1,15 ha).",
    "saltinio_url": "https://vilnius.lt/naujienos/po-beveik-40-metu-pokyciai-medeinos-pradineje-mokykloje-vietu-skaicius-augs-iki-500-plotas-padides-daugiau-nei-dvigubai",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai), OBJECTID 27, Medeinos g. 27, kad. Nr. 0101/0015:0120, visuomeninės paskirties teritorija",
    "ribos_tikslumas": "aukštas – tikslus adresas, esamos mokyklos sklypas",
-   "ribos_plotas_ha": 1.1467
+   "ribos_plotas_ha": 1.1467,
+   "sinonimai": [
+    "Medeinos mokykla",
+    "Pašilaičiai"
+   ],
+   "saltinio_pavadinimas": "Informacija savivaldybės puslapyje"
   },
   {
    "id": "vvk-kernaves-tiltas",
@@ -1079,9 +1121,15 @@
    "aprasymas": "Planuojamas pėsčiųjų ir dviračių tiltas per Nerį tarp Kernavės ir Mečetės gatvių. 2026 m. – detaliojo plano korekcija, konkursas ir projektavimo pradžia; įgyvendinimas iki 2031 m. Tilto trasa dar neprojektuota (rengiama detaliojo plano korekcija ir architektūrinis konkursas), todėl žemėlapyje žymima tik apytikslė vieta tašku.",
    "saltinio_url": "https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "poligono nėra – trasos šaltinio nėra",
+   "ribos_tipas": "Poligono nėra – trasos šaltinio nėra",
    "ribos_saltinis": "Tikrinti šaltiniai: OpenStreetMap (Overpass, 800–900 m spinduliu aplink 54.7015,25.275 ir 54.696,25.275 – planuojamo tilto linijos nėra, tik Šiaudinės g. proposed); Vilniaus savivaldybės GIS Planavimas_ir_statyba_VMSA sluoksniai 42/30/127/13/49/36/56/135/302/309/64/65 – tilto ašies nėra, yra tik teritorijos detaliojo plano koregavimo riba „Neries upės dešiniojo kranto teritorijos prie Baltojo tilto detaliojo plano koregavimas žemės sklype (kadastro Nr. 0101/0032:826)“ (8,72 ha, OBJECTID 4063433), kuri apima visą dešiniojo kranto teritoriją prie Baltojo tilto ir tilto trasos neapibrėžia; savivaldybės pranešimas https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams (2026-03-23) nurodo tik kryptį Šnipiškės–Naujamiestis (Mečetės g. kryptimi), atlikta vietos analizė, rengiama DP korekcija, ruošiamasi konkursui.",
-   "ribos_tikslumas": "Krantų prijungimo taškai viešuose šaltiniuose tiksliai nenurodyti: šiaurėje – Kernavės g. tęsinys/Šnipiškių pieva, pietuose – tik „Mečetės gatvės kryptis“ (pati Mečetės g. OSM baigiasi ties A. Goštauto g. 54.69393,25.26894, gerokai vakariau Kernavės g. ašies), todėl tiesi linija tarp gatvių galų būtų išgalvota ir galimai klaidinga šimtais metrų."
+   "ribos_tikslumas": "Krantų prijungimo taškai viešuose šaltiniuose tiksliai nenurodyti: šiaurėje – Kernavės g. tęsinys/Šnipiškių pieva, pietuose – tik „Mečetės gatvės kryptis“ (pati Mečetės g. OSM baigiasi ties A. Goštauto g. 54.69393,25.26894, gerokai vakariau Kernavės g. ašies), todėl tiesi linija tarp gatvių galų būtų išgalvota ir galimai klaidinga šimtais metrų.",
+   "sinonimai": [
+    "Kernavės tiltas",
+    "Mečetės",
+    "Neries tiltas"
+   ],
+   "saltinio_pavadinimas": "Informacija savivaldybės puslapyje"
   },
   {
    "id": "vvk-antakalnio-zirmunu-tiltas",
@@ -1126,10 +1174,17 @@
    "aprasymas": "Planuojamas tiltas per Nerį tarp Šiaurės miestelio (Žirmūnai) ir Žolyno g. (Antakalnis). Atlikta priešprojektinė analizė, konkursas planuotas 2026 m., įgyvendinimas iki 2031 m. Žemėlapyje tiltas žymimas pagal OpenStreetMap planuojamo tilto trasą tarp Neries g. (Žirmūnai) ir Žolyno g. pusės (Antakalnis), plotis apytikslis (6 m), todėl ribos scheminės.",
    "saltinio_url": "https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "OSM planuojamo tilto trasa (1 atkarpa), bufferis 6 m pločio (plotis apytikslis)",
+   "ribos_tipas": "OSM planuojamo tilto trasa (1 atkarpa), juosta 6 m pločio (plotis apytikslis)",
    "ribos_saltinis": "OpenStreetMap way 1493415029: highway=proposed, bridge=proposed, name=„Planuojamas Antakalnio-Žirmūnų tiltas“, taškai (lat,lon) [54.7129215,25.3099736]–[54.7124574,25.3116767]. Vietą patvirtina Vilniaus savivaldybės GIS sluoksnio 42 detaliojo plano „apie 8,16 ha teritorijos prie Neries gatvės“ preliminari riba (OBJECTID 4063342, įsakymas 30-2859/25, TPS K-VT-13-25-1485; riba lon 25.30592–25.31120, lat 54.70740–54.71608) – vakarinis tilto galas yra šioje teritorijoje, rytinis – Žolyno g. pusėje. Savivaldybės pranešimas: https://vilnius.lt/naujienos/vilnius-planuoja-penkis-naujus-tiltus-per-neri-iki-2031-metu-daugiau-jungciu-pestiesiems-ir-dviratininkams (Šiaurės miestelis–Žolyno g.).",
    "ribos_tikslumas": "Ašis pagal OSM, ne pagal projektą (projektas pirminėje planavimo stadijoje, konkursas planuotas 2026 m.); plotis nežinomas, imta 6 m. Atkarpa dengia tik upės kirtimą (apie 121 m), prieigų takai į poligoną neįtraukti. Dėmesio: vystytojai.json taškas [54.715,25.307] yra apie 340 m į šiaurės vakarus nuo OSM ašies vidurio [54.7127,25.3108].",
-   "ribos_plotas_ha": 0.0724
+   "ribos_plotas_ha": 0.0724,
+   "sinonimai": [
+    "Antakalnio Žirmūnų tiltas",
+    "Šiaurės miestelis",
+    "Žolyno",
+    "Neries tiltas"
+   ],
+   "saltinio_pavadinimas": "Informacija savivaldybės puslapyje"
   },
   {
    "id": "vvk-uzvingio-tiltas",
@@ -1191,10 +1246,17 @@
    "saltinio_url": "https://tec.lt/en/kild-architects-the-new-vilnius-bridge-is-more-than-a-mere-structure-linking-two-riversides/",
    "saltinio_url_2": "https://www.vilniausritmas.lt/p/5-nauji-tiltai-vilniuje-neries-atnaujinimas-2026-rytas-echodas",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "OSM planuojamo tilto trasa (3 atkarpos), bufferis 6 m pločio (plotis apytikslis)",
+   "ribos_tipas": "OSM planuojamo tilto trasa (3 atkarpos), juosta 6 m pločio (plotis apytikslis)",
    "ribos_saltinis": "OpenStreetMap planuojamo tilto trasa: way 1517950977 + 506335759 (bridge=yes) + 506335760, visi highway=proposed, name=„Planuojamas tiltas į Vingio parką“, source žyma – 15min.lt straipsnis (https://www.15min.lt/naujiena/aktualu/lietuva/naujas-vilniaus-tiltas-per-neri-tiesus-kelias-visiems-i-vingio-parka-56-634917). Pastaba: užduotyje nurodytas way 506335758 NĖRA tiltas – tai highway=residential atkarpa ties 54.6768,25.228; tikroji trasa yra gretimi way 1517950977/506335759/506335760. Trasos taškai (lat,lon): [54.6769552,25.2303269]–[54.6772775,25.231077]–[54.6779138,25.2328973]–[54.6780071,25.2343062]. Savivaldybės GIS (Planavimas_ir_statyba_VMSA) sluoksniuose 42/127/13 tilto ašies nėra (127 sl. „Vingio parkas“ poligonas yra šiaurinėje parko dalyje, ne tiltas).",
    "ribos_tikslumas": "Trasa pagal OSM (šaltinis – 2016 m. spauda), ne pagal techninį projektą; laimėjusio 2019 m. konkurso projekto (KILD architects / TEC Infrastructure „Užvingio salos tiltas“) plotis viešai nerastas, kiti konkurso darbai nurodė 8,5–9,1 m, todėl tikrasis plotis gali būti didesnis už čia imtą 6 m. Ašies padėtis apytikslė, galimi dešimčių metrų nuokrypiai nuo projektuojamos.",
-   "ribos_plotas_ha": 0.1719
+   "ribos_plotas_ha": 0.1719,
+   "sinonimai": [
+    "Užvingio tiltas",
+    "Vingio parkas",
+    "Litexpo",
+    "Laisvės prospektas"
+   ],
+   "saltinio_pavadinimas": "Apie projektą „TEC Infrastructure“ puslapyje"
   },
   {
    "id": "realco-juozapaviciaus-13",
@@ -1347,10 +1409,17 @@
    "aprasymas": "Planuojamas naujas kvartalas miesto centre; architektūrinį konkursą 2025-06-30 laimėjo Aketuri Architektai. Sklype kol kas tik griovimo leidimai, naujos statybos leidimo nėra. Žemėlapyje žymima patvirtinto detaliojo plano riba, sutampanti su A. Juozapavičiaus g. 13 sklypu (1,97 ha).",
    "saltinio_url": "https://realco.lt/en/projects/juozapaviciaus-13",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "DP riba",
+   "ribos_tipas": "Detaliojo plano teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 30 (patvirtintų detaliųjų planų galiojimo ribos), OBJECTID 4060629: „Sklypų A. Juozapavičiaus g. 13 ir Žvejų g. 14 detaliojo plano sprendinių koregavimas sklype A. Juozapavičiaus g. 13 (kad. Nr. 0101/0032:666)“; sutampa su NTKR sklypu (sluoksnis 70, OBJECTID 63179)",
    "ribos_tikslumas": "aukštas – patvirtinta DP riba sutampa su sklypu",
-   "ribos_plotas_ha": 1.9727
+   "ribos_plotas_ha": 1.9727,
+   "sinonimai": [
+    "FLUMEN",
+    "Juozapavičiaus 13",
+    "Žvėrynas",
+    "Realco"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (realco.lt)"
   },
   {
    "id": "darnu-nojai",
@@ -1491,10 +1560,17 @@
    "aprasymas": "Planuojamas privačių namų kvartalas pietų Vilniuje šalia Salininkų: apie 270 būstų, daugiau nei 26 ha, apie 100 mln. Eur investicijų. Statybų pradžia planuojama 2027 m. I ketv., pardavimai nepradėti. Žemėlapyje žymima tiksli NOJAI teritorijos – Juozapo Strumilos g. 15 sklypo – riba (26,43 ha).",
    "saltinio_url": "https://www.citynow.org/project/nojai",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai), OBJECTID 23140, Juozapo Strumilos g. 15, kad. Nr. 0101/0083:1772; plotas 26,43 ha sutampa su vystytojo skelbiamais 26,4 ha prie Mechanikų g.",
    "ribos_tikslumas": "aukštas – sklypo plotas tiksliai atitinka skelbiamą projekto teritoriją",
-   "ribos_plotas_ha": 26.4338
+   "ribos_plotas_ha": 26.4338,
+   "sinonimai": [
+    "NOJAI",
+    "Salininkai",
+    "Strumilos",
+    "Darnu"
+   ],
+   "saltinio_pavadinimas": "Projektas „CityNow“ puslapyje"
   },
   {
    "id": "hanner-erfurto-15b",
@@ -1555,10 +1631,16 @@
    "aprasymas": "Planuojami 2 daugiabučiai 5 000 m² sklype Lazdynuose. Projektinių pasiūlymų viešinimas vyko iki 2026-10-05, statybos leidimo savivaldybės duomenyse dar nėra. Žemėlapyje žymima tiksli Erfurto g. 15B sklypo riba (0,50 ha).",
    "saltinio_url": "https://vilnius.lt/savivaldybe/miesto-pletra/numatomu-statiniu-projektavimo-viesumas/daugiabuciu-paskirties-pastatu-daugiabuciu-paskirties-grupe-erfurto-g-15b-vilniuje-statybos-projekto-projektiniu-pasiulymu-pristatymas",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai), OBJECTID 49781, Erfurto g. 15B, kad. Nr. 0101/0051:0328; 0,50 ha sutampa su aprašyme nurodytais 5 000 m²",
    "ribos_tikslumas": "aukštas – tikslus adresas ir plotas sutampa su projektinių pasiūlymų aprašymu",
-   "ribos_plotas_ha": 0.5
+   "ribos_plotas_ha": 0.5,
+   "sinonimai": [
+    "Erfurto 15B",
+    "Lazdynai",
+    "Hanner"
+   ],
+   "saltinio_pavadinimas": "Informacija savivaldybės puslapyje"
   },
   {
    "id": "citus-manerheimo-23",
@@ -1671,10 +1753,16 @@
    "aprasymas": "Planuojamas daugiau nei 100 butų namas su komercinėmis patalpomis; sklypas įsigytas 2026-06-15, rengiamas detalusis planas. Statybos planuojamos 2028-08 – 2029-11. Žemėlapyje žymima rengiamo detaliojo plano teritorija prie Šešuolių ir Manerheimo gatvių (apie 2,5 ha), kurioje yra ir Manerheimo g. 23 sklypas.",
    "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Dar-viena-milijonine-investicija-Vilniuje-CITUS-isigijo-sklypa-ir-ruosia-nauja-projekta/26765",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "DP riba",
+   "ribos_tipas": "Detaliojo plano teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 42 (rengiamų detaliųjų planų preliminarios ribos), OBJECTID 4063901: „apie 2,5 ha teritorijos prie Šešuolių ir K. G. E. Manerheimo gatvių detalusis planas“ (TPD Nr. K-VT-13-26-998), planavimo iniciatorius UAB „Citus“ (vilnius.lt viešinimas)",
    "ribos_tikslumas": "vidutinis-aukštas – preliminari rengiamo DP riba; apima ne tik Manerheimo g. 23 (0,46 ha), bet ir Šešuolių g. 1A, 1B, Manerheimo g. 11, 17, 25 sklypus bei laisvą valstybinę žemę",
-   "ribos_plotas_ha": 2.5208
+   "ribos_plotas_ha": 2.5208,
+   "sinonimai": [
+    "Manerheimo 23",
+    "Viršuliškės",
+    "Citus"
+   ],
+   "saltinio_pavadinimas": "Straipsnis „Statybų naujienose“"
   },
   {
    "id": "eika-vienazindzio",
@@ -1735,10 +1823,17 @@
    "aprasymas": "Planuojami 272 butai dviem etapais iki 2029 m.; projektas „Fabijoniškių MUDU“. Žemėlapyje žymima tiksli Antano Vienažindžio g. 20 sklypo riba (1,66 ha) – projektas „Fabijoniškių MUDU“.",
    "saltinio_url": "https://eikagroup.lt/en/eika-development-will-launch-4-new-housing-projects-in-vilnius-next-year/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai), OBJECTID 28656, Antano Vienažindžio g. 20, kad. Nr. 0101/0100:0289; Eika Homes projektų sąraše „Fabijoniškių MUDU“ nurodytas adresas Antano Vienažindžio g. 20, I etapas 176 butai (iš viso planuota 272, 2 etapai)",
    "ribos_tikslumas": "aukštas – adresą patvirtina vystytojo pardavimų puslapis; gatvėje tėra du adresiniai sklypai (13 ir 20)",
-   "ribos_plotas_ha": 1.6645
+   "ribos_plotas_ha": 1.6645,
+   "sinonimai": [
+    "Vienažindžio",
+    "Fabijoniškės",
+    "MUDU",
+    "Eika"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (eikagroup.lt)"
   },
   {
    "id": "eika-juodkrantes",
@@ -1861,10 +1956,16 @@
    "aprasymas": "Planuojami 230 butų ir 20 komercinių patalpų dviem etapais, pabaiga – 2030 m. Statybų ir pardavimų pradžia buvo planuota 2026 m. III ketv., todėl leidimo būsena gali būti pasikeitusi. Žemėlapyje žymimos projekto sklypų ribos: Juodkrantės g. 2 (I etapas) ir gretimi sklypai Juodkrantės g. 4, M. Mažvydo g. 22 bei Tolminkiemio g. 27 (iš viso 0,86 ha).",
    "saltinio_url": "https://eikagroup.lt/en/eika-development-will-launch-4-new-housing-projects-in-vilnius-next-year/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypas",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 70 (NTKR sklypai): Juodkrantės g. 2 (OBJECTID 7850, kad. Nr. 0101/0167:5100, 0,59 ha – I etapas, projektinių pasiūlymų viešinimas vilnius.lt 2026-10-02, statytojas UAB „Grupės projektas penki“, el. paštas eikadevelopment.lt) ir gretimi Juodkrantės g. 4 (7820), M. Mažvydo g. 22 (42093), Tolminkiemio g. 27 (39737) sklypai, kuriems tas pats užsakovas 2026-09 parengė urbanistinę studiją (bendras 0,27 ha)",
    "ribos_tikslumas": "aukštas I etapui (Juodkrantės g. 2), vidutinis-aukštas II etapui – trys gretimi sklypai priskirti pagal to paties užsakovo urbanistinę studiją",
-   "ribos_plotas_ha": 0.8568
+   "ribos_plotas_ha": 0.8568,
+   "sinonimai": [
+    "Juodkrantės",
+    "Pilaitė",
+    "Eika"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (eikagroup.lt)"
   },
   {
    "id": "hanner-konstitucijos-11",
@@ -1925,10 +2026,17 @@
    "aprasymas": "Senokai planuojamas aukštybinis biurų pastatas (apie 28 aukštai) Konstitucijos prospekte; detaliojo plano rengimo sutartis – dar 2023 m. Projektas vis dar žymimas planuojamu, statybos leidimo nėra. Žemėlapyje žymima patvirtinto detaliojo plano riba, sutampanti su Konstitucijos pr. 11 sklypu (0,52 ha).",
    "saltinio_url": "https://hanner.lt/hanner-planuoja-statyti-dar-viena-dangoraizi-konstitucijos-prospekte/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "DP riba",
+   "ribos_tipas": "Detaliojo plano teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 30 (patvirtintų DP galiojimo ribos), OBJECTID 4062912: „Teritorijos šalia Lvovo g. 38 detaliojo plano sprendinių koregavimas sklype Konstitucijos pr. 11 (kad. Nr. 0101/0032:990)“; sutampa su NTKR sklypu (sluoksnis 70, OBJECTID 20176)",
    "ribos_tikslumas": "aukštas – patvirtinta DP korekcijos riba sutampa su sklypu",
-   "ribos_plotas_ha": 0.5202
+   "ribos_plotas_ha": 0.5202,
+   "sinonimai": [
+    "Konstitucijos 11",
+    "dangoraižis",
+    "Šnipiškės",
+    "Hanner"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (hanner.lt)"
   },
   {
    "id": "omberg-kalnenu-kvartalas",
@@ -2023,10 +2131,17 @@
    "aprasymas": "Planuojamas butų ir kotedžų kvartalas Kalnėnuose; plėtrą ketinama pradėti 2027 m. I ketv. Žemėlapyje žymima projektinių pasiūlymų teritorija Juodupio g. 166, 172 ir 174 (2,35 ha).",
    "saltinio_url": "https://omberg.lt/naujienos/omberg-group-vadove-apie-05-mlrd-ambicija-nuo-busto-svetaines-ploto-iki-nauju-rinku/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "pasiūlymų teritorija",
+   "ribos_tipas": "Projektinių pasiūlymų teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt) Planavimas_ir_statyba_VMSA, sluoksnis 127 (projektiniai pasiūlymai), OBJECTID 4955: „Daugiabučių paskirties pastatų, Vilnius, Juodupio g. 166, Juodupio g. 172, Juodupio g. 174, statybos projektas“ (patikrinta 2026-11-12); teritorija lygi tų trijų NTKR sklypų sumai (0,76+1,12+0,47=2,35 ha). Omberg ryšį remia 2026 m. Rontgen paskola Juodupio g. projektui (MM Development – Omberg grupės įmonė, Kalnėnų kvartalas) ir sutampanti pradžia 2027 m. I ketv.",
    "ribos_tikslumas": "vidutinis-aukštas – pasiūlymų teritorija tiksli, bet GIS įraše statytojas nenurodytas, priskyrimas Omberg pagal adresą, laiką ir finansavimo pranešimus",
-   "ribos_plotas_ha": 2.35
+   "ribos_plotas_ha": 2.35,
+   "sinonimai": [
+    "Kalnėnų kvartalas",
+    "Kalnėnai",
+    "Juodupio",
+    "Omberg"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (omberg.lt)"
   },
   {
    "id": "kaita-off-2",
@@ -2155,10 +2270,16 @@
    "aprasymas": "Vėlesnis etapas: I etapas Smolensko g. 5 jau turi statybos leidimą (2023 m.). II etape planuojama 122 vienetai, pabaiga – 2029 m. I ketv.; šiam etapui leidimo savivaldybės duomenyse nėra. Žemėlapyje pažymėtas viso „Off!“ projekto sklypas Smolensko g. 5 (1,21 ha) pagal NTKR ribą – II etapas (Smolensko g. 3) yra tame pačiame sklype, atskira etapo riba viešai neskelbiama.",
    "saltinio_url": "https://www.citynow.org/project/off-ii",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (I ir II etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (I ir II etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Smolensko g. 5, kad. Nr. 0101/0055:0049, OBJECTID 73358",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 1.21
+   "ribos_plotas_ha": 1.21,
+   "sinonimai": [
+    "Off",
+    "Smolensko",
+    "KAITA"
+   ],
+   "saltinio_pavadinimas": "Projektas „CityNow“ puslapyje"
   },
   {
    "id": "eriadas-gelezinio-vilko-6-3",
@@ -2311,10 +2432,17 @@
    "aprasymas": "Vėlesnis etapas: I–II etapų administraciniai pastatai leidimą gavo 2025-06-04. III etape planuojami 234 co-living apartamentai; leidimo jam tikėtasi 2025 m. pabaigoje, patvirtinimo savivaldybės duomenyse nėra. Žemėlapyje pažymėtas viso Geležinio Vilko g. 6 projekto sklypas (1,35 ha) pagal NTKR ribą – III etapas yra tame pačiame sklype kaip I–II etapai, atskira etapo riba viešai neskelbiama.",
    "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Vilniaus-Vilkpedeje-gautas-leidimas-administraciniams-pastatams-kvartalas-pasikeis-neatpazistamai/24572",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (I–III etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (I–III etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Geležinio Vilko g. 6, kad. Nr. 0101/0052:0428, OBJECTID 18020",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 1.35
+   "ribos_plotas_ha": 1.35,
+   "sinonimai": [
+    "Geležinio Vilko 6",
+    "co-living",
+    "Vilkpėdė",
+    "Eriadas"
+   ],
+   "saltinio_pavadinimas": "Straipsnis „Statybų naujienose“"
   },
   {
    "id": "galio-mosso-pletra",
@@ -2791,10 +2919,16 @@
    "aprasymas": "Vėlesni etapai: I etapas leidimą gavo 2024-12-20. Toliau planuojama plėtra – dar apie 313 butų; projektiniams pasiūlymams pritarta 2026-07-25, statybos leidimo šiai daliai dar nėra. Žemėlapyje pažymėtas viso MOSSO projekto sklypas (4,87 ha, kad. Nr. 0101/0070:81) pagal NTKR ribą – II–III etapų plėtra planuojama tame pačiame sklype kaip I etapas, atskira plėtros riba viešai neskelbiama.",
    "saltinio_url": "https://www.citynow.org/project/mosso-planuojama",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (I etapas ir II–III etapų plėtra tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (I etapas ir II–III etapų plėtra tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – kad. Nr. 0101/0070:0081 (NTKR adresas Bartų g. 54; statybos leidime – Burbiškių g. 3), OBJECTID 6840",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 4.87
+   "ribos_plotas_ha": 4.87,
+   "sinonimai": [
+    "MOSSO",
+    "Burbiškių",
+    "Galio"
+   ],
+   "saltinio_pavadinimas": "Projektas „CityNow“ puslapyje"
   },
   {
    "id": "hanner-zirmunu-era-2",
@@ -2887,10 +3021,16 @@
    "aprasymas": "Vėlesnis etapas: I etapas leidimą gavo 2026-03-27. II etape planuojami 247 butai, pardavimai nepradėti, leidimo šiam etapui savivaldybės duomenyse nėra. Žemėlapyje pažymėtas viso Žirmūnų Eros projekto sklypas Verkių g. 36 (1,56 ha) pagal NTKR ribą – II etapas yra tame pačiame sklype kaip I etapas, atskira etapo riba viešai neskelbiama.",
    "saltinio_url": "https://www.citynow.org/project/zirmunu-era-ii",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (I ir II etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (I ir II etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Verkių g. 36, kad. Nr. 0101/0023:0344, OBJECTID 73005",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 1.56
+   "ribos_plotas_ha": 1.56,
+   "sinonimai": [
+    "Žirmūnų Era",
+    "Verkių",
+    "Hanner"
+   ],
+   "saltinio_pavadinimas": "Projektas „CityNow“ puslapyje"
   },
   {
    "id": "eika-kalnenu-baltas-lapas-2-4",
@@ -3097,10 +3237,17 @@
    "aprasymas": "Vėlesni etapai: I etapas (Moravų g. 9) leidimą jau turi. II–IV etapai (Moravų g. 15, 18/20, 47) dar planuojami. Žemėlapyje pažymėti II–IV etapų sklypai Moravų g. 15, 18, 20 ir 47 (iš viso apie 1,53 ha) pagal NTKR ribas.",
    "saltinio_url": "https://eikagroup.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "vėlesnių etapų sklypai (atskiri II–IV etapų sklypai, MultiPolygon)",
+   "ribos_tipas": "Vėlesnių etapų sklypų ribos (atskiri II–IV etapų sklypai)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Moravų g. 15 (kad. 0101/0073:1023), Moravų g. 18 (kad. 0101/0073:0336), Moravų g. 20 (kad. 0101/0073:1024), Moravų g. 47 (kad. 0101/0073:0002)",
    "ribos_tikslumas": "tikslios kadastrinės sklypų ribos",
-   "ribos_plotas_ha": 1.53
+   "ribos_plotas_ha": 1.53,
+   "sinonimai": [
+    "Baltas lapas",
+    "Kalnėnai",
+    "Moravų",
+    "Eika"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (eikagroup.lt)"
   },
   {
    "id": "citus-kadrai-2-3",
@@ -3219,10 +3366,16 @@
    "aprasymas": "Vėlesni etapai: I etapas leidimą jau turi. II etapo statybos planuojamos nuo 2027 m. IV ketv., III – nuo 2029 m. II ketv. Žemėlapyje pažymėti II–III etapų sklypai Grigalaukio g. 51 ir 53 (iš viso apie 1,06 ha) pagal NTKR ribas.",
    "saltinio_url": "https://citus.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "vėlesnių etapų sklypai (atskiri II–III etapų sklypai, MultiPolygon)",
+   "ribos_tipas": "Vėlesnių etapų sklypų ribos (atskiri II–III etapų sklypai)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Grigalaukio g. 51 (kad. 0101/0015:0347) ir Grigalaukio g. 53 (kad. 0101/0015:0344)",
    "ribos_tikslumas": "tikslios kadastrinės sklypų ribos",
-   "ribos_plotas_ha": 1.06
+   "ribos_plotas_ha": 1.06,
+   "sinonimai": [
+    "Kadrai",
+    "Grigalaukio",
+    "Citus"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (citus.lt)"
   },
   {
    "id": "yit-virs-silu-rytai-2-3",
@@ -3303,10 +3456,16 @@
    "aprasymas": "Vėlesni etapai: ankstesniam etapui leidimas išduotas dar 2023 m. II etapo (96 butai) statybas planuota pradėti 2026 m. lapkritį, todėl leidimo būsena gali būti pasikeitusi. Žemėlapyje pažymėtas viso „Virš šilų rytai“ projekto sklypas Vito Lingio g. 8 (0,74 ha) pagal NTKR ribą – vėlesni etapai yra tame pačiame sklype, atskira etapų riba viešai neskelbiama.",
    "saltinio_url": "https://www.yit.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Vito Lingio g. 8, kad. Nr. 0101/0030:0068, OBJECTID 31087",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 0.74
+   "ribos_plotas_ha": 0.74,
+   "sinonimai": [
+    "Virš šilų rytai",
+    "Lingio",
+    "YIT"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (yit.lt)"
   },
   {
    "id": "yit-sutartines-3",
@@ -3439,10 +3598,16 @@
    "aprasymas": "Vėlesnis etapas: ankstesni korpusai leidimus jau turi ir gali dengti dalį vėlesnių. III etapas savivaldybės duomenyse atskirai neatsispindi. Žemėlapyje pažymėtas viso „Sutartinių“ projekto sklypas J. Basanavičiaus g. 28 (1,14 ha) pagal NTKR ribą – III etapas yra tame pačiame sklype kaip ankstesni korpusai, atskira etapo riba viešai neskelbiama.",
    "saltinio_url": "https://www.yit.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (visi korpusai/etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (visi korpusai/etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – J. Basanavičiaus g. 28, kad. Nr. 0101/0056:0103, OBJECTID 40585",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 1.14
+   "ribos_plotas_ha": 1.14,
+   "sinonimai": [
+    "Sutartinės",
+    "Basanavičiaus",
+    "YIT"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (yit.lt)"
   },
   {
    "id": "eika-misko-sprintas-3",
@@ -3555,10 +3720,16 @@
    "aprasymas": "Vėlesnis etapas: I–II etapai jau statomi. III etapas atskiro adreso neturi ir savivaldybės duomenyse atskirai neatsispindi. Žemėlapyje pažymėtas viso „Miško sprinto“ projekto sklypas Visorių g. 20 (3,15 ha) pagal NTKR ribą – III etapas yra tame pačiame sklype kaip I–II etapai, atskira etapo riba viešai neskelbiama.",
    "saltinio_url": "https://eikagroup.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "viso projekto sklypas (I–III etapai tame pačiame sklype)",
+   "ribos_tipas": "Viso projekto sklypas (I–III etapai tame pačiame sklype)",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (gis.vplanas.lt), sluoksnis 70 „NTKR įregistruoti sklypai“ – Visorių g. 20, kad. Nr. 0101/0008:1304, OBJECTID 37655",
    "ribos_tikslumas": "tiksli kadastrinė sklypo riba",
-   "ribos_plotas_ha": 3.15
+   "ribos_plotas_ha": 3.15,
+   "sinonimai": [
+    "Miško sprintas",
+    "Visorių",
+    "Eika"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (eikagroup.lt)"
   },
   {
    "id": "darnu-zirmunu-konversija",
@@ -3913,10 +4084,18 @@
    "aprasymas": "Teritorijos konversija: 2026-11-16 įsigyta apie 11 ha buvusi gamybinė teritorija (8 sklypai) tarp Lakūnų, Žirmūnų ir Kareivių gatvių. Toliau – architektūrinis konkursas ir parengiamasis projektavimas (apie 2 metus), visas kvartalas vystomas per maždaug dešimtmetį. Žemėlapyje rodomos 8 sklypų ribos: Žirmūnų g. 66A, Lakūnų g. 13, 15, 19, 21, 25 ir 31 bei Kareivių g. 15B (bendras plotas apie 11,0 ha).",
    "saltinio_url": "https://www.statybunaujienos.lt/naujiena/Darnu-Group-isigijo-11-ha-Zirmunuose-gamybine-teritorija-pakeis-naujas-kvartalas/27714",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "sklypų junginys (MultiPolygon iš 8 kadastrinių sklypų ribų)",
+   "ribos_tipas": "Sklypų junginys",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Planavimas_ir_statyba_VMSA/MapServer) sluoksnis 70 (NTKR įregistruoti sklypai): kadastro Nr. 0101/0023:264 (Žirmūnų g. 66A), 267 (Lakūnų g. 21), 265 (Lakūnų g. 25), 268 (Lakūnų g. 15), 266 (Lakūnų g. 31), 270 (Lakūnų g. 13), 273 (Lakūnų g. 19), 271 (Kareivių g. 15B); sluoksnis 30 – šią teritoriją dengiantis DP (reg. Nr. T00056058, patvirtintas 2007-04-04). AB „Vilma“ inicijavo DP koregavimą sklypuose 264 ir 271 (savivaldybės 2025-08-12 įsakymas Nr. 30-2092/25).",
    "ribos_tikslumas": "aukštas riboms; sklypų sąrašas nustatytas pagal sutampančius požymius (8 sklypai, bendras plotas 10,98 ha ≈ skelbiami apie 11 ha, vieta tarp Lakūnų, Žirmūnų ir Kareivių g., AB „Vilma“ inicijuotas planavimas), tačiau viešai paskelbto įsigytų sklypų kadastro sąrašo nėra",
-   "ribos_plotas_ha": 10.98
+   "ribos_plotas_ha": 10.98,
+   "sinonimai": [
+    "Vilmos teritorija",
+    "Žirmūnų konversija",
+    "Lakūnų",
+    "Kareivių",
+    "Darnu"
+   ],
+   "saltinio_pavadinimas": "Straipsnis „Statybų naujienose“"
   },
   {
    "id": "regroup-misko",
@@ -4165,10 +4344,18 @@
    "aprasymas": "Sklypų kvartalas pietų Vilniuje prie Raistelių miško: infrastruktūra įrengta, sklypai parduodami, namus statys patys pirkėjai – pastatų projekto ir leidimo nėra. Žemėlapyje rodoma apie 17,3 ha detaliojo plano teritorija ties Tauragės gatve, kurioje suformuoti Tauragės g. 45 ir 47 namų valdos sklypai.",
    "saltinio_url": "https://misko.lt/",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "detaliojo plano galiojimo riba (Polygon)",
+   "ribos_tipas": "Detaliojo plano teritorija",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Planavimas_ir_statyba_VMSA/MapServer) sluoksnis 30 (patvirtintos DP galiojimo ribos), DP reg. Nr. T00096249, rengėjas UAB „Regroup projektavimas“, patvirtintas 2025-10-08 įsakymu Nr. 30-2580/25; sluoksnis 31 – DP sklypai; sluoksnis 70 – NTKR sklypai Tauragės g. 45/47. Projektas: https://misko.lt/",
    "ribos_tikslumas": "aukštas DP ribai; vidutinis, kad parduodamas MIŠKÒ kvartalas sutampa su visa DP teritorija – į ją patenka ir miško, želdynų, gatvių sklypai bei keli anksčiau buvę sklypai (pvz., Skuodo g. 12, Kretingos g. 24)",
-   "ribos_plotas_ha": 17.27
+   "ribos_plotas_ha": 17.27,
+   "sinonimai": [
+    "MIŠKÒ",
+    "Misko",
+    "Tauragės",
+    "Raistelių miškas",
+    "Regroup"
+   ],
+   "saltinio_pavadinimas": "Projektas vystytojo puslapyje (misko.lt)"
   },
   {
    "id": "darnu-verslo-trikampis",
@@ -4341,10 +4528,17 @@
    "aprasymas": "Teritorijos konversija: apie 3 ha prie J. Jasinskio g., architektūrinis konkursas vyko dar 2022 m. Planai 2025 m. nustumti bent dvejus metus, pradžia minėta 2027 m. – projektas gali būti sustabdytas. Žemėlapyje rodoma J. Jasinskio g. 16 sklypo (apie 3,2 ha) riba tarp A. Goštauto ir J. Jasinskio gatvių.",
    "saltinio_url": "http://www.citynow.org/project/verslo-trikampio-konversija",
    "patikrinimo_data": "2026-12-26",
-   "ribos_tipas": "kadastrinio sklypo riba (Polygon)",
+   "ribos_tipas": "Sklypo ribos",
    "ribos_saltinis": "Vilniaus savivaldybės GIS (https://gis.vplanas.lt/arcgis/rest/services/Interaktyvus_zemelapis2/Planavimas_ir_statyba_VMSA/MapServer) sluoksnis 70 (NTKR sklypai): sklypas J. Jasinskio g. 16, kadastro Nr. 0101/0054:356, plotas 3,176 ha; sluoksnis 31 – UAB „Troja“ sklypo J. Jasinskio g. 16 DP koregavimo sklypas Nr. 1 (31 760 m², ta pati geometrija). Konkurso teritorija: https://www.architektusajunga.lt/konkursai/j-jasinskio-g-16-kviestiniam-konkursui-pateikti-9-darbai/",
    "ribos_tikslumas": "aukštas – vienas kadastrinis sklypas, atitinkantis 2022 m. architektūrinio konkurso teritoriją (5 sklypai, 3,2055 ha, turėję būti sujungti į vieną); pastatai J. Jasinskio g. 16A–16G patenka į šį sklypą",
-   "ribos_plotas_ha": 3.18
+   "ribos_plotas_ha": 3.18,
+   "sinonimai": [
+    "Verslo trikampis",
+    "Jasinskio 16",
+    "Goštauto",
+    "Darnu"
+   ],
+   "saltinio_pavadinimas": "Projektas „CityNow“ puslapyje"
   }
  ]
 }
