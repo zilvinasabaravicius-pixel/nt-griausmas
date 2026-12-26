@@ -212,8 +212,8 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 
 <script>
 const map = L.map('map', {preferCanvas: true}).setView([54.69, 25.27], 12);
-const sviesus = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-  {maxZoom: 19, attribution: '&copy; OpenStreetMap &copy; CARTO'}).addTo(map);
+const sviesus = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {maxZoom: 19, attribution: '&copy; OpenStreetMap'}).addTo(map);
 const orto = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
   {maxZoom: 19, attribution: 'Esri, Maxar, Earthstar Geographics'});
 document.querySelectorAll('[name="pagrindas"]').forEach(r => r.addEventListener('change', () => {
