@@ -110,6 +110,18 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 #pc-reitingas-sarasas .pc-r-sub{color:var(--pilka);font-size:12.5px}
 #pc-reitingas-sarasas .pc-r-eil{display:block;color:#39445a}
 #pc-reitingas .pc-r-ispejimas{font-size:12.5px;color:var(--pilka)}
+#panelis-bpdp{width:min(440px,calc(100vw - 28px));max-height:calc(100vh - 140px);overflow-y:auto}
+.skleidziamas .linija{display:inline-block;width:22px;border-top:3px solid #1e40af;vertical-align:middle}
+.skleidziamas .linija.punktyras{border-top-style:dashed;border-top-color:#c026d3}
+.busena.bp-patvirtintas{background:#1e40af} .busena.bp-rengiamas{background:#c026d3}
+.busena.bp-zona{background:#5b6575}
+#panele details{margin:8px 0} #panele summary{cursor:pointer;font-weight:650;font-size:14px}
+#panele details p{font-size:13.5px;line-height:1.55;color:#39445a}
+.bp-skaiciuokle{background:#f2f6ff;border-radius:12px;padding:12px 14px;margin-top:10px}
+.bp-skaiciuokle label{display:block;font-size:14px;font-weight:650;color:var(--tamsi)}
+.bp-skaiciuokle input{width:100%;padding:9px 11px;border:1px solid #cfd6e2;border-radius:9px;
+  font-size:15px;margin-top:6px;background:#fff}
+.bp-skaiciuokle .rez{font-size:14.5px;line-height:1.6;margin-top:9px;color:#1c2430}
 @media (max-width:720px){
   header{padding:9px 10px 7px}
   .pav-blokas{min-width:0}
@@ -142,6 +154,7 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     <button type="button" data-panelis="laikotarpis">Laikotarpis</button>
     <button type="button" data-panelis="filtrai">Filtrai</button>
     <button type="button" data-panelis="prekyba">Prekybos centrai</button>
+    <button type="button" data-panelis="bpdp">BP / DP</button>
     <button type="button" id="aplink-mygtukas" class="pagrindinis">Kas planuojama aplink mane?</button>
     <button type="button" id="apie-mygtukas">Apie</button>
   </nav>
@@ -219,6 +232,41 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     </div>
   </div>
 
+  <div class="skleidziamas" id="panelis-bpdp">
+    <h3>Bendrasis planas ir detalieji planai</h3>
+    <label><input type="checkbox" id="bpdp-ijungtas"> <strong>Rodyti sluoksnį</strong></label>
+    <div id="bpdp-valdikliai" style="display:none">
+      <h3 style="margin-top:12px">BP funkcinės zonos</h3>
+      <label><input type="checkbox" data-bp-grupe="gyv-mazas" checked> <i style="background:#f0d48a"></i>Gyvenamoji – mažas intensyvumas <span class="kiek" data-bp-kiek="gyv-mazas"></span></label>
+      <label><input type="checkbox" data-bp-grupe="gyv-intensyvus" checked> <i style="background:#e3a75c"></i>Gyvenamoji – intensyvus užstatymas <span class="kiek" data-bp-kiek="gyv-intensyvus"></span></label>
+      <label><input type="checkbox" data-bp-grupe="centrai" checked> <i style="background:#d98a9e"></i>Centrų / mišri <span class="kiek" data-bp-kiek="centrai"></span></label>
+      <label><input type="checkbox" data-bp-grupe="paslaugos" checked> <i style="background:#b39ddb"></i>Paslaugų <span class="kiek" data-bp-kiek="paslaugos"></span></label>
+      <label><input type="checkbox" data-bp-grupe="pramone" checked> <i style="background:#9aa5b1"></i>Pramonės ir sandėliavimo <span class="kiek" data-bp-kiek="pramone"></span></label>
+      <label><input type="checkbox" data-bp-grupe="specializuoti" checked> <i style="background:#7fb3b0"></i>Specializuotų kompleksų / visuomeninė <span class="kiek" data-bp-kiek="specializuoti"></span></label>
+      <label><input type="checkbox" data-bp-grupe="zeldynai" checked> <i style="background:#8fbc7a"></i>Želdynai, miškai, žemės ūkis <span class="kiek" data-bp-kiek="zeldynai"></span></label>
+      <label><input type="checkbox" data-bp-grupe="vandenys" checked> <i style="background:#7fb2d9"></i>Vandenys <span class="kiek" data-bp-kiek="vandenys"></span></label>
+      <label><input type="checkbox" data-bp-grupe="kita" checked> <i style="background:#c9ced6"></i>Infrastruktūros koridoriai ir kita <span class="kiek" data-bp-kiek="kita"></span></label>
+      <h3 style="margin-top:12px">Zonų skaidrumas</h3>
+      <label><input type="radio" name="bp-skaidrumas" value="0.22">Blyški</label>
+      <label><input type="radio" name="bp-skaidrumas" value="0.42" checked>Vidutinė</label>
+      <label><input type="radio" name="bp-skaidrumas" value="0.62">Ryški (virš ortofoto)</label>
+      <h3 style="margin-top:12px">Detaliojo plano ribos</h3>
+      <label><input type="checkbox" id="bp-dp-patv" checked> <span class="linija"></span> Patvirtintos <span class="kiek" data-bp-kiek="dp-patv"></span></label>
+      <label><input type="checkbox" id="bp-dp-reng" checked> <span class="linija punktyras"></span> Rengiamos (preliminarios) <span class="kiek" data-bp-kiek="dp-reng"></span></label>
+      <div class="kpi" id="bp-kpi"></div>
+      <p>Spustelėkite tašką žemėlapyje – parodysime BP zoną su reglamentais, detaliojo
+      plano būseną ir sklypo reglamentus. DP ribos linijomis rodomos priartinus
+      žemėlapį (nuo 13 lygio), rengiamų DP sklypai – tik kortelėje.</p>
+      <p><strong>DP duomenys iki 2026-06.</strong> BP/DP informacija orientacinė, pagal
+      Vilniaus savivaldybės GIS duomenis; zonų ribos vaizde supaprastintos (~5 m).
+      Intensyvumas yra lubos, ne teisė statyti tiek – konkretų sklypą riboja DP
+      reglamentas, specialieji planai, paveldas, saugomos teritorijos ir prisijungimo
+      sąlygos. Prieš priimdami sprendimus patikrinkite galiojančius dokumentus
+      <a href="https://planuojustatau.lt" target="_blank" rel="noopener">planuojustatau.lt</a>,
+      Regia ir savivaldybėje. Tai nėra teisinė konsultacija ar turto vertinimas.</p>
+    </div>
+  </div>
+
   <div class="skleidziamas" id="panelis-aplink">
     <h3>Kas planuojama 500 m aplink?</h3>
     <p>Pasirinkite savo vietą, įveskite adresą paieškoje arba spustelėkite tašką žemėlapyje – parodysime planuojamus, projektuojamus ir leidimus turinčius objektus 500 m spinduliu.</p>
@@ -269,6 +317,20 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     rel="noopener">OpenStreetMap contributors</a>, licencija
     <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL</a>;
     formatai pagal tinklų skelbimus, pavienės klaidos galimos.</p>
+    <h3>Bendrasis planas ir detalieji planai (BP / DP)</h3>
+    <p>Atskiru mygtuku „BP / DP“ įjungiamas Vilniaus bendrojo plano (BP 2021) funkcinių
+    zonų sluoksnis su reglamentais (didžiausias leistinas užstatymo intensyvumas,
+    tankis, aukštis, minimalus sklypas ir kt.) bei detaliųjų planų (DP) ribos:
+    patvirtintos – ištisine linija, rengiamos – punktyru. Spustelėjus tašką kortelė
+    gyva užklausa iš Vilniaus savivaldybės GIS parodo BP zoną, DP būseną (patvirtintas,
+    rengiamas ar nėra), rengėją, įsakymo numerį ir datą, etapą bei sklypo reglamentus,
+    o skaičiuoklė pagal įvestą sklypo plotą įvertina leistiną bendrą ir užstatymo plotą.
+    Tiesioginių nuorodų į DP dokumentus GIS neteikia, todėl kortelėje duodamas įsakymo
+    numeris ir paieška planuojustatau.lt. <strong>DP duomenys iki 2026-06</strong> –
+    vėlesni planai GIS gali dar nebūti matomi. Informacija orientacinė, zonų ribos
+    vaizde supaprastintos (~5 m); tai nėra teisinė konsultacija ar turto vertinimas –
+    galiojančius dokumentus tikrinkite planuojustatau.lt, Regia ir savivaldybėje.
+    Šaltinis: Vilniaus savivaldybės GIS (gis.vplanas.lt); BP dokumentas TPD T00086338.</p>
     <h3>Paieška</h3>
     <p>Ieškoti galima pagal adresą, gatvę, projekto ar komercinį pavadinimą (pvz., „Sakai“),
     vystytoją ir projekto autorių. Jei objekto nerandama, paieška pasiūlys ieškoti adreso ir
@@ -439,6 +501,7 @@ function atidarytiPanele(html) {
 }
 
 window.rodytiPanele = id => {
+  bpAtsauktiKortele();
   const f = featurePagalId[id];
   if (!f) return;
   const p = f.properties;
@@ -578,7 +641,7 @@ function braizyti() {
     onEachFeature: (f, l) => {
       pagalId[f.properties.ID] = l;
       l.bindPopup(popupHtml(f.properties));
-      l.on('click', () => rodytiPanele(f.properties.ID));
+      l.on('click', () => { bpAtsauktiKortele(); rodytiPanele(f.properties.ID); });
     }
   }).addTo(map);
   const kiek = visi.filter(tinka).length;
@@ -686,6 +749,7 @@ document.addEventListener('click', e => {
 let aplinkSluoksnis = null, renkuTaska = false;
 
 function rodytiAplink(taskas, pavadinimas) {
+  bpAtsauktiKortele();
   if (aplinkSluoksnis) map.removeLayer(aplinkSluoksnis);
   aplinkSluoksnis = L.layerGroup([
     L.circle(taskas, {radius: 500, color: '#14213d', weight: 2, dashArray: '6 5', fillOpacity: 0.05}),
@@ -737,10 +801,15 @@ async function ieskotiAdreso(uzklausa) {
 }
 
 map.on('click', e => {
-  if (!renkuTaska) return;
-  renkuTaska = false;
-  document.getElementById('aplink-busena').textContent = '';
-  rodytiAplink([e.latlng.lat, e.latlng.lng], 'pasirinktas taškas žemėlapyje');
+  if (renkuTaska) {
+    renkuTaska = false;
+    document.getElementById('aplink-busena').textContent = '';
+    rodytiAplink([e.latlng.lat, e.latlng.lng], 'pasirinktas taškas žemėlapyje');
+    return;
+  }
+  /* BP kortelė tik įjungus sluoksnį; projekto / centro paspaudimas ją
+     atšaukia (bpAtsauktiKortele), todėl objektas laimi prieš BP. */
+  if (bpSluoksnisIjjungtas()) bpRodytiKortele(e.latlng.lat, e.latlng.lng);
 });
 
 /* --- Prekybos centrai: taškai, aprėptis, white spots --- */
@@ -1012,7 +1081,7 @@ function braizytiPc() {
     if (mastelis >= 15 && PC_RANGAS[c.klase] >= 7)
       zyme.bindTooltip(c.pavadinimas, {permanent: true, direction: 'top',
         offset: [0, -8], className: 'pc-etikete'});
-    zyme.on('click', () => rodytiCentra(c.id));
+    zyme.on('click', () => { bpAtsauktiKortele(); rodytiCentra(c.id); });
     zyme.addTo(pcSluoksnis);
   }
   const cd = matomi.length % 10, cs = matomi.length % 100;
@@ -1045,6 +1114,7 @@ function pcPasirinktiHtml() {
 }
 
 window.rodytiCentra = id => {
+  bpAtsauktiKortele();
   const c = pcDuomenys && pcDuomenys.centrai.find(x => x.id === id);
   if (!c) return;
   const tinklas = pcDuomenys.tinklai[c.tinklas] || {};
@@ -1189,6 +1259,674 @@ map.on('zoomend', () => {
   braizytiPc();
   map.setView(c.koordinates, 15);
   rodytiCentra(id);
+})();
+
+/* --- BP / DP: bendrojo plano zonos ir detaliųjų planų ribos ---
+   Vaizdas – statiniai supaprastinti (~5 m) GeoJSON, kraunami tingiai
+   tik įjungus sluoksnį; kortelė – gyva taško užklausa į Vilniaus
+   savivaldybės GIS (gis.vplanas.lt), GIS neatsakius – iš statinių
+   atributų. Sluoksnis nepriklausomas nuo projektų filtrų. */
+/* BPDP-PURE-START: grynos funkcijos be DOM/Leaflet, tikrinamos Node
+   (bp-dp-test.js); naudoja tik esc() iš viršaus. */
+const BP_ZONOS = {
+  MI_F: 'Miškų ir miškingų teritorijų zona', MI_E_F: 'Ekosistemų apsaugos miškų zona',
+  MI_R_F: 'Rekreacinių miškų zona', MI_A_F: 'Apsauginių miškų zona',
+  MI_U_F: 'Ūkinių miškų zona', ZU_F: 'Žemės ūkio teritorijų zona',
+  ZU_S_F: 'Specializuotų ūkių ir žemės ūkio teritorijų zona',
+  ZU_R_F: 'Rekreacinio naudojimo žemės ūkio teritorija',
+  C_F: 'Konservacinės teritorijos zona', H_F: 'Vandenų zona',
+  U_F: 'Urbanizuota ir numatoma urbanizuoti teritorija',
+  U_GG_F: 'Gyvenamoji zona', U_GG_E_F: 'Ekstensyvaus užstatymo gyvenamoji zona',
+  U_GG_M_F: 'Mažo užstatymo intensyvumo gyvenamoji zona',
+  U_GG_V_F: 'Vidutinio užstatymo intensyvumo gyvenamoji zona',
+  U_GG_I_F: 'Intensyvaus užstatymo gyvenamoji zona',
+  U_GC_F: 'Centrų zona', U_GC_P_F: 'Pagrindinio centro zona',
+  U_GC_R_F: 'Miesto dalies (rajonų) centro zona',
+  U_SB_F: 'Sodininkų bendrijų zona', U_SK_F: 'Specializuotų kompleksų zona',
+  U_PS_F: 'Pramonės ir sandėliavimo zona',
+  U_II_F: 'Inžinerinės infrastruktūros zona',
+  U_IK_F: 'Inžinerinės infrastruktūros koridorių zona',
+  U_BZ_F: 'Bendro naudojimo erdvių, želdynų zona',
+  U_BZ_I_F: 'Intensyviai naudojamų želdynų zona',
+  U_BZ_E_F: 'Ekstensyviai naudojamų želdynų zona',
+  U_KD_F: 'Paslaugų zona', U_VV_F: 'Vandenviečių zona'};
+const BP_GRUPES = [
+  {id: 'gyv-mazas', spalva: '#f0d48a', kodai: ['U_GG_E_F', 'U_GG_M_F', 'U_SB_F']},
+  {id: 'gyv-intensyvus', spalva: '#e3a75c', kodai: ['U_GG_F', 'U_GG_V_F', 'U_GG_I_F']},
+  {id: 'centrai', spalva: '#d98a9e', kodai: ['U_F', 'U_GC_F', 'U_GC_P_F', 'U_GC_R_F']},
+  {id: 'paslaugos', spalva: '#b39ddb', kodai: ['U_KD_F']},
+  {id: 'pramone', spalva: '#9aa5b1', kodai: ['U_PS_F', 'U_II_F']},
+  {id: 'specializuoti', spalva: '#7fb3b0', kodai: ['U_SK_F', 'U_VV_F', 'C_F']},
+  {id: 'zeldynai', spalva: '#8fbc7a',
+   kodai: ['MI_F', 'MI_E_F', 'MI_R_F', 'MI_A_F', 'MI_U_F', 'U_BZ_F', 'U_BZ_I_F',
+           'U_BZ_E_F', 'ZU_F', 'ZU_S_F', 'ZU_R_F']},
+  {id: 'vandenys', spalva: '#7fb2d9', kodai: ['H_F']},
+  {id: 'kita', spalva: '#c9ced6', kodai: ['U_IK_F']}];
+function bpGrupe(kodas) {
+  const g = BP_GRUPES.find(x => x.kodai.includes(kodas));
+  return g ? g.id : 'kita';
+}
+function bpSpalva(kodas) {
+  if (kodas && kodas.startsWith('MI')) return '#5d8f4e'; /* miškas tamsiau */
+  const g = BP_GRUPES.find(x => x.id === bpGrupe(kodas));
+  return g.spalva;
+}
+const bpYra = v => v !== null && v !== undefined && v !== '' &&
+  !(typeof v === 'number' && v === 0);
+function bpSkaicius(v, zenklai = 2) {
+  if (!bpYra(v) || isNaN(+v)) return 'nenustatyta';
+  return (+v).toLocaleString('lt-LT', {maximumFractionDigits: zenklai});
+}
+const bpSuVienetu = (v, vienetas, zenklai = 2) =>
+  bpYra(v) ? bpSkaicius(v, zenklai) + ' ' + vienetas : 'nenustatyta';
+function bpData(v) {
+  /* GIS datos – milisekundės, statiniame faile – ISO data. */
+  if (!v) return null;
+  const iso = typeof v === 'number'
+    ? new Date(v).toISOString().slice(0, 10) : String(v).slice(0, 10);
+  const [m, men, diena] = iso.split('-').map(Number);
+  if (!m || !men || !diena) return null;
+  return `${m} m. ${['sausio', 'vasario', 'kovo', 'balandžio', 'gegužės',
+    'birželio', 'liepos', 'rugpjūčio', 'rugsėjo', 'spalio', 'lapkričio',
+    'gruodžio'][men - 1]} ${diena} d.`;
+}
+const bpLaikas = v => !v ? 0 : typeof v === 'number' ? v : Date.parse(v) || 0;
+function bpRikiuotiDp(sarasas, busena) {
+  const laukas = busena === 'patvirtintas' ? 'TVRDOKDA' : 'RENDOKDA';
+  return [...sarasas].sort((a, b) => bpLaikas(b[laukas]) - bpLaikas(a[laukas]));
+}
+function bpSkaiciuoti(plotas, intensyvumas, tankis) {
+  const p = +plotas;
+  if (!p || p <= 0) return null;
+  return {
+    bendras: bpYra(intensyvumas) ? p * +intensyvumas : null,
+    uzstatymo: bpYra(tankis) ? p * +tankis / 100 : null,
+    aukstai: bpYra(intensyvumas) && bpYra(tankis) && +tankis > 0
+      ? +intensyvumas / (+tankis / 100) : null};
+}
+const BP_GIS = 'https://gis.vplanas.lt/arcgis/rest/services/' +
+  'Interaktyvus_zemelapis2/Planavimas_ir_statyba_VMSA/MapServer';
+function bpGisUrl(sluoksnis, lat, lng, laukai, atstumasM, geometrija) {
+  const q = new URLSearchParams({
+    where: '1=1', geometry: `${lng},${lat}`,
+    geometryType: 'esriGeometryPoint', inSR: '4326',
+    spatialRel: 'esriSpatialRelIntersects', outFields: laukai,
+    returnGeometry: geometrija ? 'true' : 'false', f: 'json'});
+  if (atstumasM) {
+    q.set('distance', String(atstumasM));
+    q.set('units', 'esriSRUnit_Meter');
+  }
+  if (geometrija) q.set('outSR', '4326');
+  return `${BP_GIS}/${sluoksnis}/query?${q}`;
+}
+const DP_DOKTIPAI = {1: 'Specialusis planas', 2: 'Plotų uždarymo planas',
+  3: 'Detalusis planas', 4: 'Rekomendacinis planas', 5: 'Kita schema',
+  6: 'Bendrasis planas', 7: 'Techninis projektas',
+  8: 'Pertvarkymo projektas (DP korektūra)', 88: 'Pertvarkymo projektas (DP korektūra)',
+  9: 'DP korektūra'};
+const DP_SENIDUOM = {0: 'Galioja', 1: 'Negalioja', 2: 'Rengiamas',
+  6: 'Galioja, rengiamas pakeitimas',
+  7: 'Galioja, patikslinta kitais sprendiniais'};
+const SK_NAUDOJIMAS = {g: 'Gyvenamosios teritorijos',
+  g1: 'Vienbučių ir dvibučių gyvenamųjų pastatų statybos',
+  g2: 'Daugiabučių gyvenamųjų pastatų ir bendrabučių statybos',
+  k: 'Komercinės paskirties objektų teritorijos',
+  k1: 'Prekybos, paslaugų ir pramogų objektų statybos',
+  k2: 'Laidojimo paslaugų statinių statybos',
+  k3: 'Degalinių ir autoservisų statinių statybos',
+  p: 'Pramonės ir sandėliavimo objektų teritorijos',
+  p1: 'Pramonės ir sandėliavimo įmonių statybos',
+  p2: 'Sandėliavimo statinių statybos',
+  v: 'Visuomeninės paskirties teritorijos',
+  v1: 'Administracinių pastatų statybos',
+  v3: 'Mokslo, kultūros ir sporto, sveikatos apsaugos statinių statybos',
+  b: 'Bendro naudojimo teritorijos', b2: 'Kapinių',
+  b3: 'Urbanizuotų teritorijų viešųjų erdvių',
+  i: 'Inžinerinės infrastruktūros teritorijos',
+  i1: 'Susisiekimo ir inžinerinių komunikacijų aptarnavimo objektų statybos',
+  i2: 'Susisiekimo ir inžinerinių tinklų koridoriams',
+  r: 'Rekreacinės teritorijos', e: 'Atskirųjų želdynų teritorijos',
+  e1: 'Rekreacinės paskirties želdynai',
+  m: 'Miškų ūkio paskirties žemė', z: 'Žemės ūkio paskirties žemė',
+  z1: 'Mėgėjų sodų žemės sklypai', c: 'Konservacinės paskirties žemė',
+  h: 'Vandens ūkio paskirties žemė', kt: 'Kita paskirtis'};
+function bpDedupeSklypai(sarasas) {
+  const matyti = new Set(), rezultatas = [];
+  for (const p of sarasas) {
+    const raktas = [p.BUSENA, p.PAVADIN, p.NR, p.UZSTSAN, p.UZSTATPR].join('|');
+    if (matyti.has(raktas)) continue;
+    matyti.add(raktas);
+    rezultatas.push(p);
+  }
+  return rezultatas;
+}
+function bpEilute(pavadinimas, reiksme) {
+  return `<tr><td>${pavadinimas}</td><td>${esc(reiksme)}</td></tr>`;
+}
+function bpReglamentaiHtml(p) {
+  if (!p) return '';
+  let h = '<table class="faktai">' +
+    bpEilute('Didžiausias leistinas intensyvumas', bpSkaicius(p.MAX_INTENS)) +
+    bpEilute('Didžiausias leistinas tankis', bpSuVienetu(p.MAX_TANKIS, '%', 0)) +
+    bpEilute('Didžiausias leistinas aukštis', bpSuVienetu(p.MAX_AUK_M, 'm', 0)) +
+    bpEilute('Didžiausias leistinas aukštų skaičius',
+             bpYra(p.MAX_AUK_SK) ? bpSkaicius(p.MAX_AUK_SK, 0) : 'nenustatyta') +
+    (bpYra(p.FON_AUK_SK)
+      ? bpEilute('Vyraujantis („foninis“) aukštų skaičius', bpSkaicius(p.FON_AUK_SK, 0)) : '') +
+    bpEilute('Minimalus sklypas naujai statybai', bpSuVienetu(p.MIN_SKL_PL, 'm²', 0)) +
+    bpEilute('Didžiausias leistinas prekybos objektas',
+             bpSuVienetu(p.MAX_PR_PL, 'm²', 0)) +
+    bpEilute('Įgyvendinimo prioritetas',
+             p.PRIORIT === 1 ? 'Prioritetinė plėtros teritorija'
+             : p.PRIORIT === 2 ? 'Neprioritetinė plėtros teritorija' : 'nenustatyta') +
+    (bpYra(p.MAX_BUT_SK)
+      ? bpEilute('Maksimalus būstų skaičius sklype', bpSkaicius(p.MAX_BUT_SK, 0)) : '') +
+    (bpYra(p.MAX_KDANG)
+      ? bpEilute('Didžiausias nelaidžių dangų kiekis', bpSuVienetu(p.MAX_KDANG, '%', 0)) : '') +
+    (p.NAUD_TIP ? bpEilute('Teritorijos naudojimo tipas', p.NAUD_TIP) : '') +
+    (p.NAUD_BUD ? bpEilute('Žemės naudojimo būdas', p.NAUD_BUD) : '') +
+    (p.UZST_TIP ? bpEilute('Užstatymo tipas', p.UZST_TIP) : '') +
+    (p.INF_PLET_K ? bpEilute('Infrastruktūros plėtros įmokos koeficientas', p.INF_PLET_K) : '') +
+    (p.INF_EKSP_K ? bpEilute('Infrastruktūros eksploatavimo koeficientas', p.INF_EKSP_K) : '') +
+    '</table>';
+  if (p.KITI_R_TXT)
+    h += `<details><summary>Tekstinis reglamentas</summary><p>${esc(p.KITI_R_TXT)}</p></details>`;
+  return h;
+}
+function bpDpHtml(p, busena) {
+  const isakymas = busena === 'patvirtintas' ? p.TVDOKNR : p.RENDOKNR;
+  const isakymoData = bpData(busena === 'patvirtintas' ? p.TVRDOKDA : p.RENDOKDA);
+  const adresasDp = [p.DPGATVE, p.DPADRNR].filter(Boolean).join(' ');
+  let h = `<p><span class="busena bp-${busena}">${
+      busena === 'patvirtintas' ? 'Patvirtintas DP' : 'Rengiamas DP'}</span></p>
+    <p><strong>${esc(p.PAVADIN || 'Pavadinimas nenurodytas')}</strong></p>
+    <table class="faktai">` +
+    bpEilute('Dokumento tipas', DP_DOKTIPAI[p.DOKTIPAS] || 'nenustatyta') +
+    (adresasDp ? bpEilute('Adresas', adresasDp) : '') +
+    bpEilute('Rengėjas', p.RENGEJAS || 'nenustatyta') +
+    bpEilute(busena === 'patvirtintas' ? 'Patvirtinimo įsakymas' : 'Leidimo rengti įsakymas',
+             isakymas ? isakymas + (isakymoData ? ', ' + isakymoData : '') : 'nenustatyta') +
+    (busena === 'rengiamas' && p.TVDOKNR
+      ? bpEilute('Patvirtinimo įsakymas',
+                 p.TVDOKNR + (bpData(p.TVRDOKDA) ? ', ' + bpData(p.TVRDOKDA) : '')) : '') +
+    bpEilute('Etapas', p.ETAPAS || 'nenustatyta') +
+    (p.SENIDUOM !== null && p.SENIDUOM !== undefined && DP_SENIDUOM[p.SENIDUOM]
+      ? bpEilute('Duomenų aktualumas', DP_SENIDUOM[p.SENIDUOM]) : '') +
+    (bpYra(p.REGNR) ? bpEilute('Registro numeris', bpSkaicius(p.REGNR, 0)) : '') +
+    (p.TIKSLAS ? bpEilute('Tikslas', p.TIKSLAS) : '') +
+    '</table>';
+  if (isakymas) {
+    const q = encodeURIComponent(`site:planuojustatau.lt "${isakymas}"`);
+    h += `<p><a target="_blank" rel="noopener"
+      href="https://www.google.com/search?q=${q}">Ieškoti įsakymo ${esc(isakymas)}
+      planuojustatau.lt</a> (tiesioginės nuorodos į dokumentą GIS neteikia)</p>`;
+  }
+  return h;
+}
+function bpSklypasHtml(p) {
+  const aukstai = bpYra(p.AUKSIKI)
+    ? (bpYra(p.AUKSNUO) && +p.AUKSNUO !== +p.AUKSIKI
+        ? `${bpSkaicius(p.AUKSNUO, 0)}–${bpSkaicius(p.AUKSIKI, 0)}`
+        : bpSkaicius(p.AUKSIKI, 0))
+    : 'nenustatyta';
+  return `<p><span class="busena bp-${p.BUSENA}">${
+      p.BUSENA === 'patvirtintas' ? 'Patvirtinto DP sklypas' : 'Rengiamo DP sklypas'}</span></p>
+    ${p.PAVADIN ? `<p><strong>${esc(p.PAVADIN)}</strong></p>` : ''}
+    <table class="faktai">` +
+    (p.NR ? bpEilute('Sklypo numeris', p.NR) : '') +
+    bpEilute('Naudojimo būdas',
+             SK_NAUDOJIMAS[p.PNAUDPOB] || p.PNAUDPOB || 'nenustatyta') +
+    bpEilute('Sklypo plotas', bpSuVienetu(p.PLOTAS, 'm²', 0)) +
+    bpEilute('Aukštų skaičius', aukstai) +
+    bpEilute('Aukštis', bpSuVienetu(p.AUKSSTAT, 'm')) +
+    bpEilute('Užstatymo procentas', bpSuVienetu(p.UZSTATPR, '%')) +
+    bpEilute('Užstatymo intensyvumas', bpSkaicius(p.UZSTSAN)) +
+    '</table>';
+}
+function bpKortelesHtml(d) {
+  const bp = d.bp, artimiausia = d.bpArtimiausia;
+  const koridorius = bp && (bp.FUNKC_ZON === 'U_IK_F' || !bp.FUNKC_ZON);
+  const zona = bp && BP_ZONOS[bp.FUNKC_ZON];
+  let h = `<button id="uzdaryti" onclick="uzdarytiPanele()" aria-label="Uždaryti">✕</button>
+    <span class="busena bp-zona">Bendrasis planas / detalieji planai</span>
+    <h2>${bp ? esc(zona || 'BP zona nenustatyta') : 'BP zona nerasta'}</h2>
+    <div class="adresas">Taškas ${d.lat.toFixed(5).replace('.', ',')},
+      ${d.lng.toFixed(5).replace('.', ',')}${
+      bp && bp.FUNKC_NR ? ' · zonos numeris ' + esc(bp.FUNKC_NR) : ''}${
+      bp && bp.SENIUNIJA ? ' · ' + esc(bp.SENIUNIJA) + ' seniūnija' : ''}</div>`;
+  if (!bp)
+    h += '<p>Šiame taške BP funkcinės zonos nėra – galbūt taškas už Vilniaus ' +
+         'savivaldybės ribos arba zonų „tarpe“. Žemiau – DP informacija, jei yra.</p>';
+  else if (koridorius) {
+    h += `<p>Taškas patenka į ${bp.FUNKC_ZON === 'U_IK_F'
+        ? '<strong>inžinerinės infrastruktūros koridorių</strong> (gatvė ar tinklų ' +
+          'koridorius), kuriam BP skaitinių reglamentų nenustato'
+        : '<strong>teritoriją be BP zonos kodo</strong> („tarpą“)'}. ` +
+      (artimiausia
+        ? `Artimiausia zona už ~${Math.round(d.bpAtstumasM)} m: <strong>${
+            esc(BP_ZONOS[artimiausia.FUNKC_ZON] || artimiausia.FUNKC_ZON || '')}</strong>${
+            artimiausia.FUNKC_NR ? ' (' + esc(artimiausia.FUNKC_NR) + ')' : ''} – ` +
+          'jos reglamentai žemiau, bet jie taikomi gretimai teritorijai, ne pačiam koridoriui.</p>' +
+          bpReglamentaiHtml(artimiausia)
+        : 'Artimiausios zonos 150 m spinduliu rasti nepavyko – spustelėkite tašką ' +
+          'šalia gatvės, sklypo viduje.</p>');
+  } else h += bpReglamentaiHtml(bp);
+
+  /* Skaičiuoklė pagal BP (koridoriuje – artimiausios zonos), kitaip DP sklypą. */
+  const skaiciavimoSaltinis = (!koridorius && bp && bpYra(bp.MAX_INTENS)) ? bp
+    : (artimiausia && bpYra(artimiausia.MAX_INTENS)) ? artimiausia : null;
+  const sklypoIntens = (d.sklypai || []).find(x => bpYra(x.UZSTSAN));
+  const intens = skaiciavimoSaltinis ? skaiciavimoSaltinis.MAX_INTENS
+    : sklypoIntens ? sklypoIntens.UZSTSAN : null;
+  const tankis = skaiciavimoSaltinis ? skaiciavimoSaltinis.MAX_TANKIS
+    : sklypoIntens ? sklypoIntens.UZSTATPR : null;
+  if (bpYra(intens) || bpYra(tankis)) {
+    h += `<h3>Skaičiuoklė${koridorius && skaiciavimoSaltinis
+        ? ' (pagal artimiausią zoną)' : skaiciavimoSaltinis ? ' (pagal BP)'
+        : ' (pagal DP sklypo reglamentą)'}</h3>
+      <div class="bp-skaiciuokle">
+        <label for="bp-plotas">Sklypo plotas (m²)</label>
+        <input id="bp-plotas" type="number" min="1" step="any" inputmode="decimal"
+          placeholder="pvz., 1000" data-bp-intens="${bpYra(intens) ? +intens : ''}"
+          data-bp-tankis="${bpYra(tankis) ? +tankis : ''}"
+          data-bp-aukstai="${skaiciavimoSaltinis && bpYra(skaiciavimoSaltinis.MAX_AUK_SK)
+            ? +skaiciavimoSaltinis.MAX_AUK_SK : ''}">
+        <div class="rez" id="bp-skaiciuokles-rez">Įveskite plotą – parodysime
+          orientacinį leistiną bendrą ir užstatymo plotą.</div>
+      </div>`;
+  }
+
+  const patv = d.dpPatvirtinti || [], reng = d.dpRengiami || [];
+  h += '<h3>Detalusis planas</h3>';
+  if (!patv.length && !reng.length)
+    h += '<p>Šiam taškui detaliojo plano GIS duomenyse nėra (nei patvirtinto, ' +
+         'nei rengiamo). <strong>DP duomenys iki 2026-06</strong> – vėliau pradėti ' +
+         'planai gali dar nebūti matomi; tikrinkite planuojustatau.lt.</p>';
+  else {
+    h += `<p>Būsena: <strong>${patv.length && reng.length
+        ? 'galioja patvirtintas DP ir rengiamas naujas / korektūra'
+        : patv.length ? 'patvirtintas DP galioja' : 'DP rengiamas'}</strong>.
+        DP duomenys iki 2026-06.</p>`;
+    h += patv.map(p => bpDpHtml(p, 'patvirtintas')).join('');
+    h += reng.map(p => bpDpHtml(p, 'rengiamas')).join('');
+  }
+  if ((d.sklypai || []).length)
+    h += '<h3>Sklypo reglamentai</h3>' + d.sklypai.map(bpSklypasHtml).join('');
+  else if (patv.length || reng.length)
+    h += '<p class="pastaba">Sklypo reglamentų šiame taške GIS nėra – DP riba yra, ' +
+         'bet sklypas dar nesuformuotas arba reglamentas neįvestas.</p>';
+
+  h += `<div class="mygtukai">
+    <a target="_blank" rel="noopener"
+      href="https://vilnius.lt/savivaldybe/miesto-pletra/vilniaus-miesto-bendrasis-planas">
+      Vilniaus bendrasis planas (vilnius.lt, TPD T00086338)</a>
+    <a class="antraeilis" target="_blank" rel="noopener"
+      href="https://planuojustatau.lt">Planai planuojustatau.lt</a>
+    <a class="antraeilis" target="_blank" rel="noopener"
+      href="https://www.regia.lt">Sklypas Regia žemėlapyje</a>
+    <a class="antraeilis" href="#" onclick="return bpAplink(event, ${d.lat}, ${d.lng})">
+      Kas planuojama 500 m aplink šį tašką</a>
+    <a class="antraeilis" href="?bp=${d.lat.toFixed(5)},${d.lng.toFixed(5)}"
+      onclick="return kopijuotiNuoroda(event)">Kopijuoti nuorodą į šį tašką</a>
+  </div>
+  <p class="pastaba">${d.saltinis === 'statinis'
+      ? 'Savivaldybės GIS šiuo metu neatsako – kortelė iš statinių žemėlapio duomenų ' +
+        '(ribos supaprastintos ~5 m, sklypo reglamentų nėra). '
+      : d.dalinis
+        ? 'Dalis GIS užklausų nepavyko – informacija gali būti nepilna. ' : ''}
+    BP/DP informacija orientacinė, pagal Vilniaus savivaldybės GIS duomenis
+    (DP duomenys iki 2026-06). Intensyvumas yra lubos, ne teisė statyti tiek –
+    konkretų sklypą riboja DP reglamentas, specialieji planai, paveldas, saugomos
+    teritorijos ir prisijungimo sąlygos. Prieš priimdami sprendimus patikrinkite
+    galiojančius dokumentus planuojustatau.lt, Regia ir savivaldybėje. Tai nėra
+    teisinė konsultacija ar turto vertinimas.</p>`;
+  return h;
+}
+/* BPDP-PURE-END */
+
+map.createPane('bpZonos'); map.getPane('bpZonos').style.zIndex = 320;
+map.createPane('dpRibos'); map.getPane('dpRibos').style.zIndex = 370;
+let bpZonuDuomenys = null, dpRibuDuomenys = null, bpKrovimoPromise = null,
+    bpSluoksnis = L.layerGroup(), bpZyme = null, bpUzklausosNr = 0;
+
+function bpSluoksnisIjjungtas() {
+  return document.getElementById('bpdp-ijungtas').checked;
+}
+function bpAtsauktiKortele() { bpUzklausosNr++; }
+window.bpAplink = (e, lat, lng) => {
+  e.preventDefault();
+  rodytiAplink([lat, lng], 'pasirinktas BP / DP taškas');
+  return false;
+};
+
+function ikeltiBpDp() {
+  if (bpZonuDuomenys) return Promise.resolve();
+  if (bpKrovimoPromise) return bpKrovimoPromise;
+  bpKrovimoPromise = ikeltiBpDpVidus();
+  return bpKrovimoPromise;
+}
+async function ikeltiBpDpVidus() {
+  const kpi = document.getElementById('bp-kpi');
+  kpi.textContent = 'Kraunamos BP zonos ir DP ribos…';
+  try {
+    const [bp, dp] = await Promise.all([
+      fetch('data/bp-zonos.geojson').then(r => {
+        if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch('data/dp-ribos.geojson').then(r => {
+        if (!r.ok) throw new Error(r.status); return r.json(); })]);
+    /* Tekstinių reglamentų žodynas iš generatoriaus. */
+    const zodynas = bp.tekstiniai_reglamentai || [];
+    for (const f of bp.features) {
+      const idx = f.properties.KITI_R_TXT_IDX;
+      if (idx !== undefined) {
+        f.properties.KITI_R_TXT = zodynas[idx] || null;
+        delete f.properties.KITI_R_TXT_IDX;
+      }
+    }
+    bpZonuDuomenys = bp; dpRibuDuomenys = dp;
+    const kiekiai = {};
+    for (const f of bp.features) {
+      const g = bpGrupe(f.properties.FUNKC_ZON);
+      kiekiai[g] = (kiekiai[g] || 0) + 1;
+    }
+    kiekiai['dp-patv'] = dp.features.filter(f => f.properties.BUSENA === 'patvirtintas').length;
+    kiekiai['dp-reng'] = dp.features.filter(f => f.properties.BUSENA === 'rengiamas').length;
+    document.querySelectorAll('[data-bp-kiek]').forEach(el =>
+      el.textContent = '(' + (kiekiai[el.dataset.bpKiek] || 0).toLocaleString('lt-LT') + ')');
+    bpSluoksnis.addTo(map);
+  } catch (e) {
+    kpi.textContent = 'BP / DP duomenų įkelti nepavyko – kortelė spustelėjus ' +
+      'tašką vis tiek bandys gyvą GIS užklausą.';
+  }
+  bpKrovimoPromise = null;
+}
+
+function braizytiBp() {
+  bpSluoksnis.clearLayers();
+  if (!bpSluoksnisIjjungtas() || !bpZonuDuomenys) return;
+  const skaidrumas = +document.querySelector('[name="bp-skaidrumas"]:checked').value;
+  /* Su white spots BP prislopinamas, kad raudonos celės liktų įskaitomos. */
+  const white = document.getElementById('pc-white').checked &&
+                document.getElementById('pc-ijungtas').checked;
+  const grupesIj = {};
+  document.querySelectorAll('[data-bp-grupe]').forEach(c =>
+    grupesIj[c.dataset.bpGrupe] = c.checked);
+  L.geoJSON(bpZonuDuomenys, {
+    pane: 'bpZonos', interactive: false,
+    filter: f => grupesIj[bpGrupe(f.properties.FUNKC_ZON)],
+    style: f => ({color: bpSpalva(f.properties.FUNKC_ZON), weight: 0.6,
+      opacity: 0.55, fillColor: bpSpalva(f.properties.FUNKC_ZON),
+      fillOpacity: skaidrumas * (white ? 0.55 : 1)})
+  }).addTo(bpSluoksnis);
+  const mastelis = map.getZoom();
+  const dpRodomos = mastelis >= 13;
+  if (dpRodomos) {
+    const patvIj = document.getElementById('bp-dp-patv').checked;
+    const rengIj = document.getElementById('bp-dp-reng').checked;
+    L.geoJSON(dpRibuDuomenys, {
+      pane: 'dpRibos', interactive: false,
+      filter: f => f.properties.BUSENA === 'patvirtintas' ? patvIj : rengIj,
+      style: f => f.properties.BUSENA === 'patvirtintas'
+        ? {color: '#1e40af', weight: 1.6, opacity: 0.85, fill: false}
+        : {color: '#c026d3', weight: 1.8, opacity: 0.9, fill: false,
+           dashArray: '7 5'}
+    }).addTo(bpSluoksnis);
+  }
+  document.getElementById('bp-kpi').textContent =
+    `BP zonų: ${bpZonuDuomenys.features.length.toLocaleString('lt-LT')} · ` +
+    `DP ribų: ${dpRibuDuomenys.features.length.toLocaleString('lt-LT')} ` +
+    `(patvirtintų ${dpRibuDuomenys.features.filter(f => f.properties.BUSENA === 'patvirtintas').length.toLocaleString('lt-LT')}, ` +
+    `rengiamų ${dpRibuDuomenys.features.filter(f => f.properties.BUSENA === 'rengiamas').length.toLocaleString('lt-LT')})` +
+    (dpRodomos ? '' : ` · DP ribos rodomos priartinus iki 13 (dabar ${mastelis})`) +
+    (white ? ' · BP prislopintas dėl „white spots“' : '');
+}
+
+/* Taškas poligone su skylėmis; žiedai – [lng, lat], taškas – [lat, lng]. */
+function bpTaskasZiede(taskas, ziedas) {
+  let viduje = false;
+  for (let i = 0, j = ziedas.length - 1; i < ziedas.length; j = i++) {
+    const xi = ziedas[i][0], yi = ziedas[i][1], xj = ziedas[j][0], yj = ziedas[j][1];
+    if (((yi > taskas[0]) !== (yj > taskas[0])) &&
+        (taskas[1] < (xj - xi) * (taskas[0] - yi) / (yj - yi) + xi)) viduje = !viduje;
+  }
+  return viduje;
+}
+function bpTaskasGeometrijoje(taskas, g) {
+  if (!g) return false;
+  const poligonas = ziedai => bpTaskasZiede(taskas, ziedai[0]) &&
+    !ziedai.slice(1).some(z => bpTaskasZiede(taskas, z));
+  return g.type === 'Polygon' ? poligonas(g.coordinates)
+    : g.type === 'MultiPolygon' ? g.coordinates.some(poligonas) : false;
+}
+/* Apytikslis atstumas metrais iki poligono krašto (plokštuminė aproksimacija). */
+function bpAtstumasIkiGeometrijos(taskas, g) {
+  if (!g) return Infinity;
+  if (bpTaskasGeometrijoje(taskas, g)) return 0;
+  const kx = 111320 * Math.cos(54.69 * Math.PI / 180), ky = 110540;
+  const px = taskas[1] * kx, py = taskas[0] * ky;
+  let min = Infinity;
+  const ziedas = z => {
+    for (let i = 0, j = z.length - 1; i < z.length; j = i++) {
+      const ax = z[j][0] * kx, ay = z[j][1] * ky,
+            bx = z[i][0] * kx, by = z[i][1] * ky;
+      const dx = bx - ax, dy = by - ay;
+      const t = dx || dy
+        ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)))
+        : 0;
+      min = Math.min(min, Math.hypot(px - (ax + t * dx), py - (ay + t * dy)));
+    }
+  };
+  if (g.type === 'Polygon') g.coordinates.forEach(ziedas);
+  else if (g.type === 'MultiPolygon')
+    g.coordinates.forEach(pol => pol.forEach(ziedas));
+  return min;
+}
+function bpArtimiausiaStatine(taskas) {
+  if (!bpZonuDuomenys) return null;
+  let geriausia = null;
+  for (const f of bpZonuDuomenys.features) {
+    const kodas = f.properties.FUNKC_ZON;
+    if (!kodas || kodas === 'U_IK_F') continue;
+    const d = bpAtstumasIkiGeometrijos(taskas, f.geometry);
+    if (!geriausia || d < geriausia.atstumas)
+      geriausia = {p: f.properties, atstumas: d};
+    if (d === 0) break;
+  }
+  return geriausia;
+}
+function bpStatineKortele(lat, lng) {
+  const taskas = [lat, lng];
+  const bpF = bpZonuDuomenys && bpZonuDuomenys.features.find(f =>
+    bpTaskasGeometrijoje(taskas, f.geometry));
+  const bp = bpF ? bpF.properties : null;
+  const koridorius = bp && (bp.FUNKC_ZON === 'U_IK_F' || !bp.FUNKC_ZON);
+  const artimiausia = koridorius ? bpArtimiausiaStatine(taskas) : null;
+  const dp = dpRibuDuomenys ? dpRibuDuomenys.features
+    .filter(f => bpTaskasGeometrijoje(taskas, f.geometry))
+    .map(f => f.properties) : [];
+  return {lat, lng, bp,
+    bpArtimiausia: artimiausia ? artimiausia.p : null,
+    bpAtstumasM: artimiausia ? artimiausia.atstumas : null,
+    dpPatvirtinti: bpRikiuotiDp(dp.filter(p => p.BUSENA === 'patvirtintas'), 'patvirtintas'),
+    dpRengiami: bpRikiuotiDp(dp.filter(p => p.BUSENA === 'rengiamas'), 'rengiamas'),
+    sklypai: [], saltinis: 'statinis'};
+}
+
+const BP_LAUKAI_GYVI = 'OBJECTID,FUNKC_NR,FUNKC_ZON,NAUD_TIP,PAGR_PASK,NAUD_BUD,' +
+  'FON_AUK_SK,MAX_AUK_SK,MAX_AUK_M,UZST_TIP,MAX_INTENS,MAX_TANKIS,MIN_SKL_PL,' +
+  'MAX_BUT_SK,MAX_KDANG,MAX_PR_PL,KITI_R_TXT,PRIORIT,INF_EKSP_K,INF_PLET_K,SENIUNIJA';
+const DP_LAUKAI_GYVI = 'OBJECTID,PAVADIN,RENGEJAS,ETAPAS,DOKTIPAS,SENIDUOM,REGNR,' +
+  'RENDOKNR,RENDOKDA,TVDOKNR,TVRDOKDA,DPGATVE,DPADRNR,SENIUN';
+const SK_LAUKAI_GYVI = 'OBJECTID,PAVADIN,NR,PLOTAS,TIKSPASK,PNAUDPOB,AUKSNUO,' +
+  'AUKSIKI,AUKSSTAT,UZSTATPR,UZSTSAN,ETAPAS,DOKTIPAS,SENIDUOM';
+async function bpGisUzklausa(sluoksnis, lat, lng, laukai, atstumasM, geometrija) {
+  const valdiklis = new AbortController();
+  const laikmatis = setTimeout(() => valdiklis.abort(), 9000);
+  try {
+    const r = await fetch(bpGisUrl(sluoksnis, lat, lng, laukai, atstumasM, geometrija),
+                          {signal: valdiklis.signal});
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    if (d.error) throw new Error(d.error.message || 'GIS klaida');
+    const apkarpyti = a => {
+      const r = {};
+      for (const [k, v] of Object.entries(a || {}))
+        r[k] = typeof v === 'string' ? v.replace(/\s+/g, ' ').trim() || null : v;
+      return r;
+    };
+    return (d.features || []).map(f => geometrija
+      ? {p: apkarpyti(f.attributes), g: f.geometry && f.geometry.rings
+          ? {type: 'Polygon', coordinates: f.geometry.rings} : null}
+      : apkarpyti(f.attributes));
+  } finally { clearTimeout(laikmatis); }
+}
+
+function bpSusietiSkaiciuokle() {
+  const laukas = document.getElementById('bp-plotas');
+  if (!laukas) return;
+  laukas.addEventListener('input', () => {
+    const rez = document.getElementById('bp-skaiciuokles-rez');
+    const s = bpSkaiciuoti(laukas.value,
+      laukas.dataset.bpIntens ? +laukas.dataset.bpIntens : null,
+      laukas.dataset.bpTankis ? +laukas.dataset.bpTankis : null);
+    if (!s) {
+      rez.textContent = 'Įveskite plotą – parodysime orientacinį leistiną ' +
+        'bendrą ir užstatymo plotą.';
+      return;
+    }
+    const dalys = [];
+    if (s.bendras !== null)
+      dalys.push(`Leistinas bendras plotas: <strong>iki ${
+        Math.round(s.bendras).toLocaleString('lt-LT')} m²</strong>`);
+    if (s.uzstatymo !== null)
+      dalys.push(`Užstatymo plotas (pastato projekcija): <strong>iki ${
+        Math.round(s.uzstatymo).toLocaleString('lt-LT')} m²</strong>`);
+    if (s.aukstai !== null) {
+      const maxAukstai = laukas.dataset.bpAukstai ? +laukas.dataset.bpAukstai : null;
+      dalys.push(`Bendram plotui išnaudoti prireiktų apie ${
+        s.aukstai.toFixed(1).replace('.', ',')} aukšto${
+        maxAukstai ? (s.aukstai > maxAukstai
+          ? ` – daugiau nei leistini ${maxAukstai}, todėl realiai ribos aukštis`
+          : ` (leistina iki ${maxAukstai})`) : ''}`);
+    }
+    rez.innerHTML = dalys.join('<br>') +
+      '<br><span class="pastaba">Orientacinė: intensyvumas ir tankis yra lubos, ' +
+      'ne teisė statyti tiek; DP reglamentas, specialieji planai, paveldas ir ' +
+      'prisijungimo sąlygos gali riboti labiau.</span>';
+  });
+}
+
+async function bpRodytiKortele(lat, lng) {
+  const nr = ++bpUzklausosNr;
+  if (bpZyme) map.removeLayer(bpZyme);
+  bpZyme = L.circleMarker([lat, lng], {pane: 'pcTaskai', radius: 8,
+    color: '#14213d', weight: 3, fillColor: '#fff', fillOpacity: 1,
+    interactive: false}).addTo(map);
+  atidarytiPanele(`<button id="uzdaryti" onclick="uzdarytiPanele()"
+      aria-label="Uždaryti">✕</button>
+    <h2>BP / DP informacija</h2><p>Klausiama Vilniaus savivaldybės GIS…</p>`);
+  history.replaceState(null, '', `?bp=${lat.toFixed(5)},${lng.toFixed(5)}`);
+  const uzklausos = [
+    bpGisUzklausa(22, lat, lng, BP_LAUKAI_GYVI),
+    bpGisUzklausa(30, lat, lng, DP_LAUKAI_GYVI + ',TIKSLAS'),
+    bpGisUzklausa(42, lat, lng, DP_LAUKAI_GYVI),
+    bpGisUzklausa(31, lat, lng, SK_LAUKAI_GYVI),
+    bpGisUzklausa(44, lat, lng, SK_LAUKAI_GYVI),
+    bpGisUzklausa(53, lat, lng, SK_LAUKAI_GYVI)];
+  const [bpR, dpPatvR, dpRengR, sk31R, sk44R, sk53R] =
+    await Promise.allSettled(uzklausos);
+  if (nr !== bpUzklausosNr) return; /* paspaustas projektas / kitas taškas laimi */
+  if (bpR.status === 'rejected') {
+    /* GIS neatsako – atsarginė kortelė iš statinių duomenų. */
+    await ikeltiBpDp();
+    if (nr !== bpUzklausosNr) return;
+    if (bpZonuDuomenys) {
+      atidarytiPanele(bpKortelesHtml(bpStatineKortele(lat, lng)));
+      bpSusietiSkaiciuokle();
+    } else {
+      atidarytiPanele(`<button id="uzdaryti" onclick="uzdarytiPanele()"
+          aria-label="Uždaryti">✕</button>
+        <h2>BP / DP informacijos gauti nepavyko</h2>
+        <p>Vilniaus savivaldybės GIS neatsako, o statinių duomenų įkelti
+        nepavyko. Pabandykite vėliau arba tikrinkite
+        <a target="_blank" rel="noopener" href="https://planuojustatau.lt">planuojustatau.lt</a>
+        ir <a target="_blank" rel="noopener" href="https://www.regia.lt">Regia</a>.</p>`);
+    }
+    return;
+  }
+  const bp = bpR.value[0] || null;
+  const dalinis = [dpPatvR, dpRengR, sk31R, sk44R, sk53R]
+    .some(r => r.status === 'rejected');
+  let artimiausia = null, atstumas = null;
+  if (bp && (bp.FUNKC_ZON === 'U_IK_F' || !bp.FUNKC_ZON)) {
+    /* Koridorius / gatvė: buferio užklausa artimiausiai zonai. */
+    try {
+      const aplink = await bpGisUzklausa(22, lat, lng, BP_LAUKAI_GYVI, 150, true);
+      for (const {p, g} of aplink) {
+        if (!p.FUNKC_ZON || p.FUNKC_ZON === 'U_IK_F') continue;
+        const d = bpAtstumasIkiGeometrijos([lat, lng], g);
+        if (artimiausia === null || d < atstumas) {
+          artimiausia = p; atstumas = d;
+        }
+      }
+    } catch (e) { /* žemiau – statinis atsarginis */ }
+    if (!artimiausia) {
+      const statine = bpArtimiausiaStatine([lat, lng]);
+      if (statine && statine.atstumas <= 150) {
+        artimiausia = statine.p; atstumas = statine.atstumas;
+      }
+    }
+    if (nr !== bpUzklausosNr) return;
+  }
+  const visiSklypai = [];
+  const pridetiSklypus = (rezultatas, busena) => {
+    if (rezultatas.status !== 'fulfilled') return;
+    for (const p of rezultatas.value) visiSklypai.push({...p, BUSENA: busena});
+  };
+  pridetiSklypus(sk31R, 'patvirtintas');
+  pridetiSklypus(sk44R, 'rengiamas');
+  pridetiSklypus(sk53R, 'rengiamas');
+  const sklypai = bpDedupeSklypai(visiSklypai); /* 44/53 dubliuojasi */
+  atidarytiPanele(bpKortelesHtml({
+    lat, lng, bp, bpArtimiausia: artimiausia, bpAtstumasM: atstumas,
+    dpPatvirtinti: bpRikiuotiDp(
+      dpPatvR.status === 'fulfilled' ? dpPatvR.value : [], 'patvirtintas'),
+    dpRengiami: bpRikiuotiDp(
+      dpRengR.status === 'fulfilled' ? dpRengR.value : [], 'rengiamas'),
+    sklypai, saltinis: 'gyvas', dalinis}));
+  bpSusietiSkaiciuokle();
+}
+
+document.getElementById('bpdp-ijungtas').addEventListener('change', async e => {
+  document.getElementById('bpdp-valdikliai').style.display =
+    e.target.checked ? '' : 'none';
+  if (e.target.checked) await ikeltiBpDp();
+  else if (bpZyme) { map.removeLayer(bpZyme); bpZyme = null; }
+  braizytiBp();
+});
+document.querySelectorAll('[data-bp-grupe],[name="bp-skaidrumas"],#bp-dp-patv,#bp-dp-reng')
+  .forEach(el => el.addEventListener('change', braizytiBp));
+document.getElementById('pc-white').addEventListener('change', braizytiBp);
+document.getElementById('pc-ijungtas').addEventListener('change', braizytiBp);
+let bpPaskutinisMastelis = map.getZoom();
+map.on('zoomend', () => {
+  const z = map.getZoom();
+  if ((bpPaskutinisMastelis < 13) !== (z < 13) && bpSluoksnisIjjungtas())
+    braizytiBp();
+  bpPaskutinisMastelis = z;
+});
+/* ?bp=<lat>,<lng> – įjungti sluoksnį ir atidaryti kortelę iš nuorodos. */
+(async () => {
+  const v = new URLSearchParams(location.search).get('bp');
+  if (!v) return;
+  const [lat, lng] = v.split(',').map(Number);
+  if (!(lat >= 54.5 && lat <= 54.9 && lng >= 24.9 && lng <= 25.6)) return;
+  document.getElementById('bpdp-ijungtas').checked = true;
+  document.getElementById('bpdp-valdikliai').style.display = '';
+  map.setView([lat, lng], 15);
+  await ikeltiBpDp();
+  braizytiBp();
+  bpRodytiKortele(lat, lng);
 })();
 
 /* --- Viršutinės juostos paneliai ir Apie --- */
