@@ -1,0 +1,2681 @@
+{
+ "_pastaba": "Vietovių pavadinimai „white spots“ teritorijų reitingui pavadinti. „vietoves“ – OpenStreetMap place taškai (suburb/neighbourhood/village/hamlet/town su name) dėžėje (54.55, 25.05, 54.85, 25.45), name=„Vilnius“ išmestas. „inkarines“ – 10 teritorijų iš 2026-12-27 „white spots“ reitingo: pavadinimai ir seniūnijos iš to reitingo, koordinatės – gyventojais svertiniai fragmentų centroidai, skaičiuoti iš gyvenamosios maskės. Šaltinis: OpenStreetMap (ODbL); generuoja vietoves.py.",
+ "saltinis": "OpenStreetMap (ODbL), place taškai per Overpass; inkarinės vietovės – 2026-12-27 reitingas, centroidai iš gyvenamosios maskės",
+ "sugeneruota": "2026-12-27",
+ "inkarines": [
+  {
+   "pavadinimas": "Kryžiokų sodai",
+   "seniunija": "Verkiai",
+   "koordinates": [
+    54.78283,
+    25.36521
+   ]
+  },
+  {
+   "pavadinimas": "Pupojai",
+   "seniunija": "Antakalnis",
+   "koordinates": [
+    54.71351,
+    25.37614
+   ]
+  },
+  {
+   "pavadinimas": "Sakališkės",
+   "seniunija": "Verkiai",
+   "koordinates": [
+    54.80971,
+    25.32476
+   ]
+  },
+  {
+   "pavadinimas": "Pagirių pakraštys",
+   "seniunija": "Paneriai",
+   "koordinates": [
+    54.58412,
+    25.16739
+   ]
+  },
+  {
+   "pavadinimas": "Antaviliai",
+   "seniunija": "Antakalnis",
+   "koordinates": [
+    54.7945,
+    25.39723
+   ]
+  },
+  {
+   "pavadinimas": "Popieriaus g. apylinkės",
+   "seniunija": "Verkiai",
+   "koordinates": [
+    54.76186,
+    25.33577
+   ]
+  },
+  {
+   "pavadinimas": "Vismaliukai",
+   "seniunija": "Antakalnis",
+   "koordinates": [
+    54.75248,
+    25.42695
+   ]
+  },
+  {
+   "pavadinimas": "Eglinės sodai",
+   "seniunija": "Naujoji Vilnia",
+   "koordinates": [
+    54.70392,
+    25.44934
+   ]
+  },
+  {
+   "pavadinimas": "Kiaunių g. apylinkės",
+   "seniunija": "Paneriai",
+   "koordinates": [
+    54.59421,
+    25.17363
+   ]
+  },
+  {
+   "pavadinimas": "Bičiulių g. apylinkės",
+   "seniunija": "Paneriai",
+   "koordinates": [
+    54.60291,
+    25.13894
+   ]
+  }
+ ],
+ "vietoves": [
+  {
+   "pavadinimas": "Akalotė",
+   "tipas": "village",
+   "koordinates": [
+    54.603482,
+    25.347889
+   ],
+   "osm_id": 3054055533
+  },
+  {
+   "pavadinimas": "Akmenytė",
+   "tipas": "village",
+   "koordinates": [
+    54.643964,
+    25.431109
+   ],
+   "osm_id": 2874379298
+  },
+  {
+   "pavadinimas": "Aleksandravas",
+   "tipas": "village",
+   "koordinates": [
+    54.822309,
+    25.144702
+   ],
+   "osm_id": 3441270250
+  },
+  {
+   "pavadinimas": "Aleksandravėlė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.848642,
+    25.228163
+   ],
+   "osm_id": 3543830993
+  },
+  {
+   "pavadinimas": "Antakalnis",
+   "tipas": "suburb",
+   "koordinates": [
+    54.705639,
+    25.314538
+   ],
+   "osm_id": 32332874
+  },
+  {
+   "pavadinimas": "Antežeriai",
+   "tipas": "village",
+   "koordinates": [
+    54.736027,
+    25.181342
+   ],
+   "osm_id": 2173636568
+  },
+  {
+   "pavadinimas": "Antupiai",
+   "tipas": "village",
+   "koordinates": [
+    54.585452,
+    25.3864
+   ],
+   "osm_id": 3543634994
+  },
+  {
+   "pavadinimas": "Asiūklė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.845393,
+    25.259301
+   ],
+   "osm_id": 3543980802
+  },
+  {
+   "pavadinimas": "Augustai",
+   "tipas": "village",
+   "koordinates": [
+    54.737121,
+    25.125968
+   ],
+   "osm_id": 3536338160
+  },
+  {
+   "pavadinimas": "Aukštadvaris",
+   "tipas": "village",
+   "koordinates": [
+    54.824987,
+    25.138862
+   ],
+   "osm_id": 3441382379
+  },
+  {
+   "pavadinimas": "Aukštieji Rusokai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.814318,
+    25.194329
+   ],
+   "osm_id": 2382152113
+  },
+  {
+   "pavadinimas": "Avietynė",
+   "tipas": "village",
+   "koordinates": [
+    54.829494,
+    25.330854
+   ],
+   "osm_id": 2470203521
+  },
+  {
+   "pavadinimas": "Avižieniai",
+   "tipas": "village",
+   "koordinates": [
+    54.764379,
+    25.18229
+   ],
+   "osm_id": 60460116
+  },
+  {
+   "pavadinimas": "Babrukiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.820463,
+    25.080389
+   ],
+   "osm_id": 1545099606
+  },
+  {
+   "pavadinimas": "Bagdoniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.727326,
+    25.089069
+   ],
+   "osm_id": 2467624259
+  },
+  {
+   "pavadinimas": "Bajorai",
+   "tipas": "village",
+   "koordinates": [
+    54.761184,
+    25.234075
+   ],
+   "osm_id": 2605745339
+  },
+  {
+   "pavadinimas": "Balandiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.736051,
+    25.153754
+   ],
+   "osm_id": 3536338161
+  },
+  {
+   "pavadinimas": "Baltoji Vokė",
+   "tipas": "village",
+   "koordinates": [
+    54.599856,
+    25.190945
+   ],
+   "osm_id": 2225734339
+  },
+  {
+   "pavadinimas": "Baraškos",
+   "tipas": "village",
+   "koordinates": [
+    54.593799,
+    25.300417
+   ],
+   "osm_id": 3459602028
+  },
+  {
+   "pavadinimas": "Barkiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.578165,
+    25.287543
+   ],
+   "osm_id": 3543634995
+  },
+  {
+   "pavadinimas": "Bendoriai",
+   "tipas": "village",
+   "koordinates": [
+    54.797441,
+    25.199064
+   ],
+   "osm_id": 1849653657
+  },
+  {
+   "pavadinimas": "Bieliūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.677656,
+    25.111219
+   ],
+   "osm_id": 1447029637
+  },
+  {
+   "pavadinimas": "Bilkiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.827045,
+    25.372945
+   ],
+   "osm_id": 3441455060
+  },
+  {
+   "pavadinimas": "Brinkiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.802427,
+    25.085404
+   ],
+   "osm_id": 226941109
+  },
+  {
+   "pavadinimas": "Buiniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.761367,
+    25.075404
+   ],
+   "osm_id": 3472731678
+  },
+  {
+   "pavadinimas": "Buivydiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.716986,
+    25.195974
+   ],
+   "osm_id": 335216070
+  },
+  {
+   "pavadinimas": "Bukiškis",
+   "tipas": "village",
+   "koordinates": [
+    54.760647,
+    25.209003
+   ],
+   "osm_id": 271005182
+  },
+  {
+   "pavadinimas": "Daržininkai",
+   "tipas": "village",
+   "koordinates": [
+    54.63113,
+    25.367665
+   ],
+   "osm_id": 437436610
+  },
+  {
+   "pavadinimas": "Daubėnai",
+   "tipas": "village",
+   "koordinates": [
+    54.567731,
+    25.449072
+   ],
+   "osm_id": 2345200482
+  },
+  {
+   "pavadinimas": "Didieji Gulbinai",
+   "tipas": "village",
+   "koordinates": [
+    54.799134,
+    25.285379
+   ],
+   "osm_id": 271004832
+  },
+  {
+   "pavadinimas": "Didieji Lygainiai",
+   "tipas": "village",
+   "koordinates": [
+    54.565767,
+    25.0693
+   ],
+   "osm_id": 73291903
+  },
+  {
+   "pavadinimas": "Didžiasalis",
+   "tipas": "village",
+   "koordinates": [
+    54.645425,
+    25.40356
+   ],
+   "osm_id": 1110182967
+  },
+  {
+   "pavadinimas": "Didžioji Riešė",
+   "tipas": "village",
+   "koordinates": [
+    54.794198,
+    25.267858
+   ],
+   "osm_id": 33692208
+  },
+  {
+   "pavadinimas": "Dievoniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.711604,
+    25.44829
+   ],
+   "osm_id": 2441489618
+  },
+  {
+   "pavadinimas": "Dobrovolė",
+   "tipas": "village",
+   "koordinates": [
+    54.602253,
+    25.07228
+   ],
+   "osm_id": 1499639109
+  },
+  {
+   "pavadinimas": "Dukeliai",
+   "tipas": "village",
+   "koordinates": [
+    54.593653,
+    25.422049
+   ],
+   "osm_id": 2440745683
+  },
+  {
+   "pavadinimas": "Duobeliai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.717213,
+    25.071033
+   ],
+   "osm_id": 14247770147
+  },
+  {
+   "pavadinimas": "Dusinėnai",
+   "tipas": "village",
+   "koordinates": [
+    54.566828,
+    25.274719
+   ],
+   "osm_id": 1254080933
+  },
+  {
+   "pavadinimas": "Dvariškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.820171,
+    25.265459
+   ],
+   "osm_id": 2364172919
+  },
+  {
+   "pavadinimas": "Dvarykščiai",
+   "tipas": "village",
+   "koordinates": [
+    54.695925,
+    25.164372
+   ],
+   "osm_id": 2484796016
+  },
+  {
+   "pavadinimas": "Dėdeliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.679595,
+    25.050479
+   ],
+   "osm_id": 653839996
+  },
+  {
+   "pavadinimas": "Dūkšteliai",
+   "tipas": "village",
+   "koordinates": [
+    54.836994,
+    25.180576
+   ],
+   "osm_id": 2916446973
+  },
+  {
+   "pavadinimas": "Džiaugsmo kvartalas",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.678859,
+    25.395632
+   ],
+   "osm_id": 12000850150
+  },
+  {
+   "pavadinimas": "Egliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.717322,
+    25.426492
+   ],
+   "osm_id": 2346911349
+  },
+  {
+   "pavadinimas": "Eitminai",
+   "tipas": "village",
+   "koordinates": [
+    54.8367,
+    25.232613
+   ],
+   "osm_id": 1549256780
+  },
+  {
+   "pavadinimas": "Ežeraičiai",
+   "tipas": "village",
+   "koordinates": [
+    54.828319,
+    25.133833
+   ],
+   "osm_id": 3441372992
+  },
+  {
+   "pavadinimas": "Fabijoniškės",
+   "tipas": "suburb",
+   "koordinates": [
+    54.726411,
+    25.249242
+   ],
+   "osm_id": 32332869
+  },
+  {
+   "pavadinimas": "Gailašiai",
+   "tipas": "village",
+   "koordinates": [
+    54.839679,
+    25.19624
+   ],
+   "osm_id": 2916446972
+  },
+  {
+   "pavadinimas": "Gailiūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.734375,
+    25.448365
+   ],
+   "osm_id": 3093873339
+  },
+  {
+   "pavadinimas": "Galgiai",
+   "tipas": "village",
+   "koordinates": [
+    54.721434,
+    25.414045
+   ],
+   "osm_id": 50125169
+  },
+  {
+   "pavadinimas": "Galinė",
+   "tipas": "village",
+   "koordinates": [
+    54.810273,
+    25.166181
+   ],
+   "osm_id": 2415840498
+  },
+  {
+   "pavadinimas": "Gegliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.848423,
+    25.275859
+   ],
+   "osm_id": 2902862635
+  },
+  {
+   "pavadinimas": "Geležiai",
+   "tipas": "village",
+   "koordinates": [
+    54.729686,
+    25.152926
+   ],
+   "osm_id": 2453218061
+  },
+  {
+   "pavadinimas": "Giesvė",
+   "tipas": "village",
+   "koordinates": [
+    54.839139,
+    25.069281
+   ],
+   "osm_id": 3546518071
+  },
+  {
+   "pavadinimas": "Gilužiai",
+   "tipas": "village",
+   "koordinates": [
+    54.750975,
+    25.167321
+   ],
+   "osm_id": 247431942
+  },
+  {
+   "pavadinimas": "Gineitiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.739898,
+    25.200229
+   ],
+   "osm_id": 60462939
+  },
+  {
+   "pavadinimas": "Giraitės slėnis",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.651281,
+    25.082639
+   ],
+   "osm_id": 6749647545
+  },
+  {
+   "pavadinimas": "Giruliai",
+   "tipas": "village",
+   "koordinates": [
+    54.694609,
+    25.09801
+   ],
+   "osm_id": 1446876896
+  },
+  {
+   "pavadinimas": "Gojus",
+   "tipas": "village",
+   "koordinates": [
+    54.585236,
+    25.082357
+   ],
+   "osm_id": 3569633717
+  },
+  {
+   "pavadinimas": "Grigaičiai",
+   "tipas": "village",
+   "koordinates": [
+    54.66925,
+    25.41681
+   ],
+   "osm_id": 316986898
+  },
+  {
+   "pavadinimas": "Grigiškės",
+   "tipas": "town",
+   "koordinates": [
+    54.671219,
+    25.091244
+   ],
+   "osm_id": 32331423
+  },
+  {
+   "pavadinimas": "Grikieniai",
+   "tipas": "village",
+   "koordinates": [
+    54.779791,
+    25.112373
+   ],
+   "osm_id": 2277209520
+  },
+  {
+   "pavadinimas": "Grioviai",
+   "tipas": "village",
+   "koordinates": [
+    54.689962,
+    25.155261
+   ],
+   "osm_id": 3278446411
+  },
+  {
+   "pavadinimas": "Gudeliai",
+   "tipas": "village",
+   "koordinates": [
+    54.683265,
+    25.182571
+   ],
+   "osm_id": 2361410014
+  },
+  {
+   "pavadinimas": "Gudeliai",
+   "tipas": "village",
+   "koordinates": [
+    54.820069,
+    25.199788
+   ],
+   "osm_id": 1549189599
+  },
+  {
+   "pavadinimas": "Gudelių Plytinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.822309,
+    25.185147
+   ],
+   "osm_id": 3546964885
+  },
+  {
+   "pavadinimas": "Izabelinė",
+   "tipas": "village",
+   "koordinates": [
+    54.796264,
+    25.129924
+   ],
+   "osm_id": 1545072789
+  },
+  {
+   "pavadinimas": "Jadvygiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.819773,
+    25.278776
+   ],
+   "osm_id": 1549109800
+  },
+  {
+   "pavadinimas": "Jarmališkės",
+   "tipas": "village",
+   "koordinates": [
+    54.607885,
+    25.425528
+   ],
+   "osm_id": 137370666
+  },
+  {
+   "pavadinimas": "Jonažolių kaimas",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.666758,
+    25.214497
+   ],
+   "osm_id": 12008087537
+  },
+  {
+   "pavadinimas": "Joneikiškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.83059,
+    25.3521
+   ],
+   "osm_id": 3002847541
+  },
+  {
+   "pavadinimas": "Juodbaliai",
+   "tipas": "village",
+   "koordinates": [
+    54.585998,
+    25.094282
+   ],
+   "osm_id": 2338924895
+  },
+  {
+   "pavadinimas": "Juodiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.551546,
+    25.448714
+   ],
+   "osm_id": 2596866853
+  },
+  {
+   "pavadinimas": "Juodšiliai",
+   "tipas": "village",
+   "koordinates": [
+    54.58306,
+    25.264538
+   ],
+   "osm_id": 296899428
+  },
+  {
+   "pavadinimas": "Justiniškės",
+   "tipas": "suburb",
+   "koordinates": [
+    54.71786,
+    25.220205
+   ],
+   "osm_id": 32332867
+  },
+  {
+   "pavadinimas": "Kalikstiškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.846858,
+    25.153534
+   ],
+   "osm_id": 2783019979
+  },
+  {
+   "pavadinimas": "Kalinas",
+   "tipas": "village",
+   "koordinates": [
+    54.807896,
+    25.282505
+   ],
+   "osm_id": 307748664
+  },
+  {
+   "pavadinimas": "Kalviškės",
+   "tipas": "village",
+   "koordinates": [
+    54.584749,
+    25.299943
+   ],
+   "osm_id": 40556078
+  },
+  {
+   "pavadinimas": "Kalvų slėnis",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.645336,
+    25.087909
+   ],
+   "osm_id": 2173185560
+  },
+  {
+   "pavadinimas": "Kalvų terasos",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.640094,
+    25.093067
+   ],
+   "osm_id": 5119589656
+  },
+  {
+   "pavadinimas": "Karabelkai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.779173,
+    25.160543
+   ],
+   "osm_id": 3441357988
+  },
+  {
+   "pavadinimas": "Karoliniškės",
+   "tipas": "suburb",
+   "koordinates": [
+    54.693085,
+    25.213158
+   ],
+   "osm_id": 32332865
+  },
+  {
+   "pavadinimas": "Karveliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.712251,
+    25.093594
+   ],
+   "osm_id": 2465663624
+  },
+  {
+   "pavadinimas": "Katiliai",
+   "tipas": "village",
+   "koordinates": [
+    54.629552,
+    25.425405
+   ],
+   "osm_id": 3314256040
+  },
+  {
+   "pavadinimas": "Katiliškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.606809,
+    25.328141
+   ],
+   "osm_id": 2630823659
+  },
+  {
+   "pavadinimas": "Katkai",
+   "tipas": "village",
+   "koordinates": [
+    54.5709,
+    25.372796
+   ],
+   "osm_id": 3053898103
+  },
+  {
+   "pavadinimas": "Kelmytė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.553706,
+    25.310263
+   ],
+   "osm_id": 3459046383
+  },
+  {
+   "pavadinimas": "Keturiasdešimt Totorių",
+   "tipas": "village",
+   "koordinates": [
+    54.561697,
+    25.170001
+   ],
+   "osm_id": 427100240
+  },
+  {
+   "pavadinimas": "Keturiasdešimt Totorių",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.574081,
+    25.172373
+   ],
+   "osm_id": 12056704072
+  },
+  {
+   "pavadinimas": "Kineliai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.597224,
+    25.312423
+   ],
+   "osm_id": 6832962150
+  },
+  {
+   "pavadinimas": "Kineliai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.598575,
+    25.315384
+   ],
+   "osm_id": 3465369664
+  },
+  {
+   "pavadinimas": "Kirzinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.814763,
+    25.202208
+   ],
+   "osm_id": 3546964888
+  },
+  {
+   "pavadinimas": "Klevinai",
+   "tipas": "village",
+   "koordinates": [
+    54.771532,
+    25.066858
+   ],
+   "osm_id": 3540844208
+  },
+  {
+   "pavadinimas": "Klevinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.784871,
+    25.193371
+   ],
+   "osm_id": 60462840
+  },
+  {
+   "pavadinimas": "Kloniai",
+   "tipas": "village",
+   "koordinates": [
+    54.626487,
+    25.331844
+   ],
+   "osm_id": 2335130712
+  },
+  {
+   "pavadinimas": "Koplyčninkai",
+   "tipas": "village",
+   "koordinates": [
+    54.716338,
+    25.086871
+   ],
+   "osm_id": 1091547248
+  },
+  {
+   "pavadinimas": "Kriaučiūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.695956,
+    25.144225
+   ],
+   "osm_id": 3536338162
+  },
+  {
+   "pavadinimas": "Kryžinė",
+   "tipas": "village",
+   "koordinates": [
+    54.803787,
+    25.096337
+   ],
+   "osm_id": 3090454815
+  },
+  {
+   "pavadinimas": "Kudlota kalva",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.731612,
+    25.10286
+   ],
+   "osm_id": 14247771204
+  },
+  {
+   "pavadinimas": "Kuprioniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.639626,
+    25.326493
+   ],
+   "osm_id": 1658842418
+  },
+  {
+   "pavadinimas": "Ladygos",
+   "tipas": "village",
+   "koordinates": [
+    54.60042,
+    25.060461
+   ],
+   "osm_id": 2188769581
+  },
+  {
+   "pavadinimas": "Laidagaliai",
+   "tipas": "village",
+   "koordinates": [
+    54.826864,
+    25.155935
+   ],
+   "osm_id": 3441288682
+  },
+  {
+   "pavadinimas": "Lapaučiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.743014,
+    25.103768
+   ],
+   "osm_id": 3467265070
+  },
+  {
+   "pavadinimas": "Laukeliai",
+   "tipas": "village",
+   "koordinates": [
+    54.816963,
+    25.150619
+   ],
+   "osm_id": 3447092999
+  },
+  {
+   "pavadinimas": "Laurai",
+   "tipas": "village",
+   "koordinates": [
+    54.818756,
+    25.379967
+   ],
+   "osm_id": 1744012164
+  },
+  {
+   "pavadinimas": "Lauryniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.799162,
+    25.112574
+   ],
+   "osm_id": 3538866532
+  },
+  {
+   "pavadinimas": "Laurų gyvenvietė",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.801421,
+    25.368757
+   ],
+   "osm_id": 12008087535
+  },
+  {
+   "pavadinimas": "Lazdynai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.676031,
+    25.209803
+   ],
+   "osm_id": 32332862
+  },
+  {
+   "pavadinimas": "Leičiai",
+   "tipas": "village",
+   "koordinates": [
+    54.752611,
+    25.088217
+   ],
+   "osm_id": 2388258521
+  },
+  {
+   "pavadinimas": "Lentvaris",
+   "tipas": "town",
+   "koordinates": [
+    54.64287,
+    25.050403
+   ],
+   "osm_id": 32331421
+  },
+  {
+   "pavadinimas": "Liepalotai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.844675,
+    25.439498
+   ],
+   "osm_id": 2470203524
+  },
+  {
+   "pavadinimas": "Liepiai",
+   "tipas": "village",
+   "koordinates": [
+    54.837643,
+    25.411873
+   ],
+   "osm_id": 1744012165
+  },
+  {
+   "pavadinimas": "Liepiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.628643,
+    25.444573
+   ],
+   "osm_id": 527955434
+  },
+  {
+   "pavadinimas": "Liepynai",
+   "tipas": "village",
+   "koordinates": [
+    54.617922,
+    25.439436
+   ],
+   "osm_id": 3563154048
+  },
+  {
+   "pavadinimas": "Lindiniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.788099,
+    25.224135
+   ],
+   "osm_id": 2328077491
+  },
+  {
+   "pavadinimas": "Ližiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.734501,
+    25.427412
+   ],
+   "osm_id": 3497068206
+  },
+  {
+   "pavadinimas": "Lokiai",
+   "tipas": "village",
+   "koordinates": [
+    54.569321,
+    25.385146
+   ],
+   "osm_id": 3053901874
+  },
+  {
+   "pavadinimas": "Marijoniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.824179,
+    25.058726
+   ],
+   "osm_id": 1545099622
+  },
+  {
+   "pavadinimas": "Mariniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.601653,
+    25.404253
+   ],
+   "osm_id": 3543634996
+  },
+  {
+   "pavadinimas": "Markiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.818124,
+    25.164067
+   ],
+   "osm_id": 2467624304
+  },
+  {
+   "pavadinimas": "Masionys",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.844023,
+    25.133329
+   ],
+   "osm_id": 3549268281
+  },
+  {
+   "pavadinimas": "Maskoliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.740809,
+    25.145043
+   ],
+   "osm_id": 2465663627
+  },
+  {
+   "pavadinimas": "Mažieji Lygainiai",
+   "tipas": "village",
+   "koordinates": [
+    54.558178,
+    25.058979
+   ],
+   "osm_id": 73289011
+  },
+  {
+   "pavadinimas": "Mažoji Riešė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.804019,
+    25.197921
+   ],
+   "osm_id": 3413903761
+  },
+  {
+   "pavadinimas": "Medviediškės",
+   "tipas": "village",
+   "koordinates": [
+    54.744079,
+    25.13911
+   ],
+   "osm_id": 3536338163
+  },
+  {
+   "pavadinimas": "Medžiakalnis",
+   "tipas": "village",
+   "koordinates": [
+    54.728936,
+    25.116887
+   ],
+   "osm_id": 3536338164
+  },
+  {
+   "pavadinimas": "Meiriškės",
+   "tipas": "village",
+   "koordinates": [
+    54.801584,
+    25.438485
+   ],
+   "osm_id": 370211668
+  },
+  {
+   "pavadinimas": "Melekonys",
+   "tipas": "village",
+   "koordinates": [
+    54.568102,
+    25.217746
+   ],
+   "osm_id": 806414141
+  },
+  {
+   "pavadinimas": "Mikalinė",
+   "tipas": "village",
+   "koordinates": [
+    54.561607,
+    25.38443
+   ],
+   "osm_id": 3549609260
+  },
+  {
+   "pavadinimas": "Mikutiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.616887,
+    25.444976
+   ],
+   "osm_id": 2974665655
+  },
+  {
+   "pavadinimas": "Minčiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.80436,
+    25.122273
+   ],
+   "osm_id": 3538866533
+  },
+  {
+   "pavadinimas": "Miškiniai",
+   "tipas": "village",
+   "koordinates": [
+    54.589685,
+    25.240434
+   ],
+   "osm_id": 427042901
+  },
+  {
+   "pavadinimas": "Miškonys",
+   "tipas": "village",
+   "koordinates": [
+    54.809406,
+    25.412775
+   ],
+   "osm_id": 356748784
+  },
+  {
+   "pavadinimas": "Motiejiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.62036,
+    25.419908
+   ],
+   "osm_id": 3472731681
+  },
+  {
+   "pavadinimas": "Mozūriškės",
+   "tipas": "village",
+   "koordinates": [
+    54.726067,
+    25.074431
+   ],
+   "osm_id": 3536338165
+  },
+  {
+   "pavadinimas": "Murlinė",
+   "tipas": "village",
+   "koordinates": [
+    54.614226,
+    25.335378
+   ],
+   "osm_id": 2394030362
+  },
+  {
+   "pavadinimas": "Mykolinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.806003,
+    25.390545
+   ],
+   "osm_id": 1744012166
+  },
+  {
+   "pavadinimas": "Naujakiemis",
+   "tipas": "village",
+   "koordinates": [
+    54.575628,
+    25.413608
+   ],
+   "osm_id": 3450597784
+  },
+  {
+   "pavadinimas": "Naujakiemis",
+   "tipas": "village",
+   "koordinates": [
+    54.682949,
+    25.162222
+   ],
+   "osm_id": 1446876897
+  },
+  {
+   "pavadinimas": "Naujakiemis",
+   "tipas": "village",
+   "koordinates": [
+    54.839236,
+    25.267943
+   ],
+   "osm_id": 1558440498
+  },
+  {
+   "pavadinimas": "Naujamiestis",
+   "tipas": "suburb",
+   "koordinates": [
+    54.680996,
+    25.265121
+   ],
+   "osm_id": 273185392
+  },
+  {
+   "pavadinimas": "Naujasis Lentvaris",
+   "tipas": "village",
+   "koordinates": [
+    54.66187,
+    25.06386
+   ],
+   "osm_id": 32331422
+  },
+  {
+   "pavadinimas": "Naujasodžiai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.786558,
+    25.173153
+   ],
+   "osm_id": 3441196752
+  },
+  {
+   "pavadinimas": "Naujieji Piktakonys",
+   "tipas": "village",
+   "koordinates": [
+    54.554659,
+    25.378003
+   ],
+   "osm_id": 3472731682
+  },
+  {
+   "pavadinimas": "Naujininkai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.663587,
+    25.275463
+   ],
+   "osm_id": 32332876
+  },
+  {
+   "pavadinimas": "Naujoji",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.707829,
+    25.104297
+   ],
+   "osm_id": 3536338166
+  },
+  {
+   "pavadinimas": "Naujoji Vilnia",
+   "tipas": "suburb",
+   "koordinates": [
+    54.690867,
+    25.421441
+   ],
+   "osm_id": 50125156
+  },
+  {
+   "pavadinimas": "Nemėžis",
+   "tipas": "village",
+   "koordinates": [
+    54.634395,
+    25.349526
+   ],
+   "osm_id": 137346623
+  },
+  {
+   "pavadinimas": "Nemėžėlė",
+   "tipas": "village",
+   "koordinates": [
+    54.591755,
+    25.312394
+   ],
+   "osm_id": 2465663629
+  },
+  {
+   "pavadinimas": "Neravai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.671511,
+    25.116659
+   ],
+   "osm_id": 599919688
+  },
+  {
+   "pavadinimas": "Pabaliai",
+   "tipas": "village",
+   "koordinates": [
+    54.60699,
+    25.059022
+   ],
+   "osm_id": 710608569
+  },
+  {
+   "pavadinimas": "Paežeriai",
+   "tipas": "village",
+   "koordinates": [
+    54.83738,
+    25.281464
+   ],
+   "osm_id": 2603516038
+  },
+  {
+   "pavadinimas": "Pagailašiai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.828915,
+    25.205446
+   ],
+   "osm_id": 3473762180
+  },
+  {
+   "pavadinimas": "Pagiriai",
+   "tipas": "village",
+   "koordinates": [
+    54.580499,
+    25.203463
+   ],
+   "osm_id": 269083845
+  },
+  {
+   "pavadinimas": "Pagrandai",
+   "tipas": "village",
+   "koordinates": [
+    54.69188,
+    25.113822
+   ],
+   "osm_id": 14216202142
+  },
+  {
+   "pavadinimas": "Pagrūšys",
+   "tipas": "village",
+   "koordinates": [
+    54.605392,
+    25.363353
+   ],
+   "osm_id": 3563154049
+  },
+  {
+   "pavadinimas": "Pakalniai",
+   "tipas": "village",
+   "koordinates": [
+    54.568452,
+    25.363465
+   ],
+   "osm_id": 801267165
+  },
+  {
+   "pavadinimas": "Pakalniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.654818,
+    25.380969
+   ],
+   "osm_id": 1258118434
+  },
+  {
+   "pavadinimas": "Pakonys",
+   "tipas": "village",
+   "koordinates": [
+    54.758041,
+    25.060563
+   ],
+   "osm_id": 2269537910
+  },
+  {
+   "pavadinimas": "Palaukinė",
+   "tipas": "village",
+   "koordinates": [
+    54.849069,
+    25.306314
+   ],
+   "osm_id": 3543980807
+  },
+  {
+   "pavadinimas": "Paliepiai",
+   "tipas": "village",
+   "koordinates": [
+    54.613738,
+    25.362897
+   ],
+   "osm_id": 3563154050
+  },
+  {
+   "pavadinimas": "Paliepiukai",
+   "tipas": "village",
+   "koordinates": [
+    54.635879,
+    25.430039
+   ],
+   "osm_id": 2641079659
+  },
+  {
+   "pavadinimas": "Paliuliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.731629,
+    25.431647
+   ],
+   "osm_id": 2383173236
+  },
+  {
+   "pavadinimas": "Palygainiai",
+   "tipas": "village",
+   "koordinates": [
+    54.574055,
+    25.070238
+   ],
+   "osm_id": 3569633723
+  },
+  {
+   "pavadinimas": "Pamiškiai",
+   "tipas": "village",
+   "koordinates": [
+    54.837259,
+    25.249866
+   ],
+   "osm_id": 3543980808
+  },
+  {
+   "pavadinimas": "Papelėnai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.65557,
+    25.419829
+   ],
+   "osm_id": 14293835317
+  },
+  {
+   "pavadinimas": "Papiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.598246,
+    25.410783
+   ],
+   "osm_id": 2332685766
+  },
+  {
+   "pavadinimas": "Papiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.718111,
+    25.132856
+   ],
+   "osm_id": 309691482
+  },
+  {
+   "pavadinimas": "Papokšė",
+   "tipas": "village",
+   "koordinates": [
+    54.823368,
+    25.106501
+   ],
+   "osm_id": 3546518074
+  },
+  {
+   "pavadinimas": "Parapijoniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.598588,
+    25.370805
+   ],
+   "osm_id": 2387069783
+  },
+  {
+   "pavadinimas": "Paraudondvariai",
+   "tipas": "village",
+   "koordinates": [
+    54.825631,
+    25.27218
+   ],
+   "osm_id": 1549150253
+  },
+  {
+   "pavadinimas": "Pasakiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.820932,
+    25.411431
+   ],
+   "osm_id": 2920072121
+  },
+  {
+   "pavadinimas": "Pasieniai",
+   "tipas": "village",
+   "koordinates": [
+    54.682151,
+    25.14395
+   ],
+   "osm_id": 1446876901
+  },
+  {
+   "pavadinimas": "Pavilnio parkas",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.678514,
+    25.399047
+   ],
+   "osm_id": 12000850151
+  },
+  {
+   "pavadinimas": "Pavilnio rytai",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.673418,
+    25.375854
+   ],
+   "osm_id": 12000850152
+  },
+  {
+   "pavadinimas": "Pavydokiai",
+   "tipas": "village",
+   "koordinates": [
+    54.832864,
+    25.154417
+   ],
+   "osm_id": 3546964891
+  },
+  {
+   "pavadinimas": "Paąžuoliai",
+   "tipas": "village",
+   "koordinates": [
+    54.820037,
+    25.065369
+   ],
+   "osm_id": 1545099628
+  },
+  {
+   "pavadinimas": "Pašilaičiai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.728487,
+    25.228916
+   ],
+   "osm_id": 32332868
+  },
+  {
+   "pavadinimas": "Pašilaičiai",
+   "tipas": "village",
+   "koordinates": [
+    54.732047,
+    25.204249
+   ],
+   "osm_id": 2370966403
+  },
+  {
+   "pavadinimas": "Pašiliai",
+   "tipas": "village",
+   "koordinates": [
+    54.83735,
+    25.301536
+   ],
+   "osm_id": 2596771895
+  },
+  {
+   "pavadinimas": "Peteša",
+   "tipas": "village",
+   "koordinates": [
+    54.564906,
+    25.347776
+   ],
+   "osm_id": 3058981768
+  },
+  {
+   "pavadinimas": "Piktakonys",
+   "tipas": "village",
+   "koordinates": [
+    54.556218,
+    25.406853
+   ],
+   "osm_id": 2341566049
+  },
+  {
+   "pavadinimas": "Pikutiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.773862,
+    25.133405
+   ],
+   "osm_id": 1545072804
+  },
+  {
+   "pavadinimas": "Pilaitė",
+   "tipas": "suburb",
+   "koordinates": [
+    54.705676,
+    25.183502
+   ],
+   "osm_id": 53408156
+  },
+  {
+   "pavadinimas": "Pilikonys",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.745823,
+    25.316404
+   ],
+   "osm_id": 14249192532
+  },
+  {
+   "pavadinimas": "Pilikonys",
+   "tipas": "village",
+   "koordinates": [
+    54.748357,
+    25.11022
+   ],
+   "osm_id": 3536338167
+  },
+  {
+   "pavadinimas": "Platiniškės I",
+   "tipas": "village",
+   "koordinates": [
+    54.713842,
+    25.130247
+   ],
+   "osm_id": 2367600837
+  },
+  {
+   "pavadinimas": "Platiniškės II",
+   "tipas": "village",
+   "koordinates": [
+    54.695371,
+    25.115293
+   ],
+   "osm_id": 14430252976
+  },
+  {
+   "pavadinimas": "Prapuolai",
+   "tipas": "village",
+   "koordinates": [
+    54.744017,
+    25.067952
+   ],
+   "osm_id": 3536338168
+  },
+  {
+   "pavadinimas": "Purviškės",
+   "tipas": "village",
+   "koordinates": [
+    54.786602,
+    25.050518
+   ],
+   "osm_id": 3540844209
+  },
+  {
+   "pavadinimas": "Putiniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.800809,
+    25.152331
+   ],
+   "osm_id": 1545072816
+  },
+  {
+   "pavadinimas": "Pyšna",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.568317,
+    25.316442
+   ],
+   "osm_id": 3543634997
+  },
+  {
+   "pavadinimas": "Pūstalaukis",
+   "tipas": "village",
+   "koordinates": [
+    54.746938,
+    25.129271
+   ],
+   "osm_id": 2400322485
+  },
+  {
+   "pavadinimas": "Raisteniškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.780967,
+    25.18545
+   ],
+   "osm_id": 1419070184
+  },
+  {
+   "pavadinimas": "Raišiai",
+   "tipas": "village",
+   "koordinates": [
+    54.693703,
+    25.17429
+   ],
+   "osm_id": 3536338169
+  },
+  {
+   "pavadinimas": "Rasos",
+   "tipas": "suburb",
+   "koordinates": [
+    54.669069,
+    25.301545
+   ],
+   "osm_id": 266979132
+  },
+  {
+   "pavadinimas": "Raudonbalė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.847691,
+    25.244073
+   ],
+   "osm_id": 3543831007
+  },
+  {
+   "pavadinimas": "Raudondvaris",
+   "tipas": "village",
+   "koordinates": [
+    54.828253,
+    25.283326
+   ],
+   "osm_id": 1549150258
+  },
+  {
+   "pavadinimas": "Riešė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.795804,
+    25.160079
+   ],
+   "osm_id": 3538866535
+  },
+  {
+   "pavadinimas": "Riešė",
+   "tipas": "village",
+   "koordinates": [
+    54.807365,
+    25.238281
+   ],
+   "osm_id": 33692209
+  },
+  {
+   "pavadinimas": "Roda",
+   "tipas": "village",
+   "koordinates": [
+    54.557746,
+    25.309902
+   ],
+   "osm_id": 3459786638
+  },
+  {
+   "pavadinimas": "Rokantiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.663514,
+    25.389511
+   ],
+   "osm_id": 3569633725
+  },
+  {
+   "pavadinimas": "Rudamina",
+   "tipas": "village",
+   "koordinates": [
+    54.594547,
+    25.347997
+   ],
+   "osm_id": 137365548
+  },
+  {
+   "pavadinimas": "Rukeliškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.744438,
+    25.304409
+   ],
+   "osm_id": 14249192533
+  },
+  {
+   "pavadinimas": "Rusinai",
+   "tipas": "village",
+   "koordinates": [
+    54.603062,
+    25.422337
+   ],
+   "osm_id": 3543634998
+  },
+  {
+   "pavadinimas": "Ryliškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.843492,
+    25.241574
+   ],
+   "osm_id": 3543831008
+  },
+  {
+   "pavadinimas": "Sakalninkai",
+   "tipas": "village",
+   "koordinates": [
+    54.583678,
+    25.406023
+   ],
+   "osm_id": 3543634999
+  },
+  {
+   "pavadinimas": "Sakalų kalvos",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.654373,
+    25.089319
+   ],
+   "osm_id": 5119577927
+  },
+  {
+   "pavadinimas": "Sakiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.82263,
+    25.393734
+   ],
+   "osm_id": 2234355187
+  },
+  {
+   "pavadinimas": "Saldenė",
+   "tipas": "village",
+   "koordinates": [
+    54.760273,
+    25.155104
+   ],
+   "osm_id": 2335360609
+  },
+  {
+   "pavadinimas": "Salos",
+   "tipas": "village",
+   "koordinates": [
+    54.660745,
+    25.09685
+   ],
+   "osm_id": 8038864528
+  },
+  {
+   "pavadinimas": "Salos",
+   "tipas": "suburb",
+   "koordinates": [
+    54.66545,
+    25.088551
+   ],
+   "osm_id": 690903609
+  },
+  {
+   "pavadinimas": "Salotė",
+   "tipas": "village",
+   "koordinates": [
+    54.698105,
+    25.174911
+   ],
+   "osm_id": 2334390068
+  },
+  {
+   "pavadinimas": "Samalaukė",
+   "tipas": "village",
+   "koordinates": [
+    54.572236,
+    25.421487
+   ],
+   "osm_id": 3543635000
+  },
+  {
+   "pavadinimas": "Samanynė",
+   "tipas": "village",
+   "koordinates": [
+    54.750872,
+    25.051238
+   ],
+   "osm_id": 3536338171
+  },
+  {
+   "pavadinimas": "Senamiestis",
+   "tipas": "suburb",
+   "koordinates": [
+    54.68285,
+    25.285623
+   ],
+   "osm_id": 273185391
+  },
+  {
+   "pavadinimas": "Signatarų kvartalas",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.675729,
+    25.38742
+   ],
+   "osm_id": 12000723000
+  },
+  {
+   "pavadinimas": "Skaidiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.608293,
+    25.386028
+   ],
+   "osm_id": 315560450
+  },
+  {
+   "pavadinimas": "Skatulė",
+   "tipas": "village",
+   "koordinates": [
+    54.711069,
+    25.13082
+   ],
+   "osm_id": 14249016356
+  },
+  {
+   "pavadinimas": "Skauduliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.842063,
+    25.166095
+   ],
+   "osm_id": 3470914809
+  },
+  {
+   "pavadinimas": "Skirgiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.833198,
+    25.367622
+   ],
+   "osm_id": 2218452212
+  },
+  {
+   "pavadinimas": "Skrabinė",
+   "tipas": "village",
+   "koordinates": [
+    54.607957,
+    25.411581
+   ],
+   "osm_id": 3543635001
+  },
+  {
+   "pavadinimas": "Skridai",
+   "tipas": "village",
+   "koordinates": [
+    54.843569,
+    25.346206
+   ],
+   "osm_id": 3543831012
+  },
+  {
+   "pavadinimas": "Skurbutėnai",
+   "tipas": "village",
+   "koordinates": [
+    54.551622,
+    25.121827
+   ],
+   "osm_id": 427552221
+  },
+  {
+   "pavadinimas": "Smigliai",
+   "tipas": "village",
+   "koordinates": [
+    54.681213,
+    25.130796
+   ],
+   "osm_id": 1447041914
+  },
+  {
+   "pavadinimas": "Sodeliai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.712685,
+    25.41687
+   ],
+   "osm_id": 14293975847
+  },
+  {
+   "pavadinimas": "Staikiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.821757,
+    25.09739
+   ],
+   "osm_id": 3458992596
+  },
+  {
+   "pavadinimas": "Stankutiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.622051,
+    25.379205
+   ],
+   "osm_id": 3474532814
+  },
+  {
+   "pavadinimas": "Stirniai",
+   "tipas": "village",
+   "koordinates": [
+    54.719376,
+    25.052269
+   ],
+   "osm_id": 469233162
+  },
+  {
+   "pavadinimas": "Stirnų terasos",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.651201,
+    25.06954
+   ],
+   "osm_id": 7028682839
+  },
+  {
+   "pavadinimas": "Sudervė",
+   "tipas": "village",
+   "koordinates": [
+    54.779716,
+    25.087075
+   ],
+   "osm_id": 60459884
+  },
+  {
+   "pavadinimas": "Talkotiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.619146,
+    25.362157
+   ],
+   "osm_id": 2688188541
+  },
+  {
+   "pavadinimas": "Tekliūnai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.829538,
+    25.261498
+   ],
+   "osm_id": 3454440049
+  },
+  {
+   "pavadinimas": "Tintiniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.827426,
+    25.092578
+   ],
+   "osm_id": 6832819591
+  },
+  {
+   "pavadinimas": "Totorinė",
+   "tipas": "village",
+   "koordinates": [
+    54.574045,
+    25.321537
+   ],
+   "osm_id": 2361410058
+  },
+  {
+   "pavadinimas": "Totoriškės",
+   "tipas": "village",
+   "koordinates": [
+    54.579209,
+    25.405144
+   ],
+   "osm_id": 3543635002
+  },
+  {
+   "pavadinimas": "Trakų Vokė",
+   "tipas": "suburb",
+   "koordinates": [
+    54.628478,
+    25.105895
+   ],
+   "osm_id": 32626285
+  },
+  {
+   "pavadinimas": "Turgaičiai",
+   "tipas": "village",
+   "koordinates": [
+    54.596648,
+    25.052511
+   ],
+   "osm_id": 3298204423
+  },
+  {
+   "pavadinimas": "Užlandžiai",
+   "tipas": "village",
+   "koordinates": [
+    54.675176,
+    25.116791
+   ],
+   "osm_id": 3536338173
+  },
+  {
+   "pavadinimas": "Užubaliai",
+   "tipas": "village",
+   "koordinates": [
+    54.772242,
+    25.196352
+   ],
+   "osm_id": 2054128907
+  },
+  {
+   "pavadinimas": "Užubrastis",
+   "tipas": "village",
+   "koordinates": [
+    54.595613,
+    25.083043
+   ],
+   "osm_id": 3569633726
+  },
+  {
+   "pavadinimas": "Užudvarionys",
+   "tipas": "village",
+   "koordinates": [
+    54.771727,
+    25.218354
+   ],
+   "osm_id": 3178482718
+  },
+  {
+   "pavadinimas": "Užuežerė",
+   "tipas": "village",
+   "koordinates": [
+    54.796095,
+    25.098418
+   ],
+   "osm_id": 2465663639
+  },
+  {
+   "pavadinimas": "Užugiesviai",
+   "tipas": "village",
+   "koordinates": [
+    54.841615,
+    25.090564
+   ],
+   "osm_id": 3668195692
+  },
+  {
+   "pavadinimas": "Užuglobis",
+   "tipas": "village",
+   "koordinates": [
+    54.563616,
+    25.420624
+   ],
+   "osm_id": 3549609262
+  },
+  {
+   "pavadinimas": "Užugriovis",
+   "tipas": "village",
+   "koordinates": [
+    54.821522,
+    25.254346
+   ],
+   "osm_id": 2364172945
+  },
+  {
+   "pavadinimas": "Užukampis",
+   "tipas": "village",
+   "koordinates": [
+    54.616046,
+    25.061648
+   ],
+   "osm_id": 1499639011
+  },
+  {
+   "pavadinimas": "Užulaukis",
+   "tipas": "village",
+   "koordinates": [
+    54.804341,
+    25.108862
+   ],
+   "osm_id": 3538866536
+  },
+  {
+   "pavadinimas": "Užupėnai",
+   "tipas": "village",
+   "koordinates": [
+    54.566613,
+    25.369214
+   ],
+   "osm_id": 3053910252
+  },
+  {
+   "pavadinimas": "Vabaliai",
+   "tipas": "village",
+   "koordinates": [
+    54.817152,
+    25.13193
+   ],
+   "osm_id": 3413871064
+  },
+  {
+   "pavadinimas": "Vaidotai",
+   "tipas": "village",
+   "koordinates": [
+    54.60139,
+    25.17871
+   ],
+   "osm_id": 269082620
+  },
+  {
+   "pavadinimas": "Vaivadiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.720703,
+    25.096307
+   ],
+   "osm_id": 952080971
+  },
+  {
+   "pavadinimas": "Vaičiūniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.686585,
+    25.084666
+   ],
+   "osm_id": 1447029497
+  },
+  {
+   "pavadinimas": "Valai",
+   "tipas": "village",
+   "koordinates": [
+    54.705123,
+    25.066306
+   ],
+   "osm_id": 697590746
+  },
+  {
+   "pavadinimas": "Valčiūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.564411,
+    25.26539
+   ],
+   "osm_id": 806447325
+  },
+  {
+   "pavadinimas": "Vanaginė",
+   "tipas": "village",
+   "koordinates": [
+    54.776595,
+    25.279363
+   ],
+   "osm_id": 3454378466
+  },
+  {
+   "pavadinimas": "Varnalaukis",
+   "tipas": "village",
+   "koordinates": [
+    54.771867,
+    25.176289
+   ],
+   "osm_id": 3441321068
+  },
+  {
+   "pavadinimas": "Verkiai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.750657,
+    25.294767
+   ],
+   "osm_id": 268880329
+  },
+  {
+   "pavadinimas": "Vilkeliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.69962,
+    25.155188
+   ],
+   "osm_id": 3536338174
+  },
+  {
+   "pavadinimas": "Vilkpėdė",
+   "tipas": "suburb",
+   "koordinates": [
+    54.666744,
+    25.243777
+   ],
+   "osm_id": 670974668
+  },
+  {
+   "pavadinimas": "Virbeliškės",
+   "tipas": "village",
+   "koordinates": [
+    54.7453,
+    25.059222
+   ],
+   "osm_id": 3536338175
+  },
+  {
+   "pavadinimas": "Viršuliškės",
+   "tipas": "suburb",
+   "koordinates": [
+    54.705351,
+    25.228871
+   ],
+   "osm_id": 32332866
+  },
+  {
+   "pavadinimas": "Vydautiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.765442,
+    25.0977
+   ],
+   "osm_id": 2465663642
+  },
+  {
+   "pavadinimas": "Vėliučionys",
+   "tipas": "village",
+   "koordinates": [
+    54.657943,
+    25.446025
+   ],
+   "osm_id": 316987144
+  },
+  {
+   "pavadinimas": "Vėlybniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.837768,
+    25.056211
+   ],
+   "osm_id": 3458925680
+  },
+  {
+   "pavadinimas": "Zamečkavas",
+   "tipas": "village",
+   "koordinates": [
+    54.808729,
+    25.387491
+   ],
+   "osm_id": 2653534079
+  },
+  {
+   "pavadinimas": "Zasčiūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.551525,
+    25.394738
+   ],
+   "osm_id": 3549609263
+  },
+  {
+   "pavadinimas": "Zujūnai",
+   "tipas": "village",
+   "koordinates": [
+    54.727261,
+    25.180251
+   ],
+   "osm_id": 32598832
+  },
+  {
+   "pavadinimas": "Ąžuolinė",
+   "tipas": "village",
+   "koordinates": [
+    54.623459,
+    25.437292
+   ],
+   "osm_id": 3563154222
+  },
+  {
+   "pavadinimas": "Ąžuolynė",
+   "tipas": "village",
+   "koordinates": [
+    54.81603,
+    25.20914
+   ],
+   "osm_id": 3473668752
+  },
+  {
+   "pavadinimas": "Čekoniškės",
+   "tipas": "village",
+   "koordinates": [
+    54.736148,
+    25.080852
+   ],
+   "osm_id": 316032610
+  },
+  {
+   "pavadinimas": "Čimbariškės",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.833923,
+    25.244406
+   ],
+   "osm_id": 3543981478
+  },
+  {
+   "pavadinimas": "Šeškinė",
+   "tipas": "suburb",
+   "koordinates": [
+    54.712653,
+    25.252203
+   ],
+   "osm_id": 3665550854
+  },
+  {
+   "pavadinimas": "Šiaudinė",
+   "tipas": "village",
+   "koordinates": [
+    54.570261,
+    25.265084
+   ],
+   "osm_id": 1254081073
+  },
+  {
+   "pavadinimas": "Šiaudinė",
+   "tipas": "village",
+   "koordinates": [
+    54.620601,
+    25.446879
+   ],
+   "osm_id": 2974665461
+  },
+  {
+   "pavadinimas": "Šiaudinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.646926,
+    25.448604
+   ],
+   "osm_id": 3569631877
+  },
+  {
+   "pavadinimas": "Šilinė",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.811904,
+    25.291068
+   ],
+   "osm_id": 3543831470
+  },
+  {
+   "pavadinimas": "Šnipiškės",
+   "tipas": "suburb",
+   "koordinates": [
+    54.704657,
+    25.276327
+   ],
+   "osm_id": 59986915
+  },
+  {
+   "pavadinimas": "Švedai",
+   "tipas": "village",
+   "koordinates": [
+    54.783085,
+    25.138242
+   ],
+   "osm_id": 3440573494
+  },
+  {
+   "pavadinimas": "Šveicarai",
+   "tipas": "village",
+   "koordinates": [
+    54.573766,
+    25.434783
+   ],
+   "osm_id": 2345200485
+  },
+  {
+   "pavadinimas": "Šventininkai",
+   "tipas": "village",
+   "koordinates": [
+    54.57901,
+    25.063333
+   ],
+   "osm_id": 3569631878
+  },
+  {
+   "pavadinimas": "Šventininkai",
+   "tipas": "village",
+   "koordinates": [
+    54.584074,
+    25.050017
+   ],
+   "osm_id": 411801347
+  },
+  {
+   "pavadinimas": "Žali kalnai",
+   "tipas": "neighbourhood",
+   "koordinates": [
+    54.678707,
+    25.387232
+   ],
+   "osm_id": 12000850149
+  },
+  {
+   "pavadinimas": "Žemaguliai",
+   "tipas": "village",
+   "koordinates": [
+    54.780122,
+    25.065918
+   ],
+   "osm_id": 3538868553
+  },
+  {
+   "pavadinimas": "Žemieji Rusokai",
+   "tipas": "hamlet",
+   "koordinates": [
+    54.806479,
+    25.214084
+   ],
+   "osm_id": 3441236287
+  },
+  {
+   "pavadinimas": "Žirmūnai",
+   "tipas": "suburb",
+   "koordinates": [
+    54.715177,
+    25.301289
+   ],
+   "osm_id": 32332873
+  },
+  {
+   "pavadinimas": "Žodiškės",
+   "tipas": "village",
+   "koordinates": [
+    54.824807,
+    25.232107
+   ],
+   "osm_id": 2920136436
+  },
+  {
+   "pavadinimas": "Žvėrynas",
+   "tipas": "suburb",
+   "koordinates": [
+    54.694633,
+    25.251033
+   ],
+   "osm_id": 32332864
+  }
+ ]
+}
