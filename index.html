@@ -94,6 +94,11 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 .leaflet-popup-content td:first-child{color:#667;padding-right:10px;white-space:nowrap}
 .leaflet-popup-content button{margin-top:10px;width:100%;padding:8px;border:0;border-radius:7px;
   background:var(--tamsi);color:#fff;font-size:13.5px;font-weight:600;cursor:pointer}
+.skleidziamas select{width:100%;padding:8px;border:1px solid #cfd6e2;border-radius:9px;font-size:14px;background:#f8fafc;margin:4px 0 8px}
+.skleidziamas .kpi{font-size:14px;font-weight:650;color:var(--tamsi);background:#f2f6ff;border-radius:10px;padding:9px 11px;margin:10px 0;line-height:1.5}
+.skleidziamas .pasirinkti{font-size:13.5px;line-height:1.6}
+.skleidziamas .pasirinkti button{border:0;background:#eef1f6;border-radius:999px;padding:3px 9px;margin:2px 2px 2px 0;cursor:pointer;font-size:13px}
+.skleidziamas .stulpeliai{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
 @media (max-width:720px){
   header{padding:9px 10px 7px}
   .pav-blokas{min-width:0}
@@ -125,6 +130,7 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     <button type="button" data-panelis="paskirtis">Paskirtis</button>
     <button type="button" data-panelis="laikotarpis">Laikotarpis</button>
     <button type="button" data-panelis="filtrai">Filtrai</button>
+    <button type="button" data-panelis="prekyba">Prekybos centrai</button>
     <button type="button" id="aplink-mygtukas" class="pagrindinis">Kas planuojama aplink mane?</button>
     <button type="button" id="apie-mygtukas">Apie</button>
   </nav>
@@ -169,6 +175,38 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     </div>
   </div>
 
+  <div class="skleidziamas" id="panelis-prekyba">
+    <h3>Prekybos centrai ir tinklai</h3>
+    <label><input type="checkbox" id="pc-ijungtas"> <strong>Rodyti sluoksnį</strong></label>
+    <div id="pc-valdikliai" style="display:none">
+      <h3 style="margin-top:12px">Tinklai</h3>
+      <div id="pc-tinklai"></div>
+      <h3 style="margin-top:12px">Dydis (aprėpties klasė)</h3>
+      <div id="pc-klases" class="stulpeliai"></div>
+      <h3 style="margin-top:12px">Aprėpties zona</h3>
+      <label><input type="radio" name="pc-rezimas" value="pirmine" checked>Pirminė traukos zona</label>
+      <label><input type="radio" name="pc-rezimas" value="platesne">Platesnė zona (~1,85×)</label>
+      <label><input type="radio" name="pc-rezimas" value="pesciuju">Tik pėsčiųjų aprėptis (800 m)</label>
+      <label><input type="checkbox" id="pc-apreptis" checked>Rodyti aprėpties apskritimus</label>
+      <label><input type="checkbox" id="pc-white">Rodyti „white spots“ – apgyvendintas teritorijas be aprėpties</label>
+      <label for="pc-poreikis" style="display:block;padding:5px 0 0">White spots pagal poreikį</label>
+      <select id="pc-poreikis">
+        <option value="pasirinkti">Pagal pasirinktus tinklus / centrus</option>
+        <option value="patogumo">Nėra parduotuvės pėsčiomis (800 m, visi tinklai)</option>
+        <option value="supermarketas">Nėra supermarketo ar didesnio (visi tinklai)</option>
+        <option value="diskontas">Nėra diskonto parduotuvės (Lidl, Mere)</option>
+      </select>
+      <div class="kpi" id="pc-kpi"></div>
+      <div class="pasirinkti" id="pc-pasirinkti"></div>
+      <p>Punktyrinis apskritimas – orientacinė pirminė traukos zona pagal parduotuvės formatą.
+      Tai nėra išmatuota pirkėjų kilmės teritorija ir neįvertina gatvių, barjerų, konkurentų,
+      kainų ar gyventojų tankio. „White spot“ – apgyvendinta teritorija (tankis &gt;500 gyv./km²,
+      fragmentai ≥2 ha ir ≥300 gyventojų) už pasirinktos aprėpties: vieta klausimui apie plėtrą,
+      ne investicinis patarimas. Prislopinti taškai – už savivaldybės ribos (~3 km buferis).</p>
+      <p>Duomenys: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL), formatai pagal tinklų skelbimus.</p>
+    </div>
+  </div>
+
   <div class="skleidziamas" id="panelis-aplink">
     <h3>Kas planuojama 500 m aplink?</h3>
     <p>Pasirinkite savo vietą, įveskite adresą paieškoje arba spustelėkite tašką žemėlapyje – parodysime planuojamus, projektuojamus ir leidimus turinčius objektus 500 m spinduliu.</p>
@@ -203,6 +241,22 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
     objekto kortelėje nurodytas ribų šaltinis, vietos tikslumas ir projekto apimties tikslumas.
     Ribos informacinės, duomenys gali keistis – prieš priimdami sprendimus patikrinkite oficialiuose šaltiniuose.</p>
     <p>Statytojo duomenų savivaldybė viešai neskelbia, todėl kortelėje rodomas projekto autorius ir vadovas.</p>
+    <h3>Prekybos centrai</h3>
+    <p>Atskiru mygtuku „Prekybos centrai“ įjungiamas veikiančių maisto parduotuvių ir prekybos
+    centrų sluoksnis: Maxima, IKI, Rimi, Lidl, Norfa, Aibė, Express Market, Mere ir prekybos
+    centrai, kiekvienas pagal dydžio formatą (Maxima X / XX / XXX / XXXX ir kt.). Punktyrinis
+    apskritimas – orientacinė pirminė traukos zona pagal formatą (600 m patogumo parduotuvei,
+    800 m Maxima X, 1,5 km supermarketui, 1,8 km Lidl, 3,5 km hipermarketui, 5 km Maxima XXXX).
+    Tai nėra išmatuota pirkėjų kilmės teritorija ir neįvertina gatvių, barjerų, konkurentų,
+    kainų ar gyventojų tankio. Teritorija už apskritimo nereiškia, kad ten nėra pirkėjų, o
+    teritorija viduje – kad parduotuvė patogiai pasiekiama iš kiekvieno taško.</p>
+    <p>„White spots“ – apgyvendintos teritorijos (gyventojų tankis &gt;500 gyv./km²) už pasirinktų
+    centrų aprėpties, su gyventojų skaičiumi be aprėpties. Tai vietos klausimui apie komercinę
+    plėtrą, ne investicinis patarimas: aprėptis nėra paklausa, o formatas nėra pardavimo plotas.</p>
+    <p>Parduotuvių duomenys: © <a href="https://www.openstreetmap.org/copyright" target="_blank"
+    rel="noopener">OpenStreetMap contributors</a>, licencija
+    <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">ODbL</a>;
+    formatai pagal tinklų skelbimus, pavienės klaidos galimos.</p>
     <h3>Paieška</h3>
     <p>Ieškoti galima pagal adresą, gatvę, projekto ar komercinį pavadinimą (pvz., „Sakai“),
     vystytoją ir projekto autorių. Jei objekto nerandama, paieška pasiūlys ieškoti adreso ir
@@ -676,6 +730,307 @@ map.on('click', e => {
   document.getElementById('aplink-busena').textContent = '';
   rodytiAplink([e.latlng.lat, e.latlng.lng], 'pasirinktas taškas žemėlapyje');
 });
+
+/* --- Prekybos centrai: taškai, aprėptis, white spots --- */
+const PC_KLASES = {
+  patogumo: 'Patogumo parduotuvė', vietine: 'Vietinė parduotuvė',
+  supermarketas: 'Supermarketas', diskontas: 'Diskonto supermarketas',
+  didelis_supermarketas: 'Didelis supermarketas', hipermarketas: 'Hipermarketas',
+  regioninis: 'Regioninis hipermarketas', prekybos_centras: 'Prekybos centras'};
+const PC_RANGAS = {patogumo: 4, vietine: 5, supermarketas: 6, diskontas: 6,
+  didelis_supermarketas: 7, hipermarketas: 8, regioninis: 9, prekybos_centras: 8};
+map.createPane('pcWhite'); map.getPane('pcWhite').style.zIndex = 340;
+map.createPane('pcApreptis'); map.getPane('pcApreptis').style.zIndex = 360;
+map.createPane('pcTaskai'); map.getPane('pcTaskai').style.zIndex = 620;
+let pcDuomenys = null, pcMaske = null, pcSluoksnis = L.layerGroup(),
+    pcPasirinkti = new Set(), pcKraunama = false;
+
+const pcRezimas = () => document.querySelector('[name="pc-rezimas"]:checked').value;
+function pcSpindulys(c, rezimas) {
+  if (rezimas === 'pesciuju') return 800;
+  const bazinis = c.spindulys_m || pcDuomenys.klases[c.klase] || 800;
+  return rezimas === 'platesne' ? Math.round(bazinis * 1.85) : bazinis;
+}
+const pcTinklasIj = t => {
+  const el = document.querySelector(`[data-pc-tinklas="${t}"]`);
+  return el ? el.checked : false;
+};
+const pcKlaseIj = k => {
+  const el = document.querySelector(`[data-pc-klase="${k}"]`);
+  return el ? el.checked : false;
+};
+function pcMatomi() {
+  if (!pcDuomenys) return [];
+  return pcDuomenys.centrai.filter(c =>
+    pcTinklasIj(c.tinklas) && pcKlaseIj(c.klase) &&
+    (!pcPasirinkti.size || pcPasirinkti.has(c.id)));
+}
+function gyventojai(n) {
+  const d = n % 10, s = n % 100;
+  const zodis = (d === 1 && s !== 11) ? 'gyventojas'
+    : (d >= 2 && d <= 9 && !(s >= 11 && s <= 19)) ? 'gyventojai' : 'gyventojų';
+  return `${n.toLocaleString('lt-LT')} ${zodis}`;
+}
+
+function pcWhiteSpots() {
+  /* Grąžina {celes: [[lat,lng,gyv],...] fragmentuose, gyventojai, fragmentai}
+     arba null, jei maskė dar neįkelta. */
+  if (!pcMaske || !pcDuomenys) return null;
+  const poreikis = document.getElementById('pc-poreikis').value;
+  const rezimas = pcRezimas();
+  let centrai;
+  if (poreikis === 'pasirinkti') {
+    centrai = pcMatomi().map(c => ({c, r: pcSpindulys(c, rezimas)}));
+  } else if (poreikis === 'patogumo') {
+    centrai = pcDuomenys.centrai.filter(c => c.tinklas !== 'prekybos-centras')
+      .map(c => ({c, r: 800}));
+  } else if (poreikis === 'supermarketas') {
+    centrai = pcDuomenys.centrai.filter(c =>
+      ['supermarketas', 'diskontas', 'didelis_supermarketas',
+       'hipermarketas', 'regioninis'].includes(c.klase))
+      .map(c => ({c, r: pcSpindulys(c, rezimas === 'pesciuju' ? 'pirmine' : rezimas)}));
+  } else { /* diskontas */
+    centrai = pcDuomenys.centrai.filter(c => c.klase === 'diskontas')
+      .map(c => ({c, r: pcSpindulys(c, rezimas === 'pesciuju' ? 'pirmine' : rezimas)}));
+  }
+  /* Plokštuminės koordinatės metrais greitam atstumui. */
+  const kx = 111320 * Math.cos(54.69 * Math.PI / 180), ky = 110540;
+  const taskai = centrai.map(({c, r}) =>
+    ({x: c.koordinates[1] * kx, y: c.koordinates[0] * ky, r}));
+  const neapreptos = new Map();
+  for (const [lat, lng, gyv] of pcMaske.celes) {
+    const x = lng * kx, y = lat * ky;
+    let aprepta = false;
+    for (const t of taskai) {
+      const dx = x - t.x, dy = y - t.y;
+      if (dx * dx + dy * dy <= t.r * t.r) { aprepta = true; break; }
+    }
+    if (!aprepta)
+      neapreptos.set(Math.round(x / 100) + ',' + Math.round(y / 100), [lat, lng, gyv]);
+  }
+  /* Fragmentai BFS gretimomis celėmis; lieka ≥2 ha (2 celės) ir ≥300 gyv. */
+  const likusios = [], aplankytos = new Set();
+  let gyventoju = 0, fragmentu = 0;
+  for (const raktas of neapreptos.keys()) {
+    if (aplankytos.has(raktas)) continue;
+    const eile = [raktas], fragmentas = [];
+    aplankytos.add(raktas);
+    while (eile.length) {
+      const k = eile.pop();
+      fragmentas.push(neapreptos.get(k));
+      const [ix, iy] = k.split(',').map(Number);
+      for (const g of [[ix + 1, iy], [ix - 1, iy], [ix, iy + 1], [ix, iy - 1]]) {
+        const gk = g[0] + ',' + g[1];
+        if (neapreptos.has(gk) && !aplankytos.has(gk)) {
+          aplankytos.add(gk); eile.push(gk);
+        }
+      }
+    }
+    const suma = fragmentas.reduce((s, c) => s + c[2], 0);
+    if (fragmentas.length >= 2 && suma >= 300) {
+      likusios.push(...fragmentas);
+      gyventoju += suma;
+      fragmentu++;
+    }
+  }
+  return {celes: likusios, gyventojai: Math.round(gyventoju), fragmentai: fragmentu};
+}
+
+function braizytiPc() {
+  pcSluoksnis.clearLayers();
+  const ijungtas = document.getElementById('pc-ijungtas').checked;
+  const kpi = document.getElementById('pc-kpi');
+  if (!ijungtas || !pcDuomenys) { kpi.textContent = ''; return; }
+  const rezimas = pcRezimas();
+  const rodytiAprepti = document.getElementById('pc-apreptis').checked;
+  const matomi = pcMatomi();
+  const mastelis = map.getZoom();
+  let white = null;
+  if (document.getElementById('pc-white').checked) {
+    white = pcWhiteSpots();
+    if (white) {
+      const dLat = 50 / 110540, dLng = 50 / (111320 * Math.cos(54.69 * Math.PI / 180));
+      for (const [lat, lng, gyv] of white.celes)
+        L.rectangle([[lat - dLat, lng - dLng], [lat + dLat, lng + dLng]],
+          {pane: 'pcWhite', stroke: false, fillColor: '#dc2626', interactive: false,
+           fillOpacity: Math.min(0.65, 0.22 + gyv / 220)}).addTo(pcSluoksnis);
+    }
+  }
+  for (const c of matomi) {
+    const spalvaT = (pcDuomenys.tinklai[c.tinklas] || {}).spalva || '#14213d';
+    const buferis = c.zona === 'buferis';
+    if (rodytiAprepti)
+      L.circle(c.koordinates, {pane: 'pcApreptis', radius: pcSpindulys(c, rezimas),
+        color: spalvaT, weight: 1.5, dashArray: '6 5', interactive: false,
+        opacity: buferis ? 0.4 : 0.8, fillColor: spalvaT,
+        fillOpacity: buferis ? 0.02 : 0.05}).addTo(pcSluoksnis);
+    if (mastelis < 12 && PC_RANGAS[c.klase] < 7) continue;
+    const zyme = L.circleMarker(c.koordinates,
+      {pane: 'pcTaskai', radius: PC_RANGAS[c.klase] || 5, color: '#fff', weight: 1.6,
+       fillColor: spalvaT, fillOpacity: buferis ? 0.45 : 0.95});
+    if (mastelis >= 15 && PC_RANGAS[c.klase] >= 7)
+      zyme.bindTooltip(c.pavadinimas, {permanent: true, direction: 'top',
+        offset: [0, -8], className: 'pc-etikete'});
+    zyme.on('click', () => rodytiCentra(c.id));
+    zyme.addTo(pcSluoksnis);
+  }
+  const cd = matomi.length % 10, cs = matomi.length % 100;
+  const centrasZodis = (cd === 1 && cs !== 11) ? 'centras'
+    : (cd >= 2 && cd <= 9 && !(cs >= 11 && cs <= 19)) ? 'centrai' : 'centrų';
+  kpi.textContent = `Rodoma ${matomi.length} ${centrasZodis}` +
+    (pcPasirinkti.size ? ` (pasirinkta ${pcPasirinkti.size})` : '') +
+    (white ? ` · gyventojų be aprėpties: ${gyventojai(white.gyventojai)}` +
+      ` (${white.fragmentai} teritorijų)` : '');
+  pcPasirinktiHtml();
+}
+
+function pcPasirinktiHtml() {
+  const el = document.getElementById('pc-pasirinkti');
+  if (!pcPasirinkti.size) { el.innerHTML = ''; return; }
+  const vardai = [...pcPasirinkti].map(id => {
+    const c = pcDuomenys.centrai.find(x => x.id === id);
+    return c ? `<button type="button" data-pc-salinti="${esc(id)}"
+      title="Pašalinti iš pasirinkimo">${esc(c.pavadinimas)} ✕</button>` : '';
+  }).join('');
+  el.innerHTML = `Pasirinkti centrai: ${vardai}
+    <button type="button" id="pc-isvalyti-pasirinkima">Išvalyti pasirinkimą</button>`;
+  el.querySelectorAll('[data-pc-salinti]').forEach(b => b.addEventListener('click', () => {
+    pcPasirinkti.delete(b.dataset.pcSalinti); braizytiPc();
+  }));
+  document.getElementById('pc-isvalyti-pasirinkima').addEventListener('click', () => {
+    pcPasirinkti.clear(); braizytiPc();
+  });
+}
+
+window.rodytiCentra = id => {
+  const c = pcDuomenys && pcDuomenys.centrai.find(x => x.id === id);
+  if (!c) return;
+  const tinklas = pcDuomenys.tinklai[c.tinklas] || {};
+  const pirmine = pcSpindulys(c, 'pirmine');
+  atidarytiPanele(`
+    <button id="uzdaryti" onclick="uzdarytiPanele()" aria-label="Uždaryti">✕</button>
+    <span class="busena" style="background:${esc(tinklas.spalva || '#14213d')}">${esc(tinklas.pavadinimas || c.tinklas)}</span><span class="tipas">${esc(PC_KLASES[c.klase] || c.klase)}</span>
+    <h2>${esc(c.pavadinimas)}</h2>
+    <div class="adresas">${esc(c.adresas || '')}${c.zona === 'buferis' ? ' (už savivaldybės ribos)' : ''}</div>
+    <table class="faktai">
+      ${eilute('Tinklas', tinklas.pavadinimas)}
+      ${eilute('Formatas', c.formatas)}
+      ${eilute('Dydžio klasė', PC_KLASES[c.klase])}
+      ${eilute('Aprėpties spindulys (pirminė zona)',
+        pirmine >= 1000 ? (pirmine / 1000).toFixed(1).replace('.', ',') + ' km' : pirmine + ' m')}
+      ${eilute('Būsena', c.busena === 'veikia' ? 'Veikia' : c.busena)}
+      ${eilute('Pastaba', c.pastaba)}
+      ${eilute('Patikrinta', c.patikrinimo_data)}
+    </table>
+    <div class="mygtukai">
+      <a href="#" onclick="return pcTikSis(event, '${esc(c.id)}')">Rodyti tik šio centro aprėptį</a>
+      <a class="antraeilis" href="#" onclick="return pcPrideti(event, '${esc(c.id)}')">${pcPasirinkti.has(c.id) ? 'Pašalinti iš pasirinkimo' : 'Pridėti prie pasirinkimo'}</a>
+      ${c.saltinio_url ? `<a class="antraeilis" target="_blank" rel="noopener" href="${esc(c.saltinio_url)}">Objektas OpenStreetMap</a>` : ''}
+      <a class="antraeilis" href="?centras=${encodeURIComponent(c.id)}"
+        onclick="return kopijuotiNuoroda(event)">Kopijuoti nuorodą į šį centrą</a>
+    </div>
+    <p class="pastaba">Punktyrinis apskritimas – orientacinė pirminė traukos zona pagal formatą,
+    ne išmatuota pirkėjų teritorija. Duomenys: © OpenStreetMap contributors (ODbL).</p>`);
+  history.replaceState(null, '', '?centras=' + encodeURIComponent(id));
+};
+
+function pcIjungiCentra(c) {
+  document.getElementById('pc-ijungtas').checked = true;
+  document.getElementById('pc-valdikliai').style.display = '';
+  const t = document.querySelector(`[data-pc-tinklas="${c.tinklas}"]`);
+  const k = document.querySelector(`[data-pc-klase="${c.klase}"]`);
+  if (t) t.checked = true;
+  if (k) k.checked = true;
+}
+window.pcTikSis = (e, id) => {
+  e.preventDefault();
+  const c = pcDuomenys.centrai.find(x => x.id === id);
+  pcPasirinkti = new Set([id]);
+  pcIjungiCentra(c);
+  braizytiPc();
+  map.setView(c.koordinates, Math.max(map.getZoom(), 14));
+  return false;
+};
+window.pcPrideti = (e, id) => {
+  e.preventDefault();
+  const c = pcDuomenys.centrai.find(x => x.id === id);
+  if (pcPasirinkti.has(id)) pcPasirinkti.delete(id); else pcPasirinkti.add(id);
+  pcIjungiCentra(c);
+  braizytiPc();
+  rodytiCentra(id);
+  return false;
+};
+
+async function ikeltiPc() {
+  if (pcDuomenys || pcKraunama) return;
+  pcKraunama = true;
+  try {
+    pcDuomenys = await fetch('data/prekybos-centrai.json').then(r => r.json());
+    const tinkluEl = document.getElementById('pc-tinklai');
+    tinkluEl.innerHTML = Object.entries(pcDuomenys.tinklai).map(([raktas, t]) => {
+      const kiek = pcDuomenys.centrai.filter(c => c.tinklas === raktas).length;
+      const ijungtas = raktas !== 'prekybos-centras';
+      return `<label><input type="checkbox" data-pc-tinklas="${esc(raktas)}"${ijungtas ? ' checked' : ''}>
+        <i style="background:${esc(t.spalva)}"></i>${esc(t.pavadinimas)}
+        <span class="kiek">(${kiek})</span></label>`;
+    }).join('');
+    document.getElementById('pc-klases').innerHTML =
+      Object.keys(PC_KLASES).filter(k => pcDuomenys.klases[k]).map(k => {
+        const kiek = pcDuomenys.centrai.filter(c => c.klase === k).length;
+        const r = pcDuomenys.klases[k];
+        return `<label><input type="checkbox" data-pc-klase="${k}" checked>
+          ${esc(PC_KLASES[k])} <span class="kiek">(${kiek}, ${r >= 1000
+            ? (r / 1000).toFixed(1).replace('.', ',') + ' km' : r + ' m'})</span></label>`;
+      }).join('');
+    document.querySelectorAll('[data-pc-tinklas],[data-pc-klase]')
+      .forEach(el => el.addEventListener('change', braizytiPc));
+    pcSluoksnis.addTo(map);
+  } catch (e) {
+    document.getElementById('pc-kpi').textContent = 'Prekybos centrų duomenų įkelti nepavyko.';
+  }
+  pcKraunama = false;
+}
+async function ikeltiMaske() {
+  if (pcMaske) return;
+  try {
+    pcMaske = await fetch('data/gyvenamoji-maske.json').then(r => r.json());
+  } catch (e) {
+    document.getElementById('pc-kpi').textContent = 'Gyventojų tinklelio įkelti nepavyko.';
+  }
+}
+document.getElementById('pc-ijungtas').addEventListener('change', async e => {
+  document.getElementById('pc-valdikliai').style.display = e.target.checked ? '' : 'none';
+  if (e.target.checked) {
+    await ikeltiPc();
+    if (document.getElementById('pc-white').checked) await ikeltiMaske();
+  }
+  braizytiPc();
+});
+document.querySelectorAll('[name="pc-rezimas"],#pc-apreptis,#pc-poreikis')
+  .forEach(el => el.addEventListener('change', braizytiPc));
+document.getElementById('pc-white').addEventListener('change', async e => {
+  if (e.target.checked) await ikeltiMaske();
+  braizytiPc();
+});
+let pcPaskutinisMastelis = map.getZoom();
+map.on('zoomend', () => {
+  const z = map.getZoom();
+  if ((pcPaskutinisMastelis < 12) !== (z < 12) ||
+      (pcPaskutinisMastelis < 15) !== (z < 15)) braizytiPc();
+  pcPaskutinisMastelis = z;
+});
+/* ?centras=<id> – atidaryti sluoksnį ir kortelę iš nuorodos. */
+(async () => {
+  const id = new URLSearchParams(location.search).get('centras');
+  if (!id) return;
+  await ikeltiPc();
+  const c = pcDuomenys && pcDuomenys.centrai.find(x => x.id === id);
+  if (!c) return;
+  pcIjungiCentra(c);
+  braizytiPc();
+  map.setView(c.koordinates, 15);
+  rodytiCentra(id);
+})();
 
 /* --- Viršutinės juostos paneliai ir Apie --- */
 function uzdarytiPanelius() {
