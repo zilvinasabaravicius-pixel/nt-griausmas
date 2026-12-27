@@ -99,6 +99,17 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
 .skleidziamas .pasirinkti{font-size:13.5px;line-height:1.6}
 .skleidziamas .pasirinkti button{border:0;background:#eef1f6;border-radius:999px;padding:3px 9px;margin:2px 2px 2px 0;cursor:pointer;font-size:13px}
 .skleidziamas .stulpeliai{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+#panelis-prekyba{width:min(440px,calc(100vw - 28px));max-height:calc(100vh - 140px);overflow-y:auto}
+#pc-reitingas{display:none;margin-top:12px}
+#pc-reitingas-sarasas{max-height:300px;overflow-y:auto;border:1px solid var(--ruba);border-radius:10px}
+#pc-reitingas-sarasas button{display:block;width:100%;text-align:left;border:0;background:#fff;
+  padding:8px 11px;cursor:pointer;border-bottom:1px solid #f0f3f7;font-size:13.5px;line-height:1.45}
+#pc-reitingas-sarasas button:last-child{border-bottom:0}
+#pc-reitingas-sarasas button:hover{background:#f2f6ff}
+#pc-reitingas-sarasas .pc-r-pav{font-weight:650;color:var(--tamsi)}
+#pc-reitingas-sarasas .pc-r-sub{color:var(--pilka);font-size:12.5px}
+#pc-reitingas-sarasas .pc-r-eil{display:block;color:#39445a}
+#pc-reitingas .pc-r-ispejimas{font-size:12.5px;color:var(--pilka)}
 @media (max-width:720px){
   header{padding:9px 10px 7px}
   .pav-blokas{min-width:0}
@@ -198,12 +209,13 @@ ul.statiniai{margin:4px 0;padding-left:18px;font-size:14px;line-height:1.5}
       </select>
       <div class="kpi" id="pc-kpi"></div>
       <div class="pasirinkti" id="pc-pasirinkti"></div>
-      <p>Punktyrinis apskritimas – orientacinė pirminė traukos zona pagal parduotuvės formatą.
-      Tai nėra išmatuota pirkėjų kilmės teritorija ir neįvertina gatvių, barjerų, konkurentų,
-      kainų ar gyventojų tankio. „White spot“ – apgyvendinta teritorija (tankis &gt;500 gyv./km²,
-      fragmentai ≥2 ha ir ≥300 gyventojų) už pasirinktos aprėpties: vieta klausimui apie plėtrą,
-      ne investicinis patarimas. Prislopinti taškai – už savivaldybės ribos (~3 km buferis).</p>
-      <p>Duomenys: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL), formatai pagal tinklų skelbimus.</p>
+      <div id="pc-reitingas"></div>
+      <p>Punktyrinis apskritimas – orientacinė pirminė traukos zona pagal parduotuvės formatą,
+      ne išmatuota pirkėjų kilmės teritorija; neįvertina gatvių, barjerų, konkurentų ar kainų.
+      „White spot“ – apgyvendinta teritorija (tankis &gt;500 gyv./km², fragmentai ≥2 ha ir
+      ≥300 gyventojų) už pasirinktos aprėpties: vieta klausimui apie plėtrą, ne investicinis
+      patarimas. Prislopinti taškai – už savivaldybės ribos (~3 km buferis).</p>
+      <p>Duomenys: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL) – parduotuvės ir vietovių pavadinimai; formatai pagal tinklų skelbimus.</p>
     </div>
   </div>
 
@@ -742,8 +754,8 @@ const PC_RANGAS = {patogumo: 4, vietine: 5, supermarketas: 6, diskontas: 6,
 map.createPane('pcWhite'); map.getPane('pcWhite').style.zIndex = 340;
 map.createPane('pcApreptis'); map.getPane('pcApreptis').style.zIndex = 360;
 map.createPane('pcTaskai'); map.getPane('pcTaskai').style.zIndex = 620;
-let pcDuomenys = null, pcMaske = null, pcSluoksnis = L.layerGroup(),
-    pcPasirinkti = new Set(), pcKraunama = false;
+let pcDuomenys = null, pcMaske = null, pcVietoves = null,
+    pcSluoksnis = L.layerGroup(), pcPasirinkti = new Set(), pcKraunama = false;
 
 const pcRezimas = () => document.querySelector('[name="pc-rezimas"]:checked').value;
 function pcSpindulys(c, rezimas) {
@@ -771,10 +783,58 @@ function gyventojai(n) {
     : (d >= 2 && d <= 9 && !(s >= 11 && s <= 19)) ? 'gyventojai' : 'gyventojų';
   return `${n.toLocaleString('lt-LT')} ${zodis}`;
 }
+const pcAtstumas = m => m < 1000
+  ? `${Math.round(m / 10) * 10} m`
+  : `${(m / 1000).toFixed(1).replace('.', ',')} km`;
+/* Plokštuminis atstumas metrais – ta pati aproksimacija kaip aprėpties
+   skaičiavime pcWhiteSpots(), kad reitingo atstumai su ja derėtų. */
+const pcAtstumasM = (a, b) => Math.hypot(
+  (b[1] - a[1]) * 111320 * Math.cos(54.69 * Math.PI / 180),
+  (b[0] - a[0]) * 110540);
+/* Apvalinimas iki lyginio (x,5 – prie lyginio): teritorijų skaičiai
+   sutampa su 2026-12-27 reitingo lentele, kur .5 atsiranda iš
+   cenzūruotų celių 4,5 gyv. įverčio. Bendras KPI lieka Math.round. */
+const pcApvalinti = x => {
+  const f = Math.floor(x), d = x - f;
+  return d > 0.5 ? f + 1 : d < 0.5 ? f : (f % 2 === 0 ? f : f + 1);
+};
+/* Teritorijos pavadinimas – tik iš data/vietoves.json, nesugalvojamas:
+   artimiausia inkarinė vietovė (2026-12-27 reitingas) ≤1,5 km, kitaip
+   artimiausias OSM vietovės taškas ≤2 km, kitaip „Teritorija N“.
+   Jei centroidas toliau nuo taško, pridedama „apylinkės“. */
+function pcTeritorijosPavadinimas(centroidas, numeris) {
+  const artimiausia = sarasas => {
+    let geriausia = null;
+    for (const v of sarasas || []) {
+      const d = pcAtstumasM(centroidas, v.koordinates);
+      if (!geriausia || d < geriausia.atstumas_m)
+        geriausia = {vietove: v, atstumas_m: d};
+    }
+    return geriausia;
+  };
+  const suApylinkemis = (pavadinimas, d, riba) =>
+    d > riba && !pavadinimas.endsWith('apylinkės')
+      ? pavadinimas + ' apylinkės' : pavadinimas;
+  const inkarine = pcVietoves && artimiausia(pcVietoves.inkarines);
+  if (inkarine && inkarine.atstumas_m <= 1500)
+    return {pavadinimas: suApylinkemis(inkarine.vietove.pavadinimas,
+              inkarine.atstumas_m, 400),
+            papildoma: inkarine.vietove.seniunija || null};
+  const osm = pcVietoves && artimiausia(pcVietoves.vietoves);
+  if (osm && osm.atstumas_m <= 2000)
+    return {pavadinimas: suApylinkemis(osm.vietove.pavadinimas,
+              osm.atstumas_m, 800),
+            papildoma: null};
+  return {pavadinimas: `Teritorija ${numeris}`,
+          papildoma: centroidas.map(x => x.toFixed(4).replace('.', ',')).join(', ')};
+}
 
 function pcWhiteSpots() {
-  /* Grąžina {celes: [[lat,lng,gyv],...] fragmentuose, gyventojai, fragmentai}
-     arba null, jei maskė dar neįkelta. */
+  /* Grąžina {celes: [[lat,lng,gyv],...] fragmentuose, gyventojai,
+     fragmentai, teritorijos: [...] reitingui} arba null, jei maskė
+     dar neįkelta. Teritorija: {gyventojai, plotas_ha, tankis,
+     centroidas, ribos, pavadinimas, papildoma, artimiausia:
+     {pavadinimas, adresas, atstumas_m} | null}. */
   if (!pcMaske || !pcDuomenys) return null;
   const poreikis = document.getElementById('pc-poreikis').value;
   const rezimas = pcRezimas();
@@ -809,7 +869,7 @@ function pcWhiteSpots() {
       neapreptos.set(Math.round(x / 100) + ',' + Math.round(y / 100), [lat, lng, gyv]);
   }
   /* Fragmentai BFS gretimomis celėmis; lieka ≥2 ha (2 celės) ir ≥300 gyv. */
-  const likusios = [], aplankytos = new Set();
+  const likusios = [], aplankytos = new Set(), teritorijos = [];
   let gyventoju = 0, fragmentu = 0;
   for (const raktas of neapreptos.keys()) {
     if (aplankytos.has(raktas)) continue;
@@ -831,22 +891,103 @@ function pcWhiteSpots() {
       likusios.push(...fragmentas);
       gyventoju += suma;
       fragmentu++;
+      /* Reitingo eilutė: celė 100×100 m = 1 ha, centroidas svertinis
+         gyventojais, ribos – celių dėžė su pusės celės parašte. */
+      const centroidas = [
+        fragmentas.reduce((s, c) => s + c[0] * c[2], 0) / suma,
+        fragmentas.reduce((s, c) => s + c[1] * c[2], 0) / suma];
+      const dLat = 50 / ky, dLng = 50 / kx;
+      const lats = fragmentas.map(c => c[0]), lngs = fragmentas.map(c => c[1]);
+      /* Artimiausia iš centrų, pagal kuriuos skaičiuota aprėptis. */
+      let artimiausia = null;
+      for (const {c} of centrai) {
+        const d = pcAtstumasM(centroidas, c.koordinates);
+        if (!artimiausia || d < artimiausia.atstumas_m)
+          artimiausia = {pavadinimas: c.pavadinimas,
+                         adresas: c.adresas || null, atstumas_m: d};
+      }
+      teritorijos.push({
+        gyventojai: pcApvalinti(suma),
+        plotas_ha: fragmentas.length,
+        tankis: Math.round(suma / fragmentas.length * 10) / 10,
+        centroidas,
+        ribos: [[Math.min(...lats) - dLat, Math.min(...lngs) - dLng],
+                [Math.max(...lats) + dLat, Math.max(...lngs) + dLng]],
+        artimiausia});
     }
   }
-  return {celes: likusios, gyventojai: Math.round(gyventoju), fragmentai: fragmentu};
+  teritorijos.sort((a, b) => b.gyventojai - a.gyventojai);
+  teritorijos.forEach((t, i) =>
+    Object.assign(t, pcTeritorijosPavadinimas(t.centroidas, i + 1)));
+  return {celes: likusios, gyventojai: Math.round(gyventoju),
+          fragmentai: fragmentu, teritorijos};
+}
+
+/* Gyvas „white spots“ reitingas panelėje: perskaičiuojamas iš to paties
+   pcWhiteSpots() rezultato kaip KPI ir raudonos celės, todėl keičiasi
+   kartu su tinklais, pasirinktais centrais, aprėpties ir poreikio režimais. */
+function pcRodytiReitinga(white, rodyti) {
+  const el = document.getElementById('pc-reitingas');
+  if (!rodyti) { el.style.display = 'none'; el.innerHTML = ''; return; }
+  const senasSarasas = document.getElementById('pc-reitingas-sarasas');
+  const slinktis = senasSarasas ? senasSarasas.scrollTop : 0;
+  let h = '<h3>Teritorijos be aprėpties (reitingas)</h3>';
+  if (!white) {
+    h += '<p>Gyventojų tinklelis kraunamas arba jo įkelti nepavyko.</p>';
+  } else if (!white.teritorijos.length) {
+    h += '<p>Pagal dabartinius pasirinkimus teritorijų be aprėpties ' +
+         '(≥2 ha ir ≥300 gyventojų) nėra.</p>';
+  } else {
+    h += '<div id="pc-reitingas-sarasas">' + white.teritorijos.map((t, i) => {
+      const a = t.artimiausia;
+      const artimiausia = a
+        ? `Artimiausia: ${esc(a.pavadinimas)}${a.adresas ? ' ' + esc(a.adresas) : ''}` +
+          ` · ~${pcAtstumas(a.atstumas_m)}`
+        : 'Artimiausia: pagal pasirinkimą centrų nėra';
+      return `<button type="button" data-pc-teritorija="${i}">
+        <span class="pc-r-pav">${i + 1}. ${esc(t.pavadinimas)}</span>${t.papildoma
+          ? ` <span class="pc-r-sub">${esc(t.papildoma)}</span>` : ''}
+        <span class="pc-r-eil">${gyventojai(t.gyventojai)} · ` +
+          `${t.plotas_ha.toLocaleString('lt-LT')} ha · ` +
+          `${t.tankis.toFixed(1).replace('.', ',')} gyv./ha</span>
+        <span class="pc-r-eil">${artimiausia}</span></button>`;
+    }).join('') + '</div>';
+  }
+  h += '<p class="pc-r-ispejimas">Didžiausia dėmė nebūtinai yra geriausia ' +
+       'vieta supermarketui – žiūrėkite ir tankį: sodų pakraščiuose jis mažas. ' +
+       'Aprėptis orientacinė, skaičiai apvalinti, todėl teritorijų suma gali ' +
+       'keliais gyventojais skirtis nuo bendro skaičiaus.</p>';
+  el.innerHTML = h;
+  el.style.display = '';
+  const sarasas = document.getElementById('pc-reitingas-sarasas');
+  if (sarasas) sarasas.scrollTop = slinktis;
+  el.querySelectorAll('[data-pc-teritorija]').forEach(b =>
+    b.addEventListener('click', () => {
+      const t = white.teritorijos[+b.dataset.pcTeritorija];
+      if (!t) return;
+      /* Telefone panelė dengia beveik visą ekraną – uždarome, kad
+         priartinta teritorija būtų matoma. */
+      if (window.innerWidth <= 720) uzdarytiPanelius();
+      map.fitBounds(t.ribos, {padding: [30, 30], maxZoom: 14});
+    }));
 }
 
 function braizytiPc() {
   pcSluoksnis.clearLayers();
   const ijungtas = document.getElementById('pc-ijungtas').checked;
   const kpi = document.getElementById('pc-kpi');
-  if (!ijungtas || !pcDuomenys) { kpi.textContent = ''; return; }
+  if (!ijungtas || !pcDuomenys) {
+    kpi.textContent = '';
+    pcRodytiReitinga(null, false);
+    return;
+  }
   const rezimas = pcRezimas();
   const rodytiAprepti = document.getElementById('pc-apreptis').checked;
   const matomi = pcMatomi();
   const mastelis = map.getZoom();
+  const whiteIj = document.getElementById('pc-white').checked;
   let white = null;
-  if (document.getElementById('pc-white').checked) {
+  if (whiteIj) {
     white = pcWhiteSpots();
     if (white) {
       const dLat = 50 / 110540, dLng = 50 / (111320 * Math.cos(54.69 * Math.PI / 180));
@@ -882,6 +1023,7 @@ function braizytiPc() {
     (white ? ` · gyventojų be aprėpties: ${gyventojai(white.gyventojai)}` +
       ` (${white.fragmentai} teritorijų)` : '');
   pcPasirinktiHtml();
+  pcRodytiReitinga(white, whiteIj);
 }
 
 function pcPasirinktiHtml() {
@@ -990,13 +1132,30 @@ async function ikeltiPc() {
   }
   pcKraunama = false;
 }
-async function ikeltiMaske() {
-  if (pcMaske) return;
+async function ikeltiVietoves() {
+  if (pcVietoves) return;
   try {
-    pcMaske = await fetch('data/gyvenamoji-maske.json').then(r => r.json());
+    const d = await fetch('data/vietoves.json').then(r => {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+    pcVietoves = {inkarines: d.inkarines || [], vietoves: d.vietoves || []};
   } catch (e) {
-    document.getElementById('pc-kpi').textContent = 'Gyventojų tinklelio įkelti nepavyko.';
+    /* Be vietovių failo reitingas veikia toliau, tik pavadinimai
+       lieka „Teritorija N“; kitą kartą įjungiant bandoma vėl. */
+    pcVietoves = null;
   }
+}
+async function ikeltiMaske() {
+  const darbai = [ikeltiVietoves()];
+  if (!pcMaske) darbai.push((async () => {
+    try {
+      pcMaske = await fetch('data/gyvenamoji-maske.json').then(r => r.json());
+    } catch (e) {
+      document.getElementById('pc-kpi').textContent = 'Gyventojų tinklelio įkelti nepavyko.';
+    }
+  })());
+  await Promise.all(darbai);
 }
 document.getElementById('pc-ijungtas').addEventListener('change', async e => {
   document.getElementById('pc-valdikliai').style.display = e.target.checked ? '' : 'none';
