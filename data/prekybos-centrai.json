@@ -1,0 +1,5164 @@
+{
+ "_pastaba": "Veikiantys prekybos centrai ir maisto parduotuvės Vilniaus miesto savivaldybėje (su Grigiškėmis) ir ~3 km buferyje už ribos (zona=buferis, žemėlapyje prislopinti). Formatas pagal OSM name/brand/type + rankinį žodyną prekybos_centrai.py; aprėpties spindulys pagal klasę (klases), jei spindulys_m nenurodytas atskirai. Šaltinis: OpenStreetMap (ODbL) + rankinės pataisos. Neįtraukti: degalinių parduotuvės (Circle K, Viada), Promo Cash&Carry, Čia ir smulkios parduotuvės be tinklo.",
+ "tinklai": {
+  "maxima": {
+   "pavadinimas": "Maxima",
+   "spalva": "#0057a8"
+  },
+  "iki": {
+   "pavadinimas": "IKI",
+   "spalva": "#e2001a"
+  },
+  "rimi": {
+   "pavadinimas": "Rimi",
+   "spalva": "#d22630"
+  },
+  "lidl": {
+   "pavadinimas": "Lidl",
+   "spalva": "#0050aa"
+  },
+  "norfa": {
+   "pavadinimas": "Norfa",
+   "spalva": "#f39200"
+  },
+  "aibe": {
+   "pavadinimas": "Aibė",
+   "spalva": "#6a9a2a"
+  },
+  "express-market": {
+   "pavadinimas": "Express Market",
+   "spalva": "#8e44ad"
+  },
+  "mere": {
+   "pavadinimas": "Mere",
+   "spalva": "#b8860b"
+  },
+  "prekybos-centras": {
+   "pavadinimas": "Prekybos centrai",
+   "spalva": "#14213d"
+  }
+ },
+ "klases": {
+  "patogumo": 600,
+  "vietine": 800,
+  "supermarketas": 1500,
+  "diskontas": 1800,
+  "didelis_supermarketas": 2500,
+  "hipermarketas": 3500,
+  "regioninis": 5000,
+  "prekybos_centras": 3000
+ },
+ "centrai": [
+  {
+   "id": "maxima-x-osm1471904139",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": null,
+   "koordinates": [
+    54.712078,
+    25.315483
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1471904139",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-osm6395813927",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": null,
+   "koordinates": [
+    54.715493,
+    25.248421
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6395813927",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-antakalnio-g-75a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Antakalnio g. 75A",
+   "koordinates": [
+    54.715743,
+    25.316719
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4313088373",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-architektu-g-152",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Architektų g. 152",
+   "koordinates": [
+    54.683137,
+    25.212935
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/673728787",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-bazilijonu-g-3",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Bazilijonų g. 3",
+   "koordinates": [
+    54.673972,
+    25.287076
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/674109175",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-dariaus-ir-gireno-g-19b",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Dariaus ir Girėno g. 19B",
+   "koordinates": [
+    54.653884,
+    25.269885
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/277267675",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-dukstu-g-1",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Dūkštų g. 1",
+   "koordinates": [
+    54.71473,
+    25.243444
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/320530702",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-gedimino-pr-18",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Gedimino pr. 18",
+   "koordinates": [
+    54.687025,
+    25.279198
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1616749635",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-gelvonu-g-35a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Gelvonų g. 35A",
+   "koordinates": [
+    54.717762,
+    25.258441
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/228472726",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-kalvariju-g-59",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Kalvarijų g. 59",
+   "koordinates": [
+    54.699208,
+    25.28319
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9788488099",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-keramiku-g-4",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Keramikų g. 4",
+   "koordinates": [
+    54.728748,
+    25.374488
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/59721143",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-kestucio-g-37",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Kęstučio g. 37",
+   "koordinates": [
+    54.693422,
+    25.25113
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/701921693",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-lazdyneliu-g-23a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Lazdynėlių g. 23A",
+   "koordinates": [
+    54.662925,
+    25.19278
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/918225699",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-medeinos-g-39",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Medeinos g. 39",
+   "koordinates": [
+    54.72777,
+    25.22072
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2371611209",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM konfliktas: name „Maxima X“, brand „Maxima XXX“; pagal katalogus (info.lt) – X, brand klaidingas."
+  },
+  {
+   "id": "maxima-x-mokslininku-g-9a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Mokslininkų g. 9A",
+   "koordinates": [
+    54.754225,
+    25.264955
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6370371204",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM be adreso ir formato; koordinatės atitinka Mokslininkų g. 9A, maxima.lt (2019-03-28) – X formatas."
+  },
+  {
+   "id": "maxima-x-nemencines-pl-33",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Nemenčinės pl. 33",
+   "koordinates": [
+    54.734575,
+    25.33909
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/378304739",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-parko-g-23",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Parko g. 23",
+   "koordinates": [
+    54.685209,
+    25.422345
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/59203439",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-parko-g-60a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Parko g. 60A",
+   "koordinates": [
+    54.686004,
+    25.428626
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2853348543",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM be adreso ir formato; koordinatės atitinka Parko g. 60A, maxima.lt (2026-01-27) – vieno X."
+  },
+  {
+   "id": "maxima-x-s-staneviciaus-g-42",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "S. Stanevičiaus g. 42",
+   "koordinates": [
+    54.72446,
+    25.24981
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/322065260",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-savanoriu-pr-31",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Savanorių pr. 31",
+   "koordinates": [
+    54.674012,
+    25.247677
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/24373851",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-stepono-batoro-g-43",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Stepono Batoro g. 43",
+   "koordinates": [
+    54.692436,
+    25.409989
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/203971914",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-subaciaus-g-116a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Subačiaus g. 116A",
+   "koordinates": [
+    54.67488,
+    25.319459
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/103894297",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-taikos-g-1",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Taikos g. 1",
+   "koordinates": [
+    54.716791,
+    25.228948
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/314627775",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-ukmerges-g-184",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Ukmergės g. 184",
+   "koordinates": [
+    54.710597,
+    25.248421
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/62307115",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-ulonu-g-5",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Ulonų g. 5",
+   "koordinates": [
+    54.709865,
+    25.292258
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1909537837",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-upes-g-9",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Upės g. 9",
+   "koordinates": [
+    54.693903,
+    25.276493
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/908207161",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-v-grybo-g-21",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "V. Grybo g. 21",
+   "koordinates": [
+    54.703855,
+    25.31625
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/51772977",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-vyduno-g-27",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Vydūno g. 27",
+   "koordinates": [
+    54.706949,
+    25.176355
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/497089899",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-zaliuju-ezeru-g-207",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Žaliųjų Ežerų g. 207",
+   "koordinates": [
+    54.800651,
+    25.348843
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/relation/9744722",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-zirmunu-g-89a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Žirmūnų g. 89A",
+   "koordinates": [
+    54.71958,
+    25.30393
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/79865347",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-giluzio-g-5",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Gilužio g. 5",
+   "koordinates": [
+    54.701479,
+    25.178263
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/334706001",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-j-tiskeviciaus-g-22",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "J. Tiškevičiaus g. 22",
+   "koordinates": [
+    54.624183,
+    25.109643
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/256998184",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-kovo-11-osios-g-38b-grigiskes",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Kovo 11-osios g. 38B, Grigiškės",
+   "koordinates": [
+    54.6702,
+    25.09878
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/518505832",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-laisves-pr-26",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Laisvės pr. 26",
+   "koordinates": [
+    54.689951,
+    25.211701
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/517727277",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM konfliktas: name „Maxima X“, brand „Maxima XX“; pagal katalogus (info.lt) – XX, name klaidingas."
+  },
+  {
+   "id": "maxima-xx-moravu-g-7",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Moravų g. 7",
+   "koordinates": [
+    54.650092,
+    25.324679
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/923065721",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-naugarduko-g-84",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Naugarduko g. 84",
+   "koordinates": [
+    54.669033,
+    25.259258
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/472484590",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-p-zvirkos-g-1",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "P. Žvirkos g. 1",
+   "koordinates": [
+    54.605463,
+    25.262643
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/293186195",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-pergales-g-40",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Pergalės g. 40",
+   "koordinates": [
+    54.681706,
+    25.414717
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/710485999",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; maxima.lt (2026-01-27) – dviejų X (XX)."
+  },
+  {
+   "id": "maxima-xx-pilaites-pr-31",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Pilaitės pr. 31",
+   "koordinates": [
+    54.709748,
+    25.188407
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/121749852",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-santaros-g-5",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Santaros g. 5",
+   "koordinates": [
+    54.756999,
+    25.277441
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/756771724",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-sausio-13-osios-g-2",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Sausio 13-osios g. 2",
+   "koordinates": [
+    54.692509,
+    25.221324
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/273153591",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-taikos-g-162a",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Taikos g. 162A",
+   "koordinates": [
+    54.712299,
+    25.215755
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/60495042",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-tuskulenu-g-66",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Tuskulėnų g. 66",
+   "koordinates": [
+    54.701969,
+    25.289023
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/107205805",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-ukmerges-g-369",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Ukmergės g. 369",
+   "koordinates": [
+    54.740294,
+    25.227595
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1108388251",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-verkiu-g-24",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Verkių g. 24",
+   "koordinates": [
+    54.714871,
+    25.297338
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4261986689",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-virsuliskiu-g-30",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Viršuliškių g. 30",
+   "koordinates": [
+    54.709528,
+    25.222187
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/60494716",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=mall, bet tai Maxima XX parduotuvė, ne prekybos centras."
+  },
+  {
+   "id": "maxima-xx-saltkalviu-g-2",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Šaltkalvių g. 2",
+   "koordinates": [
+    54.661274,
+    25.272672
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/29183440",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xx-zalgirio-g-105",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XX",
+   "formatas": "XX",
+   "klase": "supermarketas",
+   "adresas": "Žalgirio g. 105",
+   "koordinates": [
+    54.704468,
+    25.282856
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/62040483",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-gabijos-g-30",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Gabijos g. 30",
+   "koordinates": [
+    54.735404,
+    25.220772
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1333738590",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-mindaugo-g-11",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Mindaugo g. 11",
+   "koordinates": [
+    54.677936,
+    25.272831
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/5771382",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-ozo-g-18",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Ozo g. 18",
+   "koordinates": [
+    54.714014,
+    25.272752
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6242104399",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-pavilnioniu-g-55",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Pavilnionių g. 55",
+   "koordinates": [
+    54.736672,
+    25.211206
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9335922158",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-ukmerges-g-282",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Ukmergės g. 282",
+   "koordinates": [
+    54.727755,
+    25.238998
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/28652904",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxx-baze-mamoniciu-g-3",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXX (bazė)",
+   "formatas": "XXX",
+   "klase": "hipermarketas",
+   "adresas": "Mamoničių g. 3",
+   "koordinates": [
+    54.6565,
+    25.139026
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/relation/20255022",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-xxxx-ozo-g-25",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima XXXX",
+   "formatas": "XXXX",
+   "klase": "regioninis",
+   "adresas": "Ozo g. 25",
+   "koordinates": [
+    54.709526,
+    25.260445
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/268059143",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-berzu-g-92-riese",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Beržų g. 92, Riešė",
+   "koordinates": [
+    54.807002,
+    25.25164
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1113306923",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; klasė numanoma (vietinė)."
+  },
+  {
+   "id": "maxima-x-centrine-g-36-galgiai",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Centrinė g. 36, Galgiai",
+   "koordinates": [
+    54.720501,
+    25.411828
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1115952015",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-durpiu-g-36-pagiriai",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Durpių g. 36, Pagiriai",
+   "koordinates": [
+    54.578384,
+    25.202425
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/631647177",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-gelezinkelio-g-11a-lentvaris",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Geležinkelio g. 11A, Lentvaris",
+   "koordinates": [
+    54.644502,
+    25.047909
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2826899138",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-saules-g-1-avizieniai",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Saulės g. 1, Avižieniai",
+   "koordinates": [
+    54.764037,
+    25.193979
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/865933895",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "maxima-x-vytauto-g-4c-lentvaris",
+   "tinklas": "maxima",
+   "pavadinimas": "Maxima X",
+   "formatas": "X",
+   "klase": "vietine",
+   "adresas": "Vytauto g. 4C, Lentvaris",
+   "koordinates": [
+    54.654699,
+    25.046744
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/908426565",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-antakalnio-g-71",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Antakalnio g. 71",
+   "koordinates": [
+    54.714228,
+    25.316244
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/13393272851",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-didlaukio-g-80a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Didlaukio g. 80A",
+   "koordinates": [
+    54.728748,
+    25.269217
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/5200299851",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-estu-g-1",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Estų g. 1",
+   "koordinates": [
+    54.652367,
+    25.342171
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12303929978",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-fabijoniskiu-g-2a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": "Didžiosios",
+   "klase": "supermarketas",
+   "adresas": "Fabijoniškių g. 2A",
+   "koordinates": [
+    54.72182,
+    25.24477
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/44583604",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-gabijos-g-36",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Gabijos g. 36",
+   "koordinates": [
+    54.736016,
+    25.223996
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/559531116",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-konstitucijos-pr-7a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Konstitucijos pr. 7A",
+   "koordinates": [
+    54.696572,
+    25.276757
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1570314801",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-kovo-11-osios-g-30-grigiskes",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "Kovo 11-osios g. 30, Grigiškės",
+   "koordinates": [
+    54.671336,
+    25.090713
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/51520418",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-kovo-11-osios-g-39b-grigiskes",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Kovo 11-osios g. 39B, Grigiškės",
+   "koordinates": [
+    54.669176,
+    25.096188
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/123803759",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-mindaugo-g-25",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Mindaugo g. 25",
+   "koordinates": [
+    54.673231,
+    25.274531
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/72663844",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-pilaites-pr-42",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Pilaitės pr. 42",
+   "koordinates": [
+    54.709148,
+    25.184992
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10008857724",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-priegliaus-g-1",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Priegliaus g. 1",
+   "koordinates": [
+    54.710187,
+    25.187342
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1363071443",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-s-konarskio-g-4",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "S. Konarskio g. 4",
+   "koordinates": [
+    54.679224,
+    25.257322
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1516018823",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-s-staneviciaus-g-23",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "S. Stanevičiaus g. 23",
+   "koordinates": [
+    54.724022,
+    25.255101
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/29285078",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-ukmerges-g-221",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Ukmergės g. 221",
+   "koordinates": [
+    54.714899,
+    25.248727
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/13461879381",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-vaduvos-g-4a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Vaduvos g. 4A",
+   "koordinates": [
+    54.642172,
+    25.205304
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1103553021",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-visalaukio-g-1",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Visalaukio g. 1",
+   "koordinates": [
+    54.778067,
+    25.342145
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/8486555209",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-antakalnis-nemencines-pl-2",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Antakalnis",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Nemenčinės pl. 2",
+   "koordinates": [
+    54.724139,
+    25.319513
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/400469305",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-buivydiskes-buivydiskiu-g-17",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Buivydiškės",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Buivydiškių g. 17",
+   "koordinates": [
+    54.713702,
+    25.238693
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/96855057",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-cento-parko-parko-g-14a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Cento Parko",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "Parko g. 14A",
+   "koordinates": [
+    54.688168,
+    25.416024
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2190977498",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-cento-salininkai-pupines-g-6",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Cento Salininkai",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "Pupinės g. 6",
+   "koordinates": [
+    54.606753,
+    25.256946
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/180209615",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-cento-azuolas-architektu-g-214",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Cento Ąžuolas",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "Architektų g. 214",
+   "koordinates": [
+    54.679341,
+    25.217837
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/104028057",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-dzukai-dzuku-g-1",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Dzūkai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Dzūkų g. 1",
+   "koordinates": [
+    54.665267,
+    25.275951
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10290928221",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-dziaugsmo-dziaugsmo-g-28a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Džiaugsmo",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "Džiaugsmo g. 28A",
+   "koordinates": [
+    54.670918,
+    25.360804
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/203971510",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-osm10213667971",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": null,
+   "koordinates": [
+    54.684917,
+    25.279549
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10213667971",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-gelezinkelio-g-16",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Geležinkelio g. 16",
+   "koordinates": [
+    54.670387,
+    25.285058
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12077703969",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-jogailos-g-12",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Jogailos g. 12",
+   "koordinates": [
+    54.6852,
+    25.278336
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1276493440",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-24-7-didzioji-g-6",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express 24/7",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Didžioji g. 6",
+   "koordinates": [
+    54.680364,
+    25.288626
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10098197259",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "Buvusi autonominė IKI GO!; tinklas projektą užbaigė 2025-10-01 – įrašas gali būti pasenęs."
+  },
+  {
+   "id": "iki-express-gedimino-gedimino-pr-28",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Gedimino",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Gedimino pr. 28",
+   "koordinates": [
+    54.687746,
+    25.275343
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1766698332",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-kalvariju-kalvariju-g-105",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Kalvarijų",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Kalvarijų g. 105",
+   "koordinates": [
+    54.708331,
+    25.285879
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1000093318",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-pylimo-pylimo-g-21",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Pylimo",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Pylimo g. 21",
+   "koordinates": [
+    54.67867,
+    25.278371
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/696783532",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-talinas-gedimino-pr-64",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Talinas",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Gedimino pr. 64",
+   "koordinates": [
+    54.690083,
+    25.261298
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9180310888",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-uzupis-uzupio-g-7",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Užupis",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Užupio g. 7",
+   "koordinates": [
+    54.680332,
+    25.295021
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/515621067",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-vivulskio-a-vivulskio-g-15",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Vivulskio",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "A. Vivulskio g. 15",
+   "koordinates": [
+    54.679437,
+    25.267658
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/441900158",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-vokieciu-vokieciu-g-13",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Vokiečių",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Vokiečių g. 13",
+   "koordinates": [
+    54.679945,
+    25.283782
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/654567166",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-sopeno-kauno-g-1a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Šopeno",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Kauno g. 1A",
+   "koordinates": [
+    54.672731,
+    25.279241
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/724279485",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-svitrigaila-svitrigailos-g-36",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Švitrigaila",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Švitrigailos g. 36",
+   "koordinates": [
+    54.672606,
+    25.269485
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12669053003",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-express-zaliasis-tiltas-kalvariju-g-3",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Express Žaliasis tiltas",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Kalvarijų g. 3",
+   "koordinates": [
+    54.692982,
+    25.281169
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/773347244",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-gelezinio-vilko-gelezinio-vilko-g-9a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Geležinio Vilko",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Geležinio Vilko g. 9A",
+   "koordinates": [
+    54.671443,
+    25.239225
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/333374696",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-jasinskio-j-jasinskio-g-16",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Jasinskio",
+   "formatas": "Didžiosios",
+   "klase": "supermarketas",
+   "adresas": "J. Jasinskio g. 16",
+   "koordinates": [
+    54.687813,
+    25.259979
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/441605731",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-jeruzale-jeruzales-g-17",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Jeruzalė",
+   "formatas": "Didžiosios",
+   "klase": "supermarketas",
+   "adresas": "Jeruzalės g. 17",
+   "koordinates": [
+    54.743181,
+    25.278418
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/661430990",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-kapsai-kapsu-g-22",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Kapsai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Kapsų g. 22",
+   "koordinates": [
+    54.661089,
+    25.278008
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4776577017",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-karaliaucius-karaliauciaus-g-9d",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Karaliaučius",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Karaliaučiaus g. 9D",
+   "koordinates": [
+    54.707919,
+    25.174273
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1085857198",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-naujoji-vilnia-parko-g-34a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Naujoji Vilnia",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Parko g. 34A",
+   "koordinates": [
+    54.685934,
+    25.425309
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/69909062",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience, formato žymės nėra; klasė – vietinė."
+  },
+  {
+   "id": "iki-naujoji-vilnia-stepono-batoro-g-154",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Naujoji vilnia",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Stepono Batoro g. 154",
+   "koordinates": [
+    54.692893,
+    25.408845
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/203971915",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience, formato žymės nėra; klasė – vietinė."
+  },
+  {
+   "id": "iki-neris-antakalnio-g-42",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Neris",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Antakalnio g. 42",
+   "koordinates": [
+    54.703425,
+    25.309447
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/308815274",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-papartis-architektu-g-43",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Papartis",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Architektų g. 43",
+   "koordinates": [
+    54.674705,
+    25.201426
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/19782617",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-pavasaris-jonazoliu-g-1",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Pavasaris",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Jonažolių g. 1",
+   "koordinates": [
+    54.667014,
+    25.214912
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/77461801",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-pavilnys-juodasis-kel-35",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Pavilnys",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Juodasis kel. 35",
+   "koordinates": [
+    54.662144,
+    25.342251
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1659066907",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-rygos-rygos-g-41",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Rygos",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Rygos g. 41",
+   "koordinates": [
+    54.719004,
+    25.215733
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/126176918",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-santariskes-j-franko-g-2a",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Santariškės",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "J. Franko g. 2A",
+   "koordinates": [
+    54.760764,
+    25.283557
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/125693777",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-senukai-p-luksio-g-34",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Senukai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "P. Lukšio g. 34",
+   "koordinates": [
+    54.709837,
+    25.302246
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/621117353",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-stotis-sodu-g-22",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Stotis",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Sodų g. 22",
+   "koordinates": [
+    54.67044,
+    25.28201
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/322937618",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-vilnius-zirmunu-g-2",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Vilnius",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Žirmūnų g. 2",
+   "koordinates": [
+    54.697405,
+    25.298933
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/29496735",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-visoriai-bajoru-kel-4",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Visoriai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Bajorų kel. 4",
+   "koordinates": [
+    54.754533,
+    25.261578
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/698821887",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-saltinelis-zirmunu-g-106e",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Šaltinėlis",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Žirmūnų g. 106E",
+   "koordinates": [
+    54.726042,
+    25.298737
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/40010479",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-seskine-seskines-g-32",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Šeškinė",
+   "formatas": "Didžiosios",
+   "klase": "supermarketas",
+   "adresas": "Šeškinės g. 32",
+   "koordinates": [
+    54.715424,
+    25.245488
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/29286504",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-svitrigaila-svitrigailos-g-29",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Švitrigaila",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Švitrigailos g. 29",
+   "koordinates": [
+    54.671026,
+    25.269448
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/3012023562",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-zemyna-zemynos-g-2",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Žemyna",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Žemynos g. 2",
+   "koordinates": [
+    54.725504,
+    25.225591
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1836944729",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-zirmunai-zirmunu-g-145",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Žirmūnai",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Žirmūnų g. 145",
+   "koordinates": [
+    54.722352,
+    25.297937
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/107218600",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience, formato žymės nėra; klasė – vietinė."
+  },
+  {
+   "id": "iki-zveryno-ziedas-zalioji-g-2",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Žvėryno Žiedas",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Žalioji g. 2",
+   "koordinates": [
+    54.69823,
+    25.247674
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/26729408",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience, formato žymės nėra; klasė – vietinė."
+  },
+  {
+   "id": "iki-gelezinkelio-g-38-lentvaris",
+   "tinklas": "iki",
+   "pavadinimas": "IKI",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Geležinkelio g. 38, Lentvaris",
+   "koordinates": [
+    54.643948,
+    25.046607
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6171432894",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-bukiskis-biciuliu-g-36-bukiskis",
+   "tinklas": "iki",
+   "pavadinimas": "IKI - Bukiškis",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Bičiulių g. 36, Bukiškis",
+   "koordinates": [
+    54.760166,
+    25.218065
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/13348500586",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-avizieniai-suderves-g-17a-avizieniai",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Avižieniai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Sudervės g. 17A, Avižieniai",
+   "koordinates": [
+    54.762761,
+    25.186197
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/93787665",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-bendoreliai-senasis-ukmerges-kel-8-uzubaliai",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Bendorėliai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Senasis Ukmergės kel. 8, Užubaliai",
+   "koordinates": [
+    54.769674,
+    25.195309
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/273485319",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-galgiai-centrine-g-62-galgiai",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Galgiai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Centrinė g. 62, Galgiai",
+   "koordinates": [
+    54.725016,
+    25.412874
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/184198104",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-nemezis-v-sirokomles-g-17-nemezis",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Nemėžis",
+   "formatas": "Cento",
+   "klase": "supermarketas",
+   "adresas": "V. Sirokomlės g. 17, Nemėžis",
+   "koordinates": [
+    54.637443,
+    25.355415
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/184075796",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-pagiriai-durpiu-g-40-pagiriai",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Pagiriai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Durpių g. 40, Pagiriai",
+   "koordinates": [
+    54.577577,
+    25.201027
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/203870966",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-riese-moletu-g-13-didzioji-riese",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Riešė",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Molėtų g. 13, Didžioji Riešė",
+   "koordinates": [
+    54.782217,
+    25.273539
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/849992457",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "iki-rudamina-gamyklos-g-26-rudamina",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Rudamina",
+   "formatas": null,
+   "klase": "vietine",
+   "adresas": "Gamyklos g. 26, Rudamina",
+   "koordinates": [
+    54.592808,
+    25.342005
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/204822265",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience, formato žymės nėra; klasė – vietinė."
+  },
+  {
+   "id": "iki-zujunai-zalioji-g-2-zujunai",
+   "tinklas": "iki",
+   "pavadinimas": "IKI Zujūnai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Žalioji g. 2, Zujūnai",
+   "koordinates": [
+    54.730871,
+    25.183847
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/204689943",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-architektu-g-19",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Architektų g. 19",
+   "koordinates": [
+    54.673915,
+    25.213369
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/104053027",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-dziaugsmo-g-116",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Džiaugsmo g. 116",
+   "koordinates": [
+    54.677738,
+    25.384713
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1112017318",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-lentvario-g-61a",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Lentvario g. 61A",
+   "koordinates": [
+    54.64737,
+    25.101238
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1101535916",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-linksmoji-g-66a",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Linksmoji g. 66A",
+   "koordinates": [
+    54.686566,
+    25.431009
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1227191525",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-pavilnioniu-g-22",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Pavilnionių g. 22",
+   "koordinates": [
+    54.734871,
+    25.217539
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/840887815",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-pilaites-pr-65",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Pilaitės pr. 65",
+   "koordinates": [
+    54.711134,
+    25.169377
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1113573720",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-ukmerges-g-308",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Ukmergės g. 308",
+   "koordinates": [
+    54.740028,
+    25.224347
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2740940401",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-siaures-g-37",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Šiaurės g. 37",
+   "koordinates": [
+    54.70077,
+    25.410752
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/103703237",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-siltnamiu-g-21",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Šiltnamių g. 21",
+   "koordinates": [
+    54.666991,
+    25.216693
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1005646174",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-zvaigzdikiu-g-2",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Žvaigždikių g. 2",
+   "koordinates": [
+    54.726094,
+    25.411481
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1116194307",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-express-aukstaiciu-g-7",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Aukštaičių g. 7",
+   "koordinates": [
+    54.679012,
+    25.30415
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/7840328543",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-express-didzioji-g-28",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Didžioji g. 28",
+   "koordinates": [
+    54.678049,
+    25.287783
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/674114335",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-express-gedimino-pr-44a",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Gedimino pr. 44A",
+   "koordinates": [
+    54.688446,
+    25.267793
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6741919514",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-express-pilies-g-10",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Pilies g. 10",
+   "koordinates": [
+    54.683828,
+    25.289592
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10536783170",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-express-zarasu-g-5a",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Zarasų g. 5A",
+   "koordinates": [
+    54.681163,
+    25.311909
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/233220893",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-express-seimyniskiu-g-19",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Express",
+   "formatas": "Express",
+   "klase": "patogumo",
+   "adresas": "Šeimyniškių g. 19",
+   "koordinates": [
+    54.69477,
+    25.290783
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9082394917",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-gedimino-gedimino-pr-10",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Gedimino",
+   "formatas": "Express (numanoma)",
+   "klase": "patogumo",
+   "adresas": "Gedimino pr. 10",
+   "koordinates": [
+    54.686638,
+    25.281888
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9661584839",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM shop=convenience be formato žymės; numanoma Express/Mini."
+  },
+  {
+   "id": "rimi-hyper-dangerucio-g-1",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Dangeručio g. 1",
+   "koordinates": [
+    54.779715,
+    25.276891
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10925586303",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hyper-jeruzales-g-4",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Jeruzalės g. 4",
+   "koordinates": [
+    54.74003,
+    25.274645
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/24938373",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hyper-kareiviu-g-11a",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Kareivių g. 11A",
+   "koordinates": [
+    54.717684,
+    25.300194
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/79865344",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hyper-linkmenu-g-22",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Linkmenų g. 22",
+   "koordinates": [
+    54.706051,
+    25.267948
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/383033002",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hyper-zirmunu-g-64",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Žirmūnų g. 64",
+   "koordinates": [
+    54.712408,
+    25.302075
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/80021865",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hyper-mandarinas-ateities-g-91",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hyper „Mandarinas“",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Ateities g. 91",
+   "koordinates": [
+    54.73218,
+    25.245236
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/758725750",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hypermarket-rygos-g-8",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hypermarket",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Rygos g. 8",
+   "koordinates": [
+    54.715602,
+    25.224917
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/319563882",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hypermarket-saltoniskiu-g-9",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hypermarket",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Saltoniškių g. 9",
+   "koordinates": [
+    54.700906,
+    25.257804
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/701965925",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-hypermarket-vikingu-g-3",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Hypermarket",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Vikingų g. 3",
+   "koordinates": [
+    54.653349,
+    25.276705
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/3756205356",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "rimi-mylia-kedru-g-4",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Mylia",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Kedrų g. 4",
+   "koordinates": [
+    54.675058,
+    25.257225
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/24714612",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-pasilaiciai-medeinos-g-8",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Pašilaičiai",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Medeinos g. 8",
+   "koordinates": [
+    54.729818,
+    25.227085
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/63416594",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-pilaite-vyduno-g-4",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Pilaitė",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Vydūno g. 4",
+   "koordinates": [
+    54.707198,
+    25.188164
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/28683463",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-tarande-vaivadiskiu-g-2",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi Tarandė",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Vaivadiškių g. 2",
+   "koordinates": [
+    54.748071,
+    25.203542
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/925925389",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-antakalnis-antakalnio-g-55",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi „Antakalnis“",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Antakalnio g. 55",
+   "koordinates": [
+    54.708441,
+    25.313387
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/672168304",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-nesvyziaus-g-20-bukiskis",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Nesvyžiaus g. 20, Bukiškis",
+   "koordinates": [
+    54.758574,
+    25.218484
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1192698708",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-senasis-ukmerges-kel-46a-uzubaliai",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Senasis Ukmergės kel. 46A, Užubaliai",
+   "koordinates": [
+    54.777134,
+    25.191678
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1116852818",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "rimi-zirgu-g-24-antezeriai",
+   "tinklas": "rimi",
+   "pavadinimas": "Rimi",
+   "formatas": "Super (numanoma)",
+   "klase": "supermarketas",
+   "adresas": "Žirgų g. 24, Antežeriai",
+   "koordinates": [
+    54.731925,
+    25.183953
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1117319511",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; numanoma Rimi Super."
+  },
+  {
+   "id": "lidl-ateities-g-4a",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Ateities g. 4A",
+   "koordinates": [
+    54.738,
+    25.272834
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/422999763",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-bajoru-kel-6",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Bajorų kel. 6",
+   "koordinates": [
+    54.75472,
+    25.260826
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1461875831",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-barciu-g-1",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Barčių g. 1",
+   "koordinates": [
+    54.604574,
+    25.259987
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1226134651",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-dangerucio-g-4",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Dangeručio g. 4",
+   "koordinates": [
+    54.780882,
+    25.276459
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1368426641",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-dukstu-g-34",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Dūkštų g. 34",
+   "koordinates": [
+    54.711858,
+    25.240472
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/relation/6779145",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-gariunu-g-66",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Gariūnų g. 66",
+   "koordinates": [
+    54.658412,
+    25.15685
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1012839956",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-gedimino-pr-9",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Gedimino pr. 9",
+   "koordinates": [
+    54.687506,
+    25.281695
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/6721194773",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-j-tiskeviciaus-g-17",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "J. Tiškevičiaus g. 17",
+   "koordinates": [
+    54.625148,
+    25.111459
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/764600568",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-juodasis-kel-34",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Juodasis kel. 34",
+   "koordinates": [
+    54.662649,
+    25.343823
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/865278293",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-kalvariju-g-180",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Kalvarijų g. 180",
+   "koordinates": [
+    54.713872,
+    25.285908
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/361919398",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-kapsu-g-1",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Kapsų g. 1",
+   "koordinates": [
+    54.660109,
+    25.273917
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/309067019",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-liepkalnio-g-102a",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Liepkalnio g. 102A",
+   "koordinates": [
+    54.65476,
+    25.304448
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1168443560",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-nemencines-pl-15",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Nemenčinės pl. 15",
+   "koordinates": [
+    54.73011,
+    25.332432
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1090709220",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-nidos-g-1",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Nidos g. 1",
+   "koordinates": [
+    54.710459,
+    25.185485
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/267492053",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-pramones-g-17a",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Pramonės g. 17A",
+   "koordinates": [
+    54.692696,
+    25.412592
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1087709308",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-rasu-g-9a",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Rasų g. 9A",
+   "koordinates": [
+    54.673926,
+    25.296374
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/276548348",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-rinktines-g-60",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Rinktinės g. 60",
+   "koordinates": [
+    54.703286,
+    25.286832
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/742097487",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-s-staneviciaus-g-2a",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "S. Stanevičiaus g. 2A",
+   "koordinates": [
+    54.721405,
+    25.254467
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/490650217",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-sausio-13-osios-g-3",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Sausio 13-osios g. 3",
+   "koordinates": [
+    54.693036,
+    25.218887
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/303102878",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-ukmerges-g-256",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Ukmergės g. 256",
+   "koordinates": [
+    54.727041,
+    25.239699
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/7059552886",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-virbeliskiu-g-2",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Virbeliškių g. 2",
+   "koordinates": [
+    54.728546,
+    25.217274
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/443056773",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-vetrungiu-g-16",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Vėtrungių g. 16",
+   "koordinates": [
+    54.738076,
+    25.230972
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/380546483",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-zemaites-g-16",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Žemaitės g. 16",
+   "koordinates": [
+    54.672916,
+    25.256769
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/436086644",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-zirmunu-g-67",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Žirmūnų g. 67",
+   "koordinates": [
+    54.716801,
+    25.306362
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/52091623",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-draugystes-g-2m-bukiskis",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Draugystės g. 2M, Bukiškis",
+   "koordinates": [
+    54.762535,
+    25.20265
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1291994276",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "lidl-taikos-g-1a-galgiai",
+   "tinklas": "lidl",
+   "pavadinimas": "Lidl",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "Taikos g. 1A, Galgiai",
+   "koordinates": [
+    54.713017,
+    25.413723
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/220778048",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-geniu-g-10a",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Genių g. 10A",
+   "koordinates": [
+    54.688381,
+    25.421812
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/472527586",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; klasė numanoma (supermarketas)."
+  },
+  {
+   "id": "norfa-salininkai-salininku-g-129a",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa - Salininkai",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Salininkų g. 129A",
+   "koordinates": [
+    54.60539,
+    25.264212
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1087564960",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; klasė numanoma (supermarketas)."
+  },
+  {
+   "id": "norfa-hyper-kalvariju-g-151",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa Hyper",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Kalvarijų g. 151",
+   "koordinates": [
+    54.721291,
+    25.288608
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/96867878",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; realiai Norfa Hyper (rankinis žodynas)."
+  },
+  {
+   "id": "norfa-hyper-baze-savanoriu-pr-176",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa Hyper (bazė)",
+   "formatas": "Hyper",
+   "klase": "hipermarketas",
+   "adresas": "Savanorių pr. 176",
+   "koordinates": [
+    54.65199,
+    25.225373
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/140987269",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM „Norfa bazė“ be formato; realiai Norfa Hyper (rankinis žodynas)."
+  },
+  {
+   "id": "norfa-xl-a-p-kavoliuko-g-6",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "A. P. Kavoliuko g. 6",
+   "koordinates": [
+    54.697797,
+    25.211166
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/149141472",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-ateities-g-10",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Ateities g. 10",
+   "koordinates": [
+    54.736868,
+    25.267903
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/930414122",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-bliuzo-g-1",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Bliuzo g. 1",
+   "koordinates": [
+    54.756619,
+    25.368381
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/223065962",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-fabriko-g-155",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Fabriko g. 155",
+   "koordinates": [
+    54.621108,
+    25.064392
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/776587534",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-justiniskiu-g-91",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Justiniškių g. 91",
+   "koordinates": [
+    54.717596,
+    25.222882
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/126179685",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-kovo-11-osios-g-71-grigiskes",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Kovo 11-osios g. 71, Grigiškės",
+   "koordinates": [
+    54.668253,
+    25.104276
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/974697320",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-laisves-pr-82",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Laisvės pr. 82",
+   "koordinates": [
+    54.724021,
+    25.232418
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/785933860",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-lentvario-g-2a-grigiskes",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Lentvario g. 2A, Grigiškės",
+   "koordinates": [
+    54.673535,
+    25.081528
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/51358189",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-moletu-pl-47b",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Molėtų pl. 47B",
+   "koordinates": [
+    54.771583,
+    25.272386
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/2744784434",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-parodu-g-1b",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Parodų g. 1B",
+   "koordinates": [
+    54.673965,
+    25.223997
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/426111386",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-rygos-g-49",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Rygos g. 49",
+   "koordinates": [
+    54.719198,
+    25.212383
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/779857019",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-zujunu-g-1",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Zujūnų g. 1",
+   "koordinates": [
+    54.711158,
+    25.159809
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/871707199",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xxl-minsko-pl-3",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XXL",
+   "formatas": "XXL",
+   "klase": "didelis_supermarketas",
+   "adresas": "Minsko pl. 3",
+   "koordinates": [
+    54.651835,
+    25.305619
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/485705160",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xxl-ukmerges-g-298",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XXL",
+   "formatas": "XXL",
+   "klase": "didelis_supermarketas",
+   "adresas": "Ukmergės g. 298",
+   "koordinates": [
+    54.737138,
+    25.229343
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/196001969",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xxl-kometa-l-asanaviciutes-g-29",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XXL „Kometa“",
+   "formatas": "XXL",
+   "klase": "didelis_supermarketas",
+   "adresas": "L. Asanavičiūtės g. 29",
+   "koordinates": [
+    54.693319,
+    25.216385
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/27266936",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-sodu-kalno-g-28-buivydiskes",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa",
+   "formatas": null,
+   "klase": "supermarketas",
+   "adresas": "Sodų Kalno g. 28, Buivydiškės",
+   "koordinates": [
+    54.722332,
+    25.190726
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1199694666",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "OSM formato nenurodo; klasė numanoma (supermarketas)."
+  },
+  {
+   "id": "norfa-xl-klevu-al-4-lentvaris",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Klevų al. 4, Lentvaris",
+   "koordinates": [
+    54.646464,
+    25.051184
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/44734190",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "norfa-xl-mokyklos-g-2c-egliskes",
+   "tinklas": "norfa",
+   "pavadinimas": "Norfa XL",
+   "formatas": "XL",
+   "klase": "supermarketas",
+   "adresas": "Mokyklos g. 2C, Egliškės",
+   "koordinates": [
+    54.712212,
+    25.414783
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/3957698066",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-agrastu-g-16",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Agrastų g. 16",
+   "koordinates": [
+    54.628914,
+    25.175626
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4036979341",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-erfurto-g-1",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Erfurto g. 1",
+   "koordinates": [
+    54.678406,
+    25.212716
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/52032187",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-giedraiciu-g-85",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Giedraičių g. 85",
+   "koordinates": [
+    54.702289,
+    25.277365
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/14320724438",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": "Adresas Giedraičių g. 85 dubliuojasi su kitu Aibė tašku (node/996950975), koordinatės skiriasi ~770 m – vienas įrašas greičiausiai klaidingas, patikrinti vietoje/OSM."
+  },
+  {
+   "id": "aibe-giedraiciu-g-85-osm996950975",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Giedraičių g. 85",
+   "koordinates": [
+    54.709172,
+    25.281368
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/996950975",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-giruliu-g-12",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Girulių g. 12",
+   "koordinates": [
+    54.737738,
+    25.21619
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/3702350171",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-i-kanto-al-13",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "I. Kanto al. 13",
+   "koordinates": [
+    54.704256,
+    25.183677
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/490970330",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-kalvariju-g-61a",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Kalvarijų g. 61A",
+   "koordinates": [
+    54.699597,
+    25.283037
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1213276768",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-m-k-ciurlionio-g-82",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "M. K. Čiurlionio g. 82",
+   "koordinates": [
+    54.682215,
+    25.254759
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/11545398569",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-manufakturu-g-20",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Manufaktūrų g. 20",
+   "koordinates": [
+    54.677609,
+    25.317937
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12064485542",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-p-luksio-g-22",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "P. Lukšio g. 22",
+   "koordinates": [
+    54.711723,
+    25.292937
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/107183826",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-panevezio-g-15",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Panevėžio g. 15",
+   "koordinates": [
+    54.66499,
+    25.283679
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/3433903798",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-pelesos-g-35",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Pelesos g. 35",
+   "koordinates": [
+    54.66779,
+    25.284234
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/724263003",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-peteliskiu-g-13",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Peteliškių g. 13",
+   "koordinates": [
+    54.684457,
+    25.314107
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/82196108",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-pilies-g-18",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Pilies g. 18",
+   "koordinates": [
+    54.683087,
+    25.289382
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/325175308",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-pylimo-g-32",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Pylimo g. 32",
+   "koordinates": [
+    54.677936,
+    25.279844
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4794533221",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-pylimo-g-45",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Pylimo g. 45",
+   "koordinates": [
+    54.675267,
+    25.282959
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/5287005522",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-skroblu-g-31",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Skroblų g. 31",
+   "koordinates": [
+    54.666962,
+    25.252348
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/8704205227",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-tolminkiemio-g-11",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Tolminkiemio g. 11",
+   "koordinates": [
+    54.705684,
+    25.17916
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/277276934",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-visoriu-g-18",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Visorių g. 18",
+   "koordinates": [
+    54.73843,
+    25.257054
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/11912192850",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-osm1254118892",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": null,
+   "koordinates": [
+    54.592083,
+    25.347764
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/1254118892",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-draugystes-g-11-bukiskis",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Draugystės g. 11, Bukiškis",
+   "koordinates": [
+    54.759447,
+    25.207581
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/279686788",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-lauko-g-80-lentvaris",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Lauko g. 80, Lentvaris",
+   "koordinates": [
+    54.6407,
+    25.030633
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12668901263",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-nerudininku-g-4-senieji-trakai",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Nerūdininkų g. 4, Senieji Trakai",
+   "koordinates": [
+    54.612348,
+    24.98414
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/263742246",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "aibe-v-sirokomles-g-19b-nemezis",
+   "tinklas": "aibe",
+   "pavadinimas": "Aibė",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "V. Sirokomlės g. 19B, Nemėžis",
+   "koordinates": [
+    54.637032,
+    25.355151
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/281581223",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-a-kojelaviciaus-g-170",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "A. Kojelavičiaus g. 170",
+   "koordinates": [
+    54.694585,
+    25.401376
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10894024938",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-j-balcikonio-g-23",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "J. Balčikonio g. 23",
+   "koordinates": [
+    54.720701,
+    25.278065
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/9830683617",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-l-sapiegos-g-1c",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "L. Sapiegos g. 1C",
+   "koordinates": [
+    54.696391,
+    25.310712
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/61189017",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-paribio-g-30b",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Paribio g. 30B",
+   "koordinates": [
+    54.700018,
+    25.244504
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/105732812",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-pelesos-g-57",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Pelesos g. 57",
+   "koordinates": [
+    54.670552,
+    25.289574
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1123809254",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-polocko-g-42a",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Polocko g. 42A",
+   "koordinates": [
+    54.682481,
+    25.3094
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/107605838",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-savanoriu-pr-68",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Savanorių pr. 68",
+   "koordinates": [
+    54.670001,
+    25.241075
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/4088645789",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "express-market-zirmunu-g-48a",
+   "tinklas": "express-market",
+   "pavadinimas": "Express Market",
+   "formatas": null,
+   "klase": "patogumo",
+   "adresas": "Žirmūnų g. 48A",
+   "koordinates": [
+    54.702818,
+    25.303614
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10894024937",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "mere-osm10712055205",
+   "tinklas": "mere",
+   "pavadinimas": "Mere",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": null,
+   "koordinates": [
+    54.647727,
+    25.213848
+   ],
+   "spindulys_m": 1200,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/10712055205",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "mere-osm11540295108",
+   "tinklas": "mere",
+   "pavadinimas": "Mere",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": null,
+   "koordinates": [
+    54.660866,
+    25.303944
+   ],
+   "spindulys_m": 1200,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/11540295108",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "mere-l-baliukeviciaus-dzuko-g-15",
+   "tinklas": "mere",
+   "pavadinimas": "Mere",
+   "formatas": null,
+   "klase": "diskontas",
+   "adresas": "L. Baliukevičiaus-Dzūko g. 15",
+   "koordinates": [
+    54.735371,
+    25.247578
+   ],
+   "spindulys_m": 1200,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/node/12055477020",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "cup-upes-g-9",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "CUP",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Upės g. 9",
+   "koordinates": [
+    54.693836,
+    25.276504
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/24569934",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "domus-pro-ukmerges-g-308",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Domus Pro",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ukmergės g. 308",
+   "koordinates": [
+    54.739904,
+    25.224653
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/96581345",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "g9-gedimino-pr-9",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "G9",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Gedimino pr. 9",
+   "koordinates": [
+    54.687356,
+    25.28164
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/24569871",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "mada-laisves-pr-43d",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Mada",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Laisvės pr. 43D",
+   "koordinates": [
+    54.708578,
+    25.228284
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/77103757",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "nordika-vikingu-g-3",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Nordika",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Vikingų g. 3",
+   "koordinates": [
+    54.652186,
+    25.27731
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/371850727",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "outlet-park-verkiu-g-31b",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Outlet Park",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Verkių g. 31B",
+   "koordinates": [
+    54.714488,
+    25.297718
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/52077421",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-big-ukmerges-g-369",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC BIG",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ukmergės g. 369",
+   "koordinates": [
+    54.740424,
+    25.228548
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/38169160",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-pasilaiciai-pavilnioniu-g-55",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC Pašilaičiai",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Pavilnionių g. 55",
+   "koordinates": [
+    54.736602,
+    25.210635
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1092409758",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-pikas-ukmerges-g-221",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC Pikas",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ukmergės g. 221",
+   "koordinates": [
+    54.714738,
+    25.248949
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1382942590",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-zali-visalaukio-g-1",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC Žali",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Visalaukio g. 1",
+   "koordinates": [
+    54.777998,
+    25.341861
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/632439399",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-banginis-p-luksio-g-34",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC „Banginis“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "P. Lukšio g. 34",
+   "koordinates": [
+    54.709916,
+    25.300475
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/93394101",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-europa-konstitucijos-pr-7a",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC „Europa“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Konstitucijos pr. 7A",
+   "koordinates": [
+    54.696375,
+    25.277033
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/25489015",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-mandarinas-ateities-g-91",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC „Mandarinas“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ateities g. 91",
+   "koordinates": [
+    54.731907,
+    25.245391
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/60634048",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "pc-pupa-priegliaus-g-1",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PC „Pupa“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Priegliaus g. 1",
+   "koordinates": [
+    54.709949,
+    25.187431
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/63564344",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "plc-akropolis-ozo-g-25",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PLC „Akropolis“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ozo g. 25",
+   "koordinates": [
+    54.710516,
+    25.262901
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/5097813",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "plc-panorama-saltoniskiu-g-9",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PLC „Panorama“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Saltoniškių g. 9",
+   "koordinates": [
+    54.700272,
+    25.257518
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/55904666",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "ppc-ozas-ozo-g-18",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "PPC „Ozas“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Ozo g. 18",
+   "koordinates": [
+    54.714449,
+    25.27422
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/32674905",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "verslo-parkas-gariunai-gariunu-g-70",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Verslo parkas „Gariūnai“",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Gariūnų g. 70",
+   "koordinates": [
+    54.658678,
+    25.153784
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/251592947",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "vilnius-outlet-v-pociuno-g-8",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Vilnius Outlet",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "V. Pociūno g. 8",
+   "koordinates": [
+    54.703523,
+    25.206335
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "savivaldybe",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/943478631",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "biciuliai-biciuliu-g-36-bukiskis",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Bičiuliai",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Bičiulių g. 36, Bukiškis",
+   "koordinates": [
+    54.760192,
+    25.21876
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/1455540285",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  },
+  {
+   "id": "link-moletu-moletu-g-13-didzioji-riese",
+   "tinklas": "prekybos-centras",
+   "pavadinimas": "Link Molėtų",
+   "formatas": null,
+   "klase": "prekybos_centras",
+   "adresas": "Molėtų g. 13, Didžioji Riešė",
+   "koordinates": [
+    54.782,
+    25.273499
+   ],
+   "spindulys_m": null,
+   "busena": "veikia",
+   "zona": "buferis",
+   "saltinis": "OpenStreetMap",
+   "saltinio_url": "https://www.openstreetmap.org/way/146937438",
+   "patikrinimo_data": "2026-12-27",
+   "pastaba": null
+  }
+ ]
+}
